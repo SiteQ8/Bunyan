@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Terminate every internet-facing service at a hardened edge that absorbs attacks before they reach the application, and let systems reach the internet only through controlled, logged paths.",
-    "ar": "أنهِ كل خدمة مكشوفة على الإنترنت عند حافة محصّنة تمتص الهجمات قبل وصولها إلى التطبيق، ولا تسمح للأنظمة بالوصول إلى الإنترنت إلا عبر مسارات مضبوطة ومسجلة."
+    "ar": "اجعل كل خدمة مكشوفة على الإنترنت خلف حافة محصنة تمتص الهجمات قبل وصولها إلى التطبيق، ولا تسمح للأنظمة بالوصول إلى الإنترنت إلا عبر مسارات مضبوطة ومسجلة."
   },
   "problem": {
     "en": "Exploiting public-facing applications is one of the most common ways in, and servers that can reach any address on the internet give malware a free channel to download tools and send data out. Many breaches are noticed only after the data has left.",
-    "ar": "يُعد استغلال التطبيقات المكشوفة للعموم من أكثر طرق الاختراق شيوعًا، كما أن الخوادم القادرة على الوصول إلى أي عنوان على الإنترنت تمنح البرمجيات الضارة قناة مفتوحة لتنزيل الأدوات وإخراج البيانات، ولذلك لا يُكتشف كثير من الاختراقات إلا بعد خروج البيانات."
+    "ar": "يعد استغلال التطبيقات المكشوفة للعموم من أكثر طرق الاختراق شيوعا، كما أن الخوادم القادرة على الوصول إلى أي عنوان على الإنترنت تمنح البرمجيات الضارة قناة بلا قيد لتنزيل الأدوات وإخراج البيانات، ولذلك لا يكتشف كثير من الاختراقات إلا بعد خروج البيانات."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Inbound, place a content delivery and DDoS protection layer in front, then a web application firewall and reverse proxy that terminate TLS and normalise requests, and only then the application, which accepts traffic from the edge alone. Keep the origin's addresses private so that the edge cannot be bypassed.",
-      "ar": "ضع في الاتجاه الوارد طبقة لتوزيع المحتوى والحماية من هجمات تعطيل الخدمة في المقدمة، يليها جدار الحماية لتطبيقات الويب ووكيل عكسي ينهيان اتصال TLS ويوحّدان صيغة الطلبات، ثم يأتي التطبيق الذي لا يقبل الحركة إلا من الحافة، واحرص على إخفاء عناوين الخادم الأصلي حتى لا يمكن تجاوز الحافة."
+      "ar": "ضع في الاتجاه الوارد طبقة لتوزيع المحتوى والحماية من هجمات تعطيل الخدمة في المقدمة، يليها جدار الحماية لتطبيقات الويب ووكيل عكسي ينهيان اتصال TLS ويوحدان صيغة الطلبات، ثم يأتي التطبيق الذي لا يقبل الحركة إلا من الحافة، واحرص على إخفاء عناوين الخادم الأصلي حتى لا يمكن تجاوز الحافة."
     },
     {
       "en": "Outbound, deny direct internet access from servers, and send what is needed through an egress proxy or firewall with an allow list of destinations, DNS filtering, and logging. User traffic goes through a secure web gateway, whether users are in the office or remote.",
-      "ar": "امنع في الاتجاه الصادر الوصول المباشر من الخوادم إلى الإنترنت، ومرّر ما تحتاجه عبر وكيل أو جدار حماية للحركة الصادرة يعمل بقائمة وجهات مسموح بها مع تصفية DNS والتسجيل، بينما تمر حركة المستخدمين عبر بوابة ويب آمنة سواء كانوا في المكتب أو خارجه."
+      "ar": "امنع في الاتجاه الصادر الوصول المباشر من الخوادم إلى الإنترنت، ومرر ما تحتاج إليه عبر وكيل أو جدار حماية للحركة الصادرة يعمل بقائمة وجهات مسموح بها مع ترشيح أسماء النطاقات والتسجيل، بينما تمر حركة المستخدمين عبر بوابة ويب آمنة سواء كانوا في المكتب أو خارجه."
     }
   ],
   "controls": [
@@ -92,7 +92,7 @@
       },
       "detail": {
         "en": "Resolve names through filtering resolvers that block known malicious domains, and log every query.",
-        "ar": "استعلم عن الأسماء عبر خوادم DNS تصفّي النطاقات الضارة المعروفة وتحجبها، وسجّل كل استعلام."
+        "ar": "استعلم عن الأسماء عبر خوادم DNS تحجب النطاقات الضارة المعروفة، وسجل كل استعلام."
       },
       "nist": [
         "SC-7",
@@ -135,7 +135,7 @@
       },
       "detail": {
         "en": "Run managed rule sets in blocking mode, add rules for the application's own paths and parameters, and review false positives every week.",
-        "ar": "شغّل مجموعات القواعد المُدارة في وضع المنع، وأضف قواعد لمسارات التطبيق ومعاملاته الخاصة، وراجع الإنذارات الخاطئة كل أسبوع."
+        "ar": "شغل مجموعات القواعد المدارة في وضع المنع، وأضف قواعد لمسارات التطبيق ومعاملاته الخاصة، وراجع الإنذارات الخاطئة كل أسبوع."
       },
       "nist": [
         "SC-7",
@@ -152,11 +152,11 @@
       "level": "enhanced",
       "name": {
         "en": "Log and inspect outbound traffic",
-        "ar": "سجّل الحركة الصادرة وافحصها"
+        "ar": "سجل الحركة الصادرة وافحصها"
       },
       "detail": {
         "en": "Log every outbound connection with source, destination, and bytes, and alert on large or unusual transfers.",
-        "ar": "سجّل كل اتصال صادر مع مصدره ووجهته وحجم البيانات المنقولة، وأطلق تنبيهًا عند عمليات النقل الكبيرة أو غير المعتادة."
+        "ar": "سجل كل اتصال صادر مع مصدره ووجهته وحجم البيانات المنقولة، وأطلق تنبيها عند عمليات النقل الكبيرة أو غير المعتادة."
       },
       "nist": [
         "SI-4(4)",
@@ -178,7 +178,7 @@
       },
       "detail": {
         "en": "Detect credential stuffing, scraping, and automated abuse at the edge with behavioural signals, and challenge or block automated clients on sensitive flows.",
-        "ar": "اكشف حشو بيانات الاعتماد وجمع البيانات الآلي وإساءة الاستخدام الآلية عند الحافة بمؤشرات سلوكية، ثم اختبر العملاء الآليين أو احجبهم في المسارات الحساسة."
+        "ar": "اكشف حشو بيانات الدخول وجمع البيانات الآلي وإساءة الاستخدام الآلية عند الحافة بمؤشرات سلوكية، ثم اختبر العملاء الآليين أو احجبهم في المسارات الحساسة."
       },
       "nist": [
         "SI-4",
@@ -199,7 +199,7 @@
       },
       "detail": {
         "en": "Inspect encrypted outbound traffic from servers and high-risk users where law and policy allow, and exempt categories such as banking and health for privacy.",
-        "ar": "افحص الحركة الصادرة المشفرة من الخوادم ومن المستخدمين عاليي المخاطر حيث يسمح القانون والسياسة، واستثنِ فئات مثل المصارف والصحة حفاظًا على الخصوصية."
+        "ar": "افحص الحركة الصادرة المشفرة من الخوادم ومن المستخدمين عاليي المخاطر حيث يسمح القانون والسياسة، واستثن فئات مثل المصارف والصحة حفاظا على الخصوصية."
       },
       "nist": [
         "SI-4(4)",
@@ -214,15 +214,15 @@
   "decisions": [
     {
       "en": "Which provider or products form the edge, and how do you stop traffic from bypassing it?",
-      "ar": "ما المزود أو المنتجات التي تشكّل الحافة، وكيف تمنع الحركة من تجاوزها؟"
+      "ar": "ما المزود أو المنتجات التي تشكل الحافة، وكيف تمنع الحركة من تجاوزها؟"
     },
     {
       "en": "Which destinations may servers reach, and who approves additions to the list?",
-      "ar": "ما الوجهات التي يُسمح للخوادم بالوصول إليها، ومن يوافق على الإضافة إلى القائمة؟"
+      "ar": "ما الوجهات التي يسمح للخوادم بالوصول إليها، ومن يوافق على الإضافة إلى القائمة؟"
     },
     {
       "en": "Where is TLS terminated, and how are certificates and keys protected there?",
-      "ar": "أين يُنهى اتصال TLS، وكيف تُحمى الشهادات والمفاتيح هناك؟"
+      "ar": "أين ينهى اتصال TLS، وكيف تحمى الشهادات والمفاتيح هناك؟"
     }
   ],
   "tradeoffs": [
@@ -232,7 +232,7 @@
     },
     {
       "en": "Egress allow lists break software updates and integrations until they are complete, so start in monitoring mode.",
-      "ar": "تعطّل قوائم الوجهات المسموح بها تحديثات البرامج والتكاملات حتى تكتمل، لذلك ابدأ بوضع المراقبة."
+      "ar": "تعطل قوائم الوجهات المسموح بها تحديثات البرامج والتكاملات حتى تكتمل، لذلك ابدأ بوضع المراقبة."
     },
     {
       "en": "A web application firewall reduces risk but does not fix vulnerable code, and aggressive rules block real customers.",
@@ -256,11 +256,11 @@
   "verify": [
     {
       "en": "Send requests directly to the origin's address, and confirm they are refused.",
-      "ar": "أرسل طلبات مباشرة إلى عنوان الخادم الأصلي، وتأكد أنها تُرفض."
+      "ar": "أرسل طلبات مباشرة إلى عنوان الخادم الأصلي، وتأكد أنها ترفض."
     },
     {
       "en": "From a server, try to reach an address that is not on the allow list, and confirm it is blocked and logged.",
-      "ar": "حاول من أحد الخوادم الوصول إلى عنوان غير موجود في قائمة السماح، وتأكد أنه يُمنع ويُسجَّل."
+      "ar": "حاول من أحد الخوادم الوصول إلى عنوان غير موجود في قائمة السماح، وتأكد أنه يمنع ويسجل."
     },
     {
       "en": "Resolve a known malicious test domain, and confirm protective DNS blocks it.",

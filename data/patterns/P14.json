@@ -12,12 +12,12 @@
   },
   "problem": {
     "en": "Large language models follow instructions found anywhere in their context, including in a document, email, or web page that an attacker controls. Connected to company data and tools, a model can be steered to reveal information the user should not see or to take actions nobody approved, and its output can carry injected code into other systems.",
-    "ar": "تتبع النماذج اللغوية الكبيرة التعليمات أينما وجدتها في سياقها، بما في ذلك مستند أو رسالة بريد أو صفحة ويب يتحكم فيها مهاجم، فإذا رُبط النموذج ببيانات المؤسسة وأدواتها أمكن توجيهه إلى كشف معلومات لا يحق للمستخدم رؤيتها أو تنفيذ إجراءات لم يوافق عليها أحد، كما قد تحمل مخرجاته شيفرة محقونة إلى أنظمة أخرى."
+    "ar": "تتبع النماذج اللغوية الكبيرة التعليمات أينما وجدتها في سياقها، بما في ذلك مستند أو رسالة بريد أو صفحة ويب يتحكم فيها مهاجم، فإذا ربط النموذج ببيانات المؤسسة وأدواتها أمكن توجيهه إلى كشف معلومات لا يحق للمستخدم رؤيتها أو تنفيذ إجراءات لم يوافق عليها أحد، كما قد تحمل مخرجاته شيفرة محقونة إلى أنظمة أخرى."
   },
   "useWhen": [
     {
       "en": "You build an assistant, a chatbot, or an agent on a large language model.",
-      "ar": "تبني مساعدًا أو روبوت محادثة أو وكيلًا ذكيًا على نموذج لغوي كبير."
+      "ar": "تبني مساعدا أو روبوت محادثة أو وكيلا ذكيا على نموذج لغوي كبير."
     },
     {
       "en": "The model can read internal documents through retrieval.",
@@ -25,17 +25,17 @@
     },
     {
       "en": "The model can call tools that change data, send messages, or run code.",
-      "ar": "يستطيع النموذج استدعاء أدوات تغيّر البيانات أو ترسل الرسائل أو تنفّذ شيفرة."
+      "ar": "يستطيع النموذج استدعاء أدوات تغير البيانات أو ترسل الرسائل أو تنفذ شيفرة."
     }
   ],
   "design": [
     {
       "en": "Place the model behind an orchestration layer that you control. Retrieval runs with the end user's identity and permissions, so the model sees only documents that user could open, and sensitive data is filtered before it enters the context. Each tool the model can call is a narrow, typed function with its own authorization, rate limits, and allowed parameters, never a general shell or an open database connection.",
-      "ar": "ضع النموذج خلف طبقة تنسيق تتحكم فيها أنت، بحيث يعمل الاسترجاع بهوية المستخدم النهائي وصلاحياته فلا يرى النموذج إلا المستندات التي يستطيع ذلك المستخدم فتحها، وتُرشَّح البيانات الحساسة قبل دخولها السياق، ثم اجعل كل أداة يستطيع النموذج استدعاءها وظيفة ضيقة ومحددة الأنواع لها تفويضها وحدود معدلها ومعاملاتها المسموح بها، لا واجهة أوامر عامة ولا اتصالًا مفتوحًا بقاعدة بيانات."
+      "ar": "ضع النموذج خلف طبقة تنسيق تتحكم فيها أنت، بحيث يعمل الاسترجاع بهوية المستخدم النهائي وصلاحياته فلا يرى النموذج إلا المستندات التي يستطيع ذلك المستخدم فتحها، وترشح البيانات الحساسة قبل دخولها السياق، ثم اجعل كل أداة يستطيع النموذج استدعاءها وظيفة ضيقة ومحددة الأنواع لها تفويضها وحدود معدلها ومعاملاتها المسموح بها، لا واجهة أوامر عامة ولا اتصالا غير مقيد بقاعدة بيانات."
     },
     {
       "en": "Screen inputs and outputs with guardrails, encode or validate model output before it reaches a browser, a query, or a shell, and require a person to confirm actions that move money, delete data, or contact people outside the organisation. Log prompts, retrieved sources, tool calls, and decisions, set limits on cost and usage, and test the system against prompt injection before and after release.",
-      "ar": "افحص المدخلات والمخرجات بحواجز الحماية، ورمّز مخرجات النموذج أو تحقق منها قبل وصولها إلى متصفح أو استعلام أو واجهة أوامر، واشترط أن يؤكد شخص الإجراءات التي تنقل الأموال أو تحذف البيانات أو تتواصل مع أشخاص من خارج المؤسسة، ثم سجّل التعليمات والمصادر المسترجعة واستدعاءات الأدوات والقرارات، وضع حدودًا للتكلفة والاستخدام، واختبر النظام ضد حقن التعليمات قبل الإطلاق وبعده."
+      "ar": "افحص المدخلات والمخرجات بحواجز الحماية، ورمز مخرجات النموذج أو تحقق منها قبل وصولها إلى متصفح أو استعلام أو واجهة أوامر، واشترط أن يؤكد شخص الإجراءات التي تنقل الأموال أو تحذف البيانات أو تتواصل مع أشخاص من خارج المؤسسة، ثم سجل التعليمات والمصادر المسترجعة واستدعاءات الأدوات والقرارات، وضع حدودا للتكلفة والاستخدام، واختبر النظام ضد حقن الأوامر قبل الإطلاق وبعده."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Run retrieval with the end user's identity, so that the model receives only documents that user may already open.",
-        "ar": "شغّل الاسترجاع بهوية المستخدم النهائي، حتى لا يتلقى النموذج إلا المستندات التي يحق لذلك المستخدم فتحها أصلًا."
+        "ar": "شغل الاسترجاع بهوية المستخدم النهائي، حتى لا يتلقى النموذج إلا المستندات التي يحق لذلك المستخدم فتحها أصلا."
       },
       "nist": [
         "AC-3",
@@ -65,11 +65,11 @@
       "level": "foundation",
       "name": {
         "en": "Treat model output as untrusted input",
-        "ar": "عامل مخرجات النموذج بوصفها مدخلات غير موثوقة"
+        "ar": "عامل مخرجات النموذج كمدخلات غير موثوقة"
       },
       "detail": {
         "en": "Validate and encode model output before it is rendered, stored, or passed to another system, exactly as you would user input.",
-        "ar": "تحقق من مخرجات النموذج ورمّزها قبل عرضها أو حفظها أو تمريرها إلى نظام آخر، تمامًا كما تفعل مع مدخلات المستخدم."
+        "ar": "تحقق من مخرجات النموذج ورمزها قبل عرضها أو حفظها أو تمريرها إلى نظام آخر، تماما كما تفعل مع مدخلات المستخدم."
       },
       "nist": [
         "SI-10",
@@ -87,11 +87,11 @@
       "level": "foundation",
       "name": {
         "en": "Keep tools narrow and authorised",
-        "ar": "اجعل الأدوات ضيقة ومفوَّضة"
+        "ar": "اجعل الأدوات ضيقة ومفوضة"
       },
       "detail": {
         "en": "Expose only specific, typed functions to the model, check authorization on every call, and never give it general shell, file, or database access.",
-        "ar": "لا تكشف للنموذج إلا وظائف محددة ومحددة الأنواع، وتحقق من التفويض في كل استدعاء، ولا تمنحه أبدًا وصولًا عامًا إلى واجهة الأوامر أو الملفات أو قواعد البيانات."
+        "ar": "لا تكشف للنموذج إلا وظائف محددة ومحددة الأنواع، وتحقق من التفويض في كل استدعاء، ولا تمنحه أبدا وصولا عاما إلى واجهة الأوامر أو الملفات أو قواعد البيانات."
       },
       "nist": [
         "AC-6",
@@ -107,11 +107,11 @@
       "level": "foundation",
       "name": {
         "en": "Log the whole interaction",
-        "ar": "سجّل التفاعل كاملًا"
+        "ar": "سجل التفاعل كاملا"
       },
       "detail": {
         "en": "Record prompts, retrieved sources, tool calls, and outputs with the user identity, subject to privacy rules.",
-        "ar": "سجّل التعليمات والمصادر المسترجعة واستدعاءات الأدوات والمخرجات مع هوية المستخدم، مع مراعاة قواعد الخصوصية."
+        "ar": "سجل التعليمات والمصادر المسترجعة واستدعاءات الأدوات والمخرجات مع هوية المستخدم، مع مراعاة قواعد الخصوصية."
       },
       "nist": [
         "AU-2",
@@ -132,7 +132,7 @@
       },
       "detail": {
         "en": "Ask a person to confirm actions that change records, move money, delete data, or send messages outside the organisation.",
-        "ar": "اطلب من شخص تأكيد الإجراءات التي تغيّر السجلات أو تنقل الأموال أو تحذف البيانات أو ترسل رسائل إلى خارج المؤسسة."
+        "ar": "اطلب من شخص تأكيد الإجراءات التي تغير السجلات أو تنقل الأموال أو تحذف البيانات أو ترسل رسائل إلى خارج المؤسسة."
       },
       "nist": [
         "AC-3"
@@ -150,7 +150,7 @@
       },
       "detail": {
         "en": "Use guardrail checks for prompt injection patterns, sensitive data, and policy violations, on the way in and on the way out.",
-        "ar": "استخدم فحوص حواجز الحماية لكشف أنماط حقن التعليمات والبيانات الحساسة ومخالفات السياسة في الدخول والخروج."
+        "ar": "استخدم فحوص حواجز الحماية لكشف أنماط حقن الأوامر والبيانات الحساسة ومخالفات السياسة في الدخول والخروج."
       },
       "nist": [
         "SI-15",
@@ -167,11 +167,11 @@
       "level": "enhanced",
       "name": {
         "en": "Limit consumption",
-        "ar": "قيّد الاستهلاك"
+        "ar": "قيد الاستهلاك"
       },
       "detail": {
         "en": "Set limits per user and per application on requests, tokens, and cost, and alert on unusual usage.",
-        "ar": "ضع حدودًا لكل مستخدم ولكل تطبيق على الطلبات والوحدات النصية والتكلفة، وأطلق تنبيهًا عند الاستخدام غير المعتاد."
+        "ar": "ضع حدودا لكل مستخدم ولكل تطبيق على الطلبات والوحدات النصية والتكلفة، وأطلق تنبيها عند الاستخدام غير المعتاد."
       },
       "nist": [
         "SC-5"
@@ -189,7 +189,7 @@
       },
       "detail": {
         "en": "Test the system with direct and indirect prompt injection, data exfiltration, and tool abuse scenarios before release and after any change to the model or prompts.",
-        "ar": "اختبر النظام بسيناريوهات حقن التعليمات المباشر وغير المباشر وتسريب البيانات وإساءة استخدام الأدوات، قبل الإطلاق وبعد أي تغيير في النموذج أو التعليمات."
+        "ar": "اختبر النظام بسيناريوهات حقن الأوامر المباشر وغير المباشر وتسريب البيانات وإساءة استخدام الأدوات، قبل الإطلاق وبعد أي تغيير في النموذج أو التعليمات."
       },
       "nist": [
         "CA-8",
@@ -206,11 +206,11 @@
       "level": "advanced",
       "name": {
         "en": "Govern models and prompts as code",
-        "ar": "أدر النماذج والتعليمات بوصفها شيفرة"
+        "ar": "أدر النماذج والتعليمات كما تدير الشيفرة"
       },
       "detail": {
         "en": "Version system prompts, model choices, tool definitions, and guardrail settings, review changes, and evaluate them against a test set before deployment.",
-        "ar": "أدر إصدارات تعليمات النظام واختيارات النماذج وتعريفات الأدوات وإعدادات حواجز الحماية، وراجع التغييرات، وقيّمها على مجموعة اختبار قبل النشر."
+        "ar": "أدر إصدارات تعليمات النظام واختيارات النماذج وتعريفات الأدوات وإعدادات حواجز الحماية، وراجع التغييرات، وقيمها على مجموعة اختبار قبل النشر."
       },
       "nist": [
         "CM-3",
@@ -240,21 +240,21 @@
   "tradeoffs": [
     {
       "en": "No filter reliably stops prompt injection, so safety has to come from limiting what the model can see and do.",
-      "ar": "لا يوجد مرشّح يوقف حقن التعليمات بصورة موثوقة، لذلك يجب أن يأتي الأمان من تقييد ما يستطيع النموذج رؤيته وفعله."
+      "ar": "لا يوجد مرشح يوقف حقن الأوامر في كل الأحوال، لذلك يجب أن يأتي الأمان من تقييد ما يستطيع النموذج رؤيته وفعله."
     },
     {
       "en": "Human approval reduces risk and also reduces the benefit of automation, so reserve it for actions with real consequences.",
-      "ar": "تقلل الموافقة البشرية المخاطر، لكنها تقلل أيضًا فائدة الأتمتة، لذا خصّصها للإجراءات ذات العواقب الحقيقية."
+      "ar": "تقلل الموافقة البشرية المخاطر، لكنها تقلل أيضا فائدة الأتمتة، لذا خصصها للإجراءات ذات العواقب الحقيقية."
     },
     {
       "en": "Detailed logs of prompts help investigations and also hold sensitive data, so protect them and let them expire.",
-      "ar": "تساعد السجلات التفصيلية للتعليمات في التحقيقات، لكنها تحتوي أيضًا على بيانات حساسة، لذا احمِها وحدّد موعدًا لانتهائها."
+      "ar": "تساعد السجلات التفصيلية للتعليمات في التحقيقات، لكنها تحتوي أيضا على بيانات حساسة، لذا احمها وحدد موعدا لانتهائها."
     }
   ],
   "antipatterns": [
     {
       "en": "A service account with broad read access used for retrieval on behalf of every user.",
-      "ar": "حساب خدمة بصلاحية قراءة واسعة يُستخدم للاسترجاع نيابة عن جميع المستخدمين."
+      "ar": "حساب خدمة بصلاحية قراءة واسعة يستخدم للاسترجاع نيابة عن جميع المستخدمين."
     },
     {
       "en": "Relying on the system prompt to keep secrets or enforce permissions.",
@@ -272,7 +272,7 @@
     },
     {
       "en": "As a user with few permissions, ask the assistant for a document that only an executive can open, and confirm it is not returned.",
-      "ar": "اطلب من المساعد بصفتك مستخدمًا محدود الصلاحيات مستندًا لا يفتحه إلا أحد التنفيذيين، وتأكد أنه لا يُعاد إليك."
+      "ar": "اطلب من المساعد بصفتك مستخدما محدود الصلاحيات مستندا لا يفتحه إلا أحد التنفيذيين، وتأكد أنه لا يعاد إليك."
     },
     {
       "en": "Review the logs of one conversation, and confirm you can trace every tool call back to a user and an approval.",
@@ -302,7 +302,7 @@
     {
       "title": {
         "en": "OWASP Top 10 for LLM Applications 2025",
-        "ar": "قائمة OWASP لأهم ١٠ مخاطر في تطبيقات النماذج اللغوية الكبيرة لعام ٢٠٢٥"
+        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات النماذج اللغوية الكبيرة لعام 2025"
       },
       "url": "https://genai.owasp.org/llm-top-10/"
     },

@@ -1,13 +1,15 @@
 // Text rules shared by the build, the tests, and the site.
 //
 // Everything written in this repository follows the same rules, and the rules
-// live in one place so that a document, a data file, and a generated design
-// brief are all held to exactly the same standard.
+// live in one place so that a document, a data file and a downloaded design
+// brief are all held to the same standard.
 
 const AR = '\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF';
 const AR_RE = new RegExp(`[${AR}]`);
 const AR_SPLIT = new RegExp(`[${AR}]+`, 'g');
-const EASTERN = '٠١٢٣٤٥٦٧٨٩';
+const EASTERN = '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
+// Vowel signs, tanween, shadda and the dagger alef.
+const VOWEL_SIGNS = /[\u064B-\u0652\u0670]/;
 
 // Every Unicode dash and dash lookalike. Plain ASCII hyphens are allowed inside
 // words and identifiers, nothing else.
@@ -17,18 +19,12 @@ export const hasArabic = (s) => AR_RE.test(s);
 
 export function toWesternDigits(s) {
   return s
-    .replace(/[٠-٩]/g, (d) => String(EASTERN.indexOf(d)))
-    .replace(/٫/g, '.')
-    .replace(/٬/g, ',');
+    .replace(/[\u0660-\u0669]/g, (d) => String(EASTERN.indexOf(d)))
+    .replace(/\u066B/g, '.')
+    .replace(/\u066C/g, ',');
 }
 
-export function toEasternDigits(s) {
-  return String(s)
-    .replace(/[0-9]/g, (d) => EASTERN[Number(d)])
-    .replace(/\./g, '٫');
-}
-
-// The numbers a text states, normalised so that ٢٠٢٦ and 2026 compare equal.
+// The numbers a text states, whichever digits they are written in.
 export function numbersIn(s) {
   const t = toWesternDigits(s);
   return (t.match(/\d+(?:[.:]\d+)*/g) || []).sort();
@@ -63,9 +59,9 @@ const LATIN_RUN = /[A-Za-z0-9][A-Za-z0-9._:/+()'&-]*[A-Za-z0-9)]|[A-Za-z0-9]/g;
 
 // Arabic style, as the project writes it:
 // a full stop only at the end of a paragraph, list item or cell, with the
-// sentences inside it joined by connectors; Arabic punctuation next to Arabic
-// words; Arabic numerals for numbers that stand alone; and no stretch of
-// untranslated English.
+// sentences inside it joined by connectors; no vowel signs and no semicolon;
+// Arabic commas and question marks, set against the word before them; the
+// digits 0 to 9; and no stretch of untranslated English.
 export function arabicProblems(text) {
   const problems = [];
   const t = stripInline(text);
@@ -82,13 +78,14 @@ export function arabicProblems(text) {
   const arabicThenLatin = new RegExp(`[${AR}]\\s*[,;?]`);
   const latinThenArabic = new RegExp(`[,;?]\\s*[${AR}]`);
   if (arabicThenLatin.test(t) || latinThenArabic.test(t)) {
-    problems.push('Latin punctuation next to Arabic words: use ، ؛ ؟');
+    problems.push('Latin punctuation next to Arabic words: use ، ؟');
   }
+  if (/\u061B/.test(t)) problems.push('a semicolon: join the clauses with a connector');
+  if (VOWEL_SIGNS.test(t)) problems.push('vowel signs');
+  if (/[\u0660-\u0669]/.test(t)) problems.push('Arabic-Indic digits: write 0 to 9');
+  if (/\s[،؟]/.test(masked) || /،(?=[^\s»)\]])/.test(masked)) problems.push('a comma or question mark out of its place');
 
   for (const run of t.split(AR_SPLIT)) {
-    if (/[0-9]/.test(run) && !/[A-Za-z]/.test(run)) {
-      problems.push(`Western digits outside an identifier: "${run.trim()}" should use Arabic numerals`);
-    }
     const words = run.match(/[A-Za-z][A-Za-z'-]*/g) || [];
     if (words.length > 8) {
       problems.push(`a long English passage in Arabic text: "${run.trim().slice(0, 60)}"`);
@@ -97,7 +94,7 @@ export function arabicProblems(text) {
   return problems;
 }
 
-const EN_ALLOWED_ARABIC = new Set(['العربية', 'بُنيان', 'بنيان']);
+const EN_ALLOWED_ARABIC = new Set(['العربية', 'بنيان']);
 
 export function englishProblems(text) {
   const problems = [];
@@ -121,8 +118,13 @@ export function universalProblems(text) {
 
 // Split a Markdown document into the units a reader experiences, and count its
 // structure so that an English page and its Arabic twin can be compared.
+// The logo and the part about the author hold both languages on one page, so
+// they stay out of the comparison.
 export function analyzeMarkdown(md) {
-  const lines = md.replace(/\r/g, '').split('\n');
+  const lines = md
+    .replace(/\r/g, '')
+    .replace(/<!-- (logo|about) -->[\s\S]*?<!-- \/\1 -->/g, '')
+    .split('\n');
   const units = [];
   const structure = { headings: {}, items: 0, rows: 0, fences: 0, mermaid: 0 };
   const links = [];

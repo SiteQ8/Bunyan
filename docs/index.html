@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Bunyan: learn security architecture, then design it well</title>
-<meta name="description" content="An open handbook, pattern catalogue, and design advisor for security architecture, in English and Arabic.">
+<meta name="description" content="A handbook, a catalogue of patterns and a design advisor for security architecture, in English and Arabic.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F1F2EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1F10" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bunyan">
 <meta property="og:title" content="Bunyan: learn security architecture, then design it well">
-<meta property="og:description" content="An open handbook, pattern catalogue, and design advisor for security architecture, in English and Arabic.">
+<meta property="og:description" content="A handbook, a catalogue of patterns and a design advisor for security architecture, in English and Arabic.">
 <meta property="og:url" content="https://bunyan.3li.info/">
 <meta property="og:image" content="https://bunyan.3li.info/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,18 +25,58 @@
 <link rel="stylesheet" href="assets/styles.css">
 <script src="assets/boot.js"></script>
 <script type="module" src="assets/app.js"></script>
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <a class="brand" href="#design"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="bm-wall" d="M7 7h18v18H16M7 7v11M7 25h2"/><path class="bm-door" d="M16 25a7 7 0 0 0-7-7M16 25V18"/></svg><span class="brand-en" lang="en">Bunyan</span><span class="brand-ar" lang="ar">بُنيان</span></a>
+  <a class="brand" href="#design"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="bm-wall" d="M7 7h18v18H16M7 7v11M7 25h2"/><path class="bm-door" d="M16 25a7 7 0 0 0-7-7M16 25V18"/></svg><span class="brand-en" lang="en">Bunyan</span><span class="brand-ar" lang="ar">بنيان</span></a>
   <nav class="nav" id="nav"></nav>
-  <div class="tools" id="tools"></div>
+  <div class="tools">
+    <button type="button" class="tour sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+    <div class="set" id="tools"></div>
+  </div>
 </header>
 <main id="main" tabindex="-1">
-  <p class="loading">Loading the design advisor. <span lang="ar" dir="rtl">جارٍ تحميل مستشار التصميم.</span></p>
-  <noscript><p class="notice">Bunyan needs JavaScript to draw designs. You can still read the handbook and the patterns on <a href="https://github.com/SiteQ8/Bunyan">GitHub</a>. <span lang="ar" dir="rtl">يحتاج بُنيان إلى JavaScript لرسم التصاميم، ويمكنك قراءة الدليل والأنماط على GitHub.</span></p></noscript>
+  <p class="loading">Loading the design advisor. <span lang="ar" dir="rtl">جار تحميل مستشار التصميم.</span></p>
+  <noscript><p class="notice">Bunyan needs JavaScript to draw designs. You can still read the handbook and the patterns on <a href="https://github.com/SiteQ8/Bunyan">GitHub</a>. <span lang="ar" dir="rtl">يحتاج بنيان إلى JavaScript لرسم التصاميم، ويمكنك قراءة الدليل والأنماط على GitHub.</span></p></noscript>
 </main>
-<footer class="colophon" id="colophon"></footer>
+<footer class="colophon">
+  <div class="set" id="colophon"></div>
+  <p><a class="sq-l" href="about/"><span data-l="ar" lang="ar">بنيان والكتاب</span><span data-l="en" lang="en">Bunyan and the book</span></a></p>
+</footer>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">بنيان عمل مستقل لعلي العنزي، وما يقترحه بداية لتصميم أو مراجعة وليس تقييما لنظامك، والربط بمعايير NIST وCIS وISO من قراءة المشروع ولا يمثل الجهات التي أصدرتها، أما ما تكتبه فيبقى في متصفحك.</span><span data-l="en" lang="en" dir="ltr">Bunyan is independent work by Ali AlEnezi. What it suggests is a starting point for a design or a review, not an assessment of your system. The mappings to NIST, CIS and ISO are the project’s own reading and do not speak for those bodies. What you type stays in your browser.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#nav" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأقسام</span><span data-l="en" lang="en" dir="ltr">The sections</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أنت في صمم حيث المستشار، وبجانبه فهرس الأنماط ثم الدليل والتمارين والمصطلحات والاختبار.</span><span data-l="en" lang="en" dir="ltr">You are in Design, where the advisor is. Next to it are the pattern index, the handbook and exercises, the glossary and the quiz.</span></p></div>
+      <div class="sq-step" data-at=".tabs" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأسئلة</span><span data-l="en" lang="en" dir="ltr">The questions</span></h2><p><span data-l="ar" lang="ar" dir="rtl">تسعة أسئلة عن نظامك في تبويبات، ومع كل جواب يعاد رسم المخطط.</span><span data-l="en" lang="en" dir="ltr">Nine questions about your system, one to a tab. The plan is drawn again with every answer.</span></p></div>
+      <div class="sq-step" data-at="#plan" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المخطط</span><span data-l="en" lang="en" dir="ltr">The plan</span></h2><p><span data-l="ar" lang="ar" dir="rtl">المناطق غرف ومواضع تطبيق السياسة أبواب، فأشر إلى أي عنصر لتعرف النمط الذي وضعه وسببه.</span><span data-l="en" lang="en" dir="ltr">Zones are rooms and enforcement points are doors. Point at any piece to see which pattern put it there and why.</span></p></div>
+      <div class="sq-step" data-at=".titleblock" hidden><h2><span data-l="ar" lang="ar" dir="rtl">بطاقة اللوحة</span><span data-l="en" lang="en" dir="ltr">The title block</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم المشروع هنا، ثم نزل الملخص أو انسخ الرابط أو اطبع اللوحة.</span><span data-l="en" lang="en" dir="ltr">Name the project here, then download the brief, copy the link or print the sheet.</span></p></div>
+      <div class="sq-step" data-at="#groups &gt; li:first-child" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأنماط</span><span data-l="en" lang="en" dir="ltr">The patterns</span></h2><p><span data-l="ar" lang="ar" dir="rtl">افتح أي نمط لترى سببه وضوابطه المناسبة لمستواك والقرارات التي توثقها.</span><span data-l="en" lang="en" dir="ltr">Open a pattern for the reason it is there, the controls at your level and the decisions to record.</span></p></div>
+      <div class="sq-step" data-at="#threats &gt; li:first-child" hidden><h2><span data-l="ar" lang="ar" dir="rtl">التهديدات</span><span data-l="en" lang="en" dir="ltr">The threats</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ابدأ نموذج التهديدات من هنا، ومن كل تهديد تعرض على المخطط ما يتصدى له.</span><span data-l="en" lang="en" dir="ltr">Start your threat model here. Each threat can show on the plan what stops it.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="bunyan-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>

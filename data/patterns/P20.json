@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Send users' web and SaaS traffic through one cloud security edge that filters the web, governs SaaS use, inspects for data loss, and brokers private applications, so that the same policy follows people wherever they work.",
-    "ar": "مرّر حركة المستخدمين إلى الويب والخدمات السحابية الجاهزة عبر حافة أمنية سحابية واحدة تفلتر الويب وتحكم استخدام تلك الخدمات وتفحص تسرب البيانات وتتوسط الوصول إلى التطبيقات الخاصة، حتى تتبع السياسة نفسها الناس أينما عملوا."
+    "ar": "مرر حركة المستخدمين إلى الويب والخدمات السحابية الجاهزة عبر حافة أمنية سحابية واحدة ترشح حركة الويب وتضبط استخدام تلك الخدمات وتفحص تسرب البيانات وتتوسط الوصول إلى التطبيقات الخاصة، حتى تتبع السياسة نفسها المستخدم أينما عمل."
   },
   "problem": {
     "en": "Users no longer sit behind the office firewall. Their laptops reach the internet and SaaS directly from home and hotels, so web filtering, data loss prevention, and malware inspection built into the data centre see less and less of the traffic. Staff paste data into personal cloud storage and new AI tools, and attackers host malware and command servers on the same popular cloud services that everyone uses.",
-    "ar": "لم يعد المستخدمون خلف جدار الحماية في المكتب، إذ تصل حواسيبهم إلى الإنترنت والخدمات السحابية مباشرة من المنازل والفنادق، فترى الفلترة ومنع تسرب البيانات وفحص البرمجيات الضارة المبنية في مركز البيانات جزءًا متناقصًا من الحركة، بينما يلصق الموظفون البيانات في خدمات تخزين شخصية وأدوات ذكاء اصطناعي جديدة، ويستضيف المهاجمون برمجياتهم الضارة وخوادم التحكم على الخدمات السحابية الشائعة نفسها التي يستخدمها الجميع."
+    "ar": "لم يعد المستخدمون خلف جدار الحماية في المكتب، إذ تصل حواسيبهم إلى الإنترنت والخدمات السحابية مباشرة من المنازل والفنادق، فلا يرى الترشيح ومنع تسرب البيانات وفحص البرمجيات الضارة في مركز البيانات إلا جزءا يتناقص من الحركة، بينما يلصق الموظفون البيانات في خدمات تخزين شخصية وأدوات ذكاء اصطناعي جديدة، ويستضيف المهاجمون برمجياتهم الضارة وخوادم التحكم على الخدمات السحابية الشائعة نفسها التي يستخدمها الجميع."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Install one agent on managed devices that sends web and SaaS traffic to a cloud security edge, with a secure web gateway that blocks malicious and uncategorised sites, inspects downloads, and decrypts traffic where the law and your policy allow. Use the same edge to broker access to private applications, so that remote access and web security share one policy and one set of logs.",
-      "ar": "ثبّت وكيلًا واحدًا على الأجهزة المُدارة يرسل حركة الويب والخدمات السحابية الجاهزة إلى حافة أمنية سحابية، مع بوابة ويب آمنة تحجب المواقع الضارة وغير المصنفة وتفحص التنزيلات وتفك تشفير الحركة حيث يسمح القانون وسياستك، ثم استخدم الحافة نفسها للتوسط في الوصول إلى التطبيقات الخاصة، حتى يتشارك الوصول البعيد وأمن الويب سياسة واحدة ومجموعة واحدة من السجلات."
+      "ar": "ثبت وكيلا واحدا على الأجهزة المدارة يرسل حركة الويب والخدمات السحابية الجاهزة إلى حافة أمنية سحابية، مع بوابة ويب آمنة تحجب المواقع الضارة وغير المصنفة وتفحص التنزيلات وتفك تشفير الحركة حيث يسمح القانون وسياستك، ثم استخدم الحافة نفسها للتوسط في الوصول إلى التطبيقات الخاصة، حتى يتشارك الوصول البعيد وأمن الويب سياسة واحدة ومجموعة واحدة من السجلات."
     },
     {
       "en": "Govern SaaS with a cloud access security broker: discover which services people use, sanction the approved ones, block or restrict the rest, and connect to the APIs of the approved services to find oversharing and risky integrations. Apply one set of data loss rules to uploads, web forms, AI prompts, and sharing in SaaS, and start in monitoring mode to learn before you block.",
-      "ar": "احكم استخدام الخدمات السحابية الجاهزة بوسيط أمن للوصول إلى السحابة، فاكتشف الخدمات التي يستخدمها الناس، واعتمد الموافق عليها، واحجب البقية أو قيّدها، واتصل بالواجهات البرمجية للخدمات المعتمدة لتكتشف المشاركة المفرطة والتكاملات الخطرة، ثم طبّق مجموعة واحدة من قواعد منع التسرب على الرفع ونماذج الويب وتعليمات الذكاء الاصطناعي والمشاركة في تلك الخدمات، وابدأ بوضع المراقبة لتتعلم قبل أن تحجب."
+      "ar": "اضبط استخدام الخدمات السحابية الجاهزة بوسيط أمن للوصول إلى السحابة، فاكتشف الخدمات التي يستخدمها الناس، واعتمد الموافق عليها، واحجب البقية أو قيدها، واتصل بالواجهات البرمجية للخدمات المعتمدة لتكتشف المشاركة المفرطة والتكاملات الخطرة، ثم طبق مجموعة واحدة من قواعد منع التسرب على الرفع ونماذج الويب وتعليمات الذكاء الاصطناعي والمشاركة في تلك الخدمات، وابدأ بوضع المراقبة لتتعلم قبل أن تحجب."
     }
   ],
   "controls": [
@@ -43,11 +43,11 @@
       "level": "foundation",
       "name": {
         "en": "Filter the web for every user",
-        "ar": "افلتر الويب لكل مستخدم"
+        "ar": "رشح حركة الويب لكل مستخدم"
       },
       "detail": {
         "en": "Block malicious, newly registered, and uncategorised sites for every managed device, on and off the network.",
-        "ar": "احجب المواقع الضارة والمسجلة حديثًا وغير المصنفة لكل جهاز مُدار داخل الشبكة وخارجها."
+        "ar": "احجب المواقع الضارة والمسجلة حديثا وغير المصنفة لكل جهاز مدار داخل الشبكة وخارجها."
       },
       "nist": [
         "SC-7",
@@ -69,7 +69,7 @@
       },
       "detail": {
         "en": "Find out which SaaS services people use and with which data, and decide which ones are sanctioned.",
-        "ar": "اعرف الخدمات السحابية الجاهزة التي يستخدمها الناس ومع أي بيانات، وقرّر ما الخدمات المعتمدة."
+        "ar": "اعرف الخدمات السحابية الجاهزة التي يستخدمها الناس ومع أي بيانات، وقرر ما الخدمات المعتمدة."
       },
       "nist": [
         "CM-8",
@@ -90,7 +90,7 @@
       },
       "detail": {
         "en": "Scan downloaded files for malware, and block file types that users never need.",
-        "ar": "افحص الملفات المنزلة بحثًا عن البرمجيات الضارة، واحجب أنواع الملفات التي لا يحتاجها المستخدمون أبدًا."
+        "ar": "افحص الملفات المنزلة بحثا عن البرمجيات الضارة، واحجب أنواع الملفات التي لا يحتاج إليها المستخدمون أبدا."
       },
       "nist": [
         "SI-3"
@@ -106,11 +106,11 @@
       "level": "enhanced",
       "name": {
         "en": "Govern SaaS with a CASB",
-        "ar": "احكم الخدمات السحابية بوسيط CASB"
+        "ar": "اضبط الخدمات السحابية بوسيط CASB"
       },
       "detail": {
         "en": "Block unsanctioned services, restrict risky actions in sanctioned ones, and use API connections to find oversharing.",
-        "ar": "احجب الخدمات غير المعتمدة، وقيّد الإجراءات الخطرة في المعتمدة، واستخدم الاتصال بالواجهات البرمجية لاكتشاف المشاركة المفرطة."
+        "ar": "احجب الخدمات غير المعتمدة، وقيد الإجراءات الخطرة في المعتمدة، واستخدم الاتصال بالواجهات البرمجية لاكتشاف المشاركة المفرطة."
       },
       "nist": [
         "AC-4",
@@ -128,11 +128,11 @@
       "level": "enhanced",
       "name": {
         "en": "Apply one set of data loss rules",
-        "ar": "طبّق مجموعة واحدة من قواعد منع التسرب"
+        "ar": "طبق مجموعة واحدة من قواعد منع التسرب"
       },
       "detail": {
         "en": "Apply the same data loss rules to uploads, web forms, AI prompts, and sharing in SaaS, starting in monitoring mode.",
-        "ar": "طبّق قواعد منع التسرب نفسها على الرفع ونماذج الويب وتعليمات الذكاء الاصطناعي والمشاركة في الخدمات السحابية، بدءًا بوضع المراقبة."
+        "ar": "طبق قواعد منع التسرب نفسها على الرفع ونماذج الويب وتعليمات الذكاء الاصطناعي والمشاركة في الخدمات السحابية، بدءا بوضع المراقبة."
       },
       "nist": [
         "AC-4",
@@ -149,11 +149,11 @@
       "level": "enhanced",
       "name": {
         "en": "Broker private applications through the same edge",
-        "ar": "توسّط الوصول إلى التطبيقات الخاصة عبر الحافة نفسها"
+        "ar": "توسط الوصول إلى التطبيقات الخاصة عبر الحافة نفسها"
       },
       "detail": {
         "en": "Give remote users access to private applications through the edge instead of a network VPN, per application and per user.",
-        "ar": "امنح المستخدمين البعيدين الوصول إلى التطبيقات الخاصة عبر الحافة بدلًا من شبكة افتراضية خاصة، لكل تطبيق ولكل مستخدم."
+        "ar": "امنح المستخدمين البعيدين الوصول إلى التطبيقات الخاصة عبر الحافة بدلا من شبكة افتراضية خاصة، لكل تطبيق ولكل مستخدم."
       },
       "nist": [
         "AC-17",
@@ -196,7 +196,7 @@
       },
       "detail": {
         "en": "Alert on large uploads to personal storage and new services, and correlate them with user risk in the SOC.",
-        "ar": "نبّه عند الرفع الكبير إلى التخزين الشخصي والخدمات الجديدة، واربطه بمخاطر المستخدم في مركز العمليات الأمنية."
+        "ar": "نبه عند الرفع الكبير إلى التخزين الشخصي والخدمات الجديدة، واربطه بمخاطر المستخدم في مركز العمليات الأمنية."
       },
       "nist": [
         "SI-4(4)",
@@ -227,11 +227,11 @@
   "tradeoffs": [
     {
       "en": "Decrypting traffic gives visibility but touches privacy and breaks some applications, so exceptions must be deliberate.",
-      "ar": "يمنح فك التشفير رؤية لكنه يمس الخصوصية ويعطل بعض التطبيقات، لذا يجب أن تكون الاستثناءات مدروسة."
+      "ar": "يكشف فك التشفير ما في الحركة لكنه يمس الخصوصية ويعطل بعض التطبيقات، لذا يجب أن تكون الاستثناءات مدروسة."
     },
     {
       "en": "One provider for web, SaaS, and private access is simpler to run but concentrates dependency in one place.",
-      "ar": "يسهل تشغيل مزود واحد للويب والخدمات السحابية والوصول الخاص، لكنه يركّز الاعتماد في مكان واحد."
+      "ar": "يسهل تشغيل مزود واحد للويب والخدمات السحابية والوصول الخاص، لكنه يركز الاعتماد في مكان واحد."
     },
     {
       "en": "Blocking unsanctioned services without offering good ones pushes people to personal devices.",
@@ -241,25 +241,25 @@
   "antipatterns": [
     {
       "en": "Web filtering that works only in the office.",
-      "ar": "فلترة للويب لا تعمل إلا في المكتب."
+      "ar": "ترشيح للويب لا يعمل إلا في المكتب."
     },
     {
       "en": "Data loss rules switched to blocking on the first day, then switched off after the complaints.",
-      "ar": "قواعد لمنع التسرب تُحوَّل إلى الحجب من اليوم الأول ثم تُعطَّل بعد الشكاوى."
+      "ar": "قواعد لمنع التسرب تحول إلى الحجب من اليوم الأول ثم تعطل بعد الشكاوى."
     },
     {
       "en": "A full tunnel VPN as the only control for remote users.",
-      "ar": "شبكة افتراضية خاصة بنفق كامل بوصفها الضابط الوحيد للمستخدمين البعيدين."
+      "ar": "الاكتفاء بشبكة افتراضية خاصة بنفق كامل ضابطا للمستخدمين البعيدين."
     }
   ],
   "verify": [
     {
       "en": "Visit a test malicious site from a managed laptop at home, and confirm that it is blocked and logged.",
-      "ar": "زر موقعًا ضارًا اختباريًا من حاسوب مُدار في المنزل، وتأكد من حجبه وتسجيله."
+      "ar": "زر موقعا ضارا اختباريا من حاسوب مدار في المنزل، وتأكد من حجبه وتسجيله."
     },
     {
       "en": "Upload a file with test sensitive data to a personal storage service, and confirm that the data loss rule fires.",
-      "ar": "ارفع ملفًا يحوي بيانات حساسة اختبارية إلى خدمة تخزين شخصية، وتأكد من تفعيل قاعدة منع التسرب."
+      "ar": "ارفع ملفا يحوي بيانات حساسة اختبارية إلى خدمة تخزين شخصية، وتأكد من تفعيل قاعدة منع التسرب."
     },
     {
       "en": "Compare the SaaS discovery report with the sanctioned list, and review what is new.",
@@ -281,21 +281,21 @@
     {
       "title": {
         "en": "NIST SP 800-215, Guide to a Secure Enterprise Network Landscape",
-        "ar": "دليل NIST SP 800-215 لمشهد آمن لشبكات المؤسسات"
+        "ar": "دليل NIST SP 800-215 لأمن شبكات المؤسسات"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/215/final"
     },
     {
       "title": {
         "en": "NIST SP 800-207, Zero Trust Architecture",
-        "ar": "معمارية الثقة الصفرية NIST SP 800-207"
+        "ar": "معمارية انعدام الثقة NIST SP 800-207"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/207/final"
     },
     {
       "title": {
         "en": "CIS Controls v8.1, Control 3: Data Protection",
-        "ar": "الضابط ٣ في CIS Controls v8.1 لحماية البيانات"
+        "ar": "الضابط 3 في CIS Controls v8.1 لحماية البيانات"
       },
       "url": "https://www.cisecurity.org/controls/data-protection"
     }

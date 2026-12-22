@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Treat every SaaS tenant as a platform you run: harden its configuration against a baseline, keep administration small and strong, govern the third-party apps and integrations that can reach its data, and watch its logs, because the provider secures the service but you secure how it is set up.",
-    "ar": "عامل كل مستأجر في خدمة سحابية جاهزة بوصفه منصة تديرها أنت، فحصّن إعداداته وفق خط أساس، وأبقِ الإدارة محدودة وقوية، واحكم التطبيقات والتكاملات الخارجية التي تصل إلى بياناته، وراقب سجلاته، لأن المزود يؤمّن الخدمة بينما تؤمّن أنت طريقة إعدادها."
+    "ar": "عامل كل مستأجر في خدمة سحابية جاهزة كمنصة تديرها أنت، فحصنه وفق إعدادات أساسية آمنة، وأبق الإدارة محدودة وقوية، واضبط التطبيقات والتكاملات الخارجية التي تصل إلى بياناته، وراقب سجلاته، لأن المزود يؤمن الخدمة بينما تؤمن أنت طريقة إعدادها."
   },
   "problem": {
     "en": "Most SaaS breaches are failures not of the provider but of the customer's settings: sharing open to anyone with the link, legacy protocols that skip MFA, too many global administrators, and third-party apps granted broad access through a single consent click. Each SaaS product has hundreds of settings that drift over time, audit logs that are often off or kept briefly, and data that the provider does not back up for your purposes.",
-    "ar": "لا تنتج معظم اختراقات الخدمات السحابية الجاهزة عن إخفاق المزود بل عن إعدادات العميل، مثل مشاركة مفتوحة لكل من يملك الرابط، وبروتوكولات قديمة تتجاوز التحقق متعدد العناصر، وعدد كبير من المسؤولين العامين، وتطبيقات خارجية مُنحت وصولًا واسعًا بنقرة موافقة واحدة، كما يضم كل منتج مئات الإعدادات التي تنحرف مع الوقت، وسجلات تدقيق معطلة في الغالب أو محفوظة لمدة قصيرة، وبيانات لا ينسخها المزود احتياطيًا بما يناسب احتياجاتك."
+    "ar": "لا تنتج معظم اختراقات الخدمات السحابية الجاهزة عن إخفاق المزود بل عن إعدادات العميل، مثل مشاركة متاحة لكل من يملك الرابط، وبروتوكولات قديمة تتجاوز المصادقة متعددة العوامل، وعدد كبير من المسؤولين العامين، وتطبيقات خارجية منحت وصولا واسعا بنقرة موافقة واحدة، كما يضم كل منتج مئات الإعدادات التي تنحرف مع الوقت، وسجلات تدقيق معطلة في الغالب أو محفوظة لمدة قصيرة، وبيانات لا ينسخها المزود احتياطيا بما يناسب احتياجاتك."
   },
   "useWhen": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "Several teams administer their own SaaS tenants with no shared baseline.",
-      "ar": "تدير عدة فرق مستأجريها في تلك الخدمات دون خط أساس مشترك."
+      "ar": "تدير عدة فرق مستأجريها في تلك الخدمات دون إعدادات أساسية مشتركة."
     },
     {
       "en": "Staff can connect third-party apps to company data on their own.",
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Keep an inventory of every SaaS tenant with an owner, connect each one to the corporate identity provider with single sign-on and MFA, and disable local accounts and legacy protocols. Define a configuration baseline for each major tenant, such as the CISA SCuBA baselines, check the tenant against it continuously with a posture management tool, and treat drift as a finding with an owner.",
-      "ar": "احتفظ بحصر لكل مستأجر في الخدمات السحابية الجاهزة مع مالك له، واربط كلًا منها بمزود هوية الشركة عبر الدخول الموحد والتحقق متعدد العناصر، وعطّل الحسابات المحلية والبروتوكولات القديمة، ثم عرّف خط أساس للإعدادات لكل مستأجر رئيسي مثل خطوط الأساس في مشروع SCuBA من CISA، وافحص المستأجر مقابله باستمرار بأداة لإدارة الوضع الأمني، وعامل أي انحراف بوصفه ملاحظة لها مالك."
+      "ar": "احتفظ بحصر لكل مستأجر في الخدمات السحابية الجاهزة مع مالك له، واربط كلا منها بمزود هوية الشركة عبر الدخول الموحد والمصادقة متعددة العوامل، وعطل الحسابات المحلية والبروتوكولات القديمة، ثم عرف إعدادات أساسية آمنة لكل مستأجر رئيسي مثل الإعدادات الأساسية في مشروع SCuBA من CISA، وقارن المستأجر بها باستمرار بأداة لإدارة الوضع الأمني، وعامل أي انحراف كملاحظة لها مالك."
     },
     {
       "en": "Keep a handful of administrators with separate, phishing-resistant accounts and just-in-time elevation, and allow third-party apps only through an approval process that reviews the permissions they ask for. Send the tenant's audit logs to the SIEM with enough retention for investigations, alert on risky changes such as new forwarding rules or broad sharing, and back up the data you cannot afford to lose to a place the tenant's administrators cannot delete.",
-      "ar": "أبقِ عدد المسؤولين قليلًا بحسابات منفصلة ومقاومة للتصيد ورفع للصلاحيات عند الحاجة فقط، ولا تسمح بالتطبيقات الخارجية إلا عبر عملية اعتماد تراجع الصلاحيات التي تطلبها، ثم أرسل سجلات تدقيق المستأجر إلى نظام إدارة السجلات مع مدة حفظ تكفي للتحقيقات، ونبّه عند التغييرات الخطرة مثل قواعد التحويل الجديدة أو المشاركة الواسعة، وانسخ احتياطيًا البيانات التي لا تحتمل فقدانها إلى مكان لا يستطيع مسؤولو المستأجر حذفه."
+      "ar": "أبق عدد المسؤولين قليلا بحسابات منفصلة ومقاومة للتصيد ورفع للصلاحيات عند الحاجة فقط، ولا تسمح بالتطبيقات الخارجية إلا عبر عملية اعتماد تراجع الصلاحيات التي تطلبها، ثم أرسل سجلات تدقيق المستأجر إلى نظام إدارة السجلات مع مدة حفظ تكفي للتحقيقات، ونبه عند التغييرات الخطرة مثل قواعد التحويل الجديدة أو المشاركة الواسعة، وانسخ احتياطيا البيانات التي لا تحتمل فقدانها إلى مكان لا يستطيع مسؤولو المستأجر حذفه."
     }
   ],
   "controls": [
@@ -43,11 +43,11 @@
       "level": "foundation",
       "name": {
         "en": "Inventory tenants and give each an owner",
-        "ar": "احصر المستأجرين وامنح كلًا منهم مالكًا"
+        "ar": "احصر المستأجرين وامنح كلا منهم مالكا"
       },
       "detail": {
         "en": "Record every SaaS tenant the organisation uses, with its owner, its data, and its administrators.",
-        "ar": "وثّق كل مستأجر تستخدمه المؤسسة في الخدمات السحابية الجاهزة، مع مالكه وبياناته ومسؤوليه."
+        "ar": "وثق كل مستأجر تستخدمه المؤسسة في الخدمات السحابية الجاهزة، مع مالكه وبياناته ومسؤوليه."
       },
       "nist": [
         "CM-8",
@@ -68,7 +68,7 @@
       },
       "detail": {
         "en": "Enforce single sign-on and MFA for every user, and disable local accounts and legacy protocols that bypass them.",
-        "ar": "افرض الدخول الموحد والتحقق متعدد العناصر لكل مستخدم، وعطّل الحسابات المحلية والبروتوكولات القديمة التي تتجاوزهما."
+        "ar": "افرض الدخول الموحد والمصادقة متعددة العوامل لكل مستخدم، وعطل الحسابات المحلية والبروتوكولات القديمة التي تتجاوزهما."
       },
       "nist": [
         "IA-2",
@@ -86,11 +86,11 @@
       "level": "foundation",
       "name": {
         "en": "Keep administrators few and separate",
-        "ar": "أبقِ المسؤولين قلة وبحسابات منفصلة"
+        "ar": "أبق المسؤولين قلة وبحسابات منفصلة"
       },
       "detail": {
         "en": "Limit global administrators to a handful of separate accounts, and use narrower roles for everyday administration.",
-        "ar": "احصر المسؤولين العامين في عدد قليل من الحسابات المنفصلة، واستخدم أدوارًا أضيق للإدارة اليومية."
+        "ar": "احصر المسؤولين العامين في عدد قليل من الحسابات المنفصلة، واستخدم أدوارا أضيق للإدارة اليومية."
       },
       "nist": [
         "AC-6",
@@ -107,11 +107,11 @@
       "level": "enhanced",
       "name": {
         "en": "Check tenants against a baseline continuously",
-        "ar": "افحص المستأجرين مقابل خط أساس باستمرار"
+        "ar": "قارن المستأجرين بالإعدادات الأساسية باستمرار"
       },
       "detail": {
         "en": "Define a secure configuration baseline for each major tenant, and use posture management to find and fix drift.",
-        "ar": "عرّف خط أساس آمنًا للإعدادات لكل مستأجر رئيسي، واستخدم أداة إدارة الوضع الأمني لاكتشاف الانحراف وإصلاحه."
+        "ar": "عرف إعدادات أساسية آمنة لكل مستأجر رئيسي، واستخدم أداة إدارة الوضع الأمني لاكتشاف الانحراف وإصلاحه."
       },
       "nist": [
         "CM-2",
@@ -128,7 +128,7 @@
       "level": "enhanced",
       "name": {
         "en": "Govern third-party apps and consent",
-        "ar": "احكم التطبيقات الخارجية والموافقات"
+        "ar": "اضبط التطبيقات الخارجية والموافقات"
       },
       "detail": {
         "en": "Block user consent to apps that ask for broad permissions, review integrations regularly, and remove unused ones.",
@@ -150,11 +150,11 @@
       "level": "enhanced",
       "name": {
         "en": "Log and alert on risky changes",
-        "ar": "سجّل التغييرات الخطرة ونبّه عندها"
+        "ar": "سجل التغييرات الخطرة ونبه عندها"
       },
       "detail": {
         "en": "Send tenant audit logs to the SIEM, keep them long enough for investigations, and alert on forwarding rules, broad sharing, and new administrators.",
-        "ar": "أرسل سجلات تدقيق المستأجر إلى نظام إدارة السجلات، واحفظها مدة تكفي للتحقيقات، ونبّه عند قواعد التحويل والمشاركة الواسعة وإضافة المسؤولين."
+        "ar": "أرسل سجلات تدقيق المستأجر إلى نظام إدارة السجلات، واحفظها مدة تكفي للتحقيقات، ونبه عند قواعد التحويل والمشاركة الواسعة وإضافة المسؤولين."
       },
       "nist": [
         "AU-2",
@@ -173,11 +173,11 @@
       "level": "advanced",
       "name": {
         "en": "Back up SaaS data outside the tenant",
-        "ar": "انسخ بيانات الخدمات السحابية احتياطيًا خارج المستأجر"
+        "ar": "انسخ بيانات الخدمات السحابية احتياطيا خارج المستأجر"
       },
       "detail": {
         "en": "Back up critical SaaS data to a store that the tenant's administrators cannot delete, and test restores.",
-        "ar": "انسخ بيانات الخدمات السحابية الحرجة احتياطيًا إلى مخزن لا يستطيع مسؤولو المستأجر حذفه، واختبر الاستعادة."
+        "ar": "انسخ بيانات الخدمات السحابية الحرجة احتياطيا إلى مخزن لا يستطيع مسؤولو المستأجر حذفه، واختبر الاستعادة."
       },
       "nist": [
         "CP-9",
@@ -199,7 +199,7 @@
       },
       "detail": {
         "en": "Require security terms in contracts, such as access to logs, breach notice, data location, and exit, and review them every year.",
-        "ar": "اشترط في العقود شروطًا أمنية مثل الوصول إلى السجلات والإبلاغ عن الاختراق وموقع البيانات والخروج من الخدمة، وراجعها كل عام."
+        "ar": "اشترط في العقود شروطا أمنية مثل الوصول إلى السجلات والإبلاغ عن الاختراق وموقع البيانات والخروج من الخدمة، وراجعها كل عام."
       },
       "nist": [
         "SA-9",
@@ -217,11 +217,11 @@
   "decisions": [
     {
       "en": "Which SaaS tenants hold sensitive data, and who owns each one?",
-      "ar": "ما المستأجرون الذين يحتفظون ببيانات حساسة، ومن يملك كلًا منهم؟"
+      "ar": "ما المستأجرون الذين يحتفظون ببيانات حساسة، ومن يملك كلا منهم؟"
     },
     {
       "en": "Which baseline applies to each tenant, and who approves exceptions?",
-      "ar": "ما خط الأساس المطبق على كل مستأجر، ومن يعتمد الاستثناءات؟"
+      "ar": "ما الإعدادات الأساسية المطبقة على كل مستأجر، ومن يعتمد الاستثناءات؟"
     },
     {
       "en": "Which third-party apps may users approve themselves, and which need a review?",
@@ -235,11 +235,11 @@
     },
     {
       "en": "Longer log retention and backup by a third party add licence and storage costs.",
-      "ar": "تضيف إطالة حفظ السجلات والنسخ الاحتياطي لدى طرف ثالث تكاليف تراخيص وتخزين."
+      "ar": "تضيف إطالة حفظ السجلات والنسخ الاحتياطي لدى جهة خارجية تكاليف تراخيص وتخزين."
     },
     {
       "en": "A strict baseline can disable features that some teams depend on.",
-      "ar": "قد يعطّل خط الأساس الصارم ميزات تعتمد عليها بعض الفرق."
+      "ar": "قد تعطل الإعدادات الأساسية الصارمة ميزات تعتمد عليها بعض الفرق."
     }
   ],
   "antipatterns": [
@@ -249,21 +249,21 @@
     },
     {
       "en": "Sharing links open to anyone, with no expiry.",
-      "ar": "روابط مشاركة مفتوحة لأي شخص دون مدة انتهاء."
+      "ar": "روابط مشاركة متاحة لأي شخص دون مدة انتهاء."
     },
     {
       "en": "Relying on the provider's recycle bin as the only backup.",
-      "ar": "الاعتماد على سلة المحذوفات لدى المزود بوصفها النسخة الاحتياطية الوحيدة."
+      "ar": "الاعتماد على سلة المحذوفات لدى المزود نسخة احتياطية وحيدة."
     }
   ],
   "verify": [
     {
       "en": "Scan each major tenant against its baseline, and confirm that every deviation has an owner or an approved exception.",
-      "ar": "افحص كل مستأجر رئيسي مقابل خط أساسه، وتأكد من أن لكل انحراف مالكًا أو استثناءً معتمدًا."
+      "ar": "قارن كل مستأجر رئيسي بإعداداته الأساسية، وتأكد من أن لكل انحراف مالكا أو استثناء معتمدا."
     },
     {
       "en": "List the third-party apps with access to mail or files, and confirm that each one was approved and is still used.",
-      "ar": "اعرض التطبيقات الخارجية التي تصل إلى البريد أو الملفات، وتأكد من أن كلًا منها معتمد وما زال مستخدمًا."
+      "ar": "اعرض التطبيقات الخارجية التي تصل إلى البريد أو الملفات، وتأكد من أن كلا منها معتمد وما زال مستخدما."
     },
     {
       "en": "Try to sign in with a legacy protocol, and confirm that it is refused.",

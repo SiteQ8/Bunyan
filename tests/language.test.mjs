@@ -21,15 +21,18 @@ const dataFiles = walk(root, (f) => /\/data\/.*\.json$/.test(f) && !f.includes('
 test('the text rules catch what they are meant to catch', () => {
   assert.ok(arabicProblems('هذه جملة. وهذه جملة أخرى.').length, 'a full stop in the middle');
   assert.deepEqual(arabicProblems('هذه جملة، وهذه جملة أخرى.'), []);
-  assert.deepEqual(arabicProblems('طبّق NIST SP 800-207 وA.5.15 وT1110.004 في كل مكان.'), [], 'identifiers keep their dots');
-  assert.ok(arabicProblems('لدينا 16 نمطًا.').length, 'Western digits standing alone');
-  assert.deepEqual(arabicProblems('لدينا ١٦ نمطًا.'), []);
+  assert.deepEqual(arabicProblems('طبق NIST SP 800-207 وA.5.15 وT1110.004 في كل مكان.'), [], 'identifiers keep their dots');
+  assert.ok(arabicProblems('لدينا \u0661\u0666 نمطا.').length, 'Arabic-Indic digits');
+  assert.deepEqual(arabicProblems('لدينا 16 نمطا.'), []);
+  assert.ok(arabicProblems('هذا نمط\u064C واحد.').length, 'a vowel sign');
+  assert.ok(arabicProblems('هذه جملة\u061B وهذه أخرى.').length, 'a semicolon');
+  assert.ok(arabicProblems('هذه جملة ،وهذه أخرى.').length, 'a comma out of its place');
   assert.ok(arabicProblems('ما هذا?').length, 'a Latin question mark');
   assert.ok(englishProblems('Use this - not that.').length, 'a spaced hyphen');
   assert.ok(englishProblems('Security is أمن here.').length, 'Arabic in English');
   assert.ok(universalProblems('a \u2014 b').length, 'an em dash');
-  assert.ok(sameNumbers('Rev 5 and 3 levels', 'المستوى ٣ والإصدار ٥'));
-  assert.ok(!sameNumbers('3 levels', '٤ مستويات'));
+  assert.ok(sameNumbers('Rev 5 and 3 levels', 'المستوى 3 والإصدار 5'));
+  assert.ok(!sameNumbers('3 levels', '4 مستويات'));
 });
 
 test('every bilingual text in the data follows the rules of its language', () => {
@@ -136,7 +139,9 @@ test('diagrams exist in both languages, state the same numbers, and keep each la
         // A line that mixes scripts is reordered by the bidirectional algorithm
         // inside a left to right SVG, so each line holds one script only.
         if (hasArabic(lineText) && /[A-Za-z]/.test(lineText)) problems.push(`${twin}: mixed scripts in "${lineText}"`);
-        if (hasArabic(lineText) && /[0-9]/.test(lineText)) problems.push(`${twin}: Western digits in "${lineText}"`);
+        // For the same reason a number never opens an Arabic line.
+        if (hasArabic(lineText) && /^\s*[0-9]/.test(lineText)) problems.push(`${twin}: a number opens "${lineText}"`);
+        if (/[\u0660-\u0669]/.test(lineText)) problems.push(`${twin}: Arabic-Indic digits in "${lineText}"`);
       }
     }
   }

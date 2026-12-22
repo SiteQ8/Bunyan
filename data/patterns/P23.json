@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Know where and how you use cryptography, keep it behind a few well-managed services instead of inside every application, automate certificates and keys, and plan the move to the post-quantum algorithms that NIST has standardised, starting with data that must stay secret for years.",
-    "ar": "اعرف أين تستخدم التشفير وكيف، واجعله خلف خدمات قليلة مُحكمة الإدارة بدلًا من داخل كل تطبيق، وأتمت الشهادات والمفاتيح، وخطّط للانتقال إلى خوارزميات ما بعد الحوسبة الكمية التي اعتمدها NIST معيارًا، بدءًا بالبيانات التي يجب أن تبقى سرية لسنوات."
+    "ar": "اعرف أين تستخدم التشفير وكيف، واجعله خلف خدمات قليلة محكمة الإدارة بدلا من داخل كل تطبيق، وأتمت الشهادات والمفاتيح، وخطط للانتقال إلى خوارزميات ما بعد الحوسبة الكمية التي اعتمدها NIST معيارا، بدءا بالبيانات التي يجب أن تبقى سرية لسنوات."
   },
   "problem": {
     "en": "Cryptography is spread through applications, devices, libraries, and supplier products, usually without an inventory, so weak algorithms and expiring certificates are found by outages rather than by plans. A future quantum computer will break the public key algorithms in use today, and attackers can record encrypted traffic now to decrypt it later, which already puts long-lived secrets at risk. Changing algorithms is slow when each application implements cryptography its own way.",
-    "ar": "ينتشر التشفير في التطبيقات والأجهزة والمكتبات ومنتجات الموردين دون حصر في العادة، فتُكتشف الخوارزميات الضعيفة والشهادات التي توشك على الانتهاء بالأعطال لا بالخطط، كما سيكسر حاسوب كمي في المستقبل خوارزميات المفتاح العام المستخدمة اليوم، ويستطيع المهاجمون تسجيل الحركة المشفرة الآن لفك تشفيرها لاحقًا، مما يعرّض الأسرار طويلة الأمد للخطر منذ الآن، بينما يصبح تغيير الخوارزميات بطيئًا حين يطبق كل تطبيق التشفير بطريقته الخاصة."
+    "ar": "ينتشر التشفير في التطبيقات والأجهزة والمكتبات ومنتجات الموردين دون حصر في العادة، فتكتشف الخوارزميات الضعيفة والشهادات التي توشك على الانتهاء بالأعطال لا بالخطط، كما سيكسر حاسوب كمي في المستقبل خوارزميات المفتاح العام المستخدمة اليوم، ويستطيع المهاجمون تسجيل الحركة المشفرة الآن لفك تشفيرها لاحقا، مما يعرض الأسرار طويلة الأمد للخطر منذ الآن، بينما يصبح تغيير الخوارزميات بطيئا حين يطبق كل تطبيق التشفير بطريقته الخاصة."
   },
   "useWhen": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "Certificates, keys, and algorithms are managed by hand, application by application.",
-      "ar": "تُدار الشهادات والمفاتيح والخوارزميات يدويًا تطبيقًا بعد تطبيق."
+      "ar": "تدار الشهادات والمفاتيح والخوارزميات يدويا تطبيقا بعد تطبيق."
     },
     {
       "en": "A regulator or a customer asks for a plan for post-quantum cryptography.",
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Build a cryptographic inventory from code, configuration, certificates, and network scans, recorded as a cryptography bill of materials that lists algorithms, key sizes, protocols, and owners. Set a policy for approved algorithms and protocols, such as TLS 1.3 with TLS 1.2 as the minimum, and enforce it at the edge, in the service mesh, and in build pipelines, so that weak choices are caught before they ship.",
-      "ar": "ابنِ حصرًا للتشفير من الشيفرة والإعدادات والشهادات وفحص الشبكة، ووثّقه في قائمة مكونات للتشفير تذكر الخوارزميات وأطوال المفاتيح والبروتوكولات والمالكين، ثم ضع سياسة للخوارزميات والبروتوكولات المعتمدة مثل TLS 1.3 على أن يكون TLS 1.2 الحد الأدنى، وافرضها عند الحافة وفي شبكة الخدمات ومسارات البناء، حتى تُكتشف الخيارات الضعيفة قبل إطلاقها."
+      "ar": "ابن حصرا للتشفير من الشيفرة والإعدادات والشهادات وفحص الشبكة، ووثقه في قائمة مكونات للتشفير تذكر الخوارزميات وأطوال المفاتيح والبروتوكولات والمالكين، ثم ضع سياسة للخوارزميات والبروتوكولات المعتمدة مثل TLS 1.3 على أن يكون TLS 1.2 الحد الأدنى، وافرضها عند الحافة وفي شبكة الخدمات ومسارات البناء، حتى تكتشف الخيارات الضعيفة قبل إطلاقها."
     },
     {
       "en": "Move cryptography behind shared services: a key management service, a certificate service with automated issuance and renewal, and standard libraries, so that changing an algorithm is a change of configuration, not a rewrite. Plan the migration to the NIST post-quantum standards, ML-KEM in FIPS 203 and ML-DSA in FIPS 204, starting with hybrid key exchange for traffic that protects long-lived data, and ask suppliers for their own plans.",
-      "ar": "انقل التشفير إلى خدمات مشتركة، أي خدمة لإدارة المفاتيح وخدمة للشهادات تصدرها وتجددها آليًا ومكتبات قياسية، حتى يصبح تغيير الخوارزمية تغييرًا في الإعدادات لا إعادة كتابة، ثم خطّط للانتقال إلى معايير NIST لما بعد الحوسبة الكمية، أي ML-KEM في FIPS 203 وML-DSA في FIPS 204، بدءًا بتبادل المفاتيح الهجين للحركة التي تحمي بيانات طويلة الأمد، واطلب من الموردين خططهم في ذلك."
+      "ar": "انقل التشفير إلى خدمات مشتركة، أي خدمة لإدارة المفاتيح وخدمة للشهادات تصدرها وتجددها آليا ومكتبات قياسية، حتى يصبح تغيير الخوارزمية تغييرا في الإعدادات لا إعادة كتابة، ثم خطط للانتقال إلى معايير NIST لما بعد الحوسبة الكمية، أي ML-KEM في FIPS 203 وML-DSA في FIPS 204، بدءا بتبادل المفاتيح الهجين للحركة التي تحمي بيانات طويلة الأمد، واطلب من الموردين خططهم في ذلك."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Record where cryptography is used, with algorithms, key sizes, certificates, and owners, as a cryptography bill of materials.",
-        "ar": "وثّق مواضع استخدام التشفير مع الخوارزميات وأطوال المفاتيح والشهادات والمالكين في قائمة مكونات للتشفير."
+        "ar": "وثق مواضع استخدام التشفير مع الخوارزميات وأطوال المفاتيح والشهادات والمالكين في قائمة مكونات للتشفير."
       },
       "nist": [
         "CM-8",
@@ -87,7 +87,7 @@
       },
       "detail": {
         "en": "Issue and renew certificates automatically, alert well before expiry, and keep private keys out of code and tickets.",
-        "ar": "أصدر الشهادات وجددها آليًا، ونبّه قبل انتهائها بوقت كافٍ، وأبعد المفاتيح الخاصة عن الشيفرة والتذاكر."
+        "ar": "أصدر الشهادات وجددها آليا، ونبه قبل انتهائها بوقت كاف، وأبعد المفاتيح الخاصة عن الشيفرة والتذاكر."
       },
       "nist": [
         "SC-17",
@@ -126,7 +126,7 @@
       },
       "detail": {
         "en": "Fail builds that add weak algorithms, and reject weak protocols at load balancers and in the service mesh.",
-        "ar": "أفشل عمليات البناء التي تضيف خوارزميات ضعيفة، وارفض البروتوكولات الضعيفة في موازنات الحمل وشبكة الخدمات."
+        "ar": "أوقف عمليات البناء التي تضيف خوارزميات ضعيفة، وارفض البروتوكولات الضعيفة في موازنات الحمل وشبكة الخدمات."
       },
       "nist": [
         "SA-11",
@@ -144,11 +144,11 @@
       "level": "enhanced",
       "name": {
         "en": "Rank data by how long it must stay secret",
-        "ar": "رتّب البيانات حسب مدة بقائها سرية"
+        "ar": "رتب البيانات حسب مدة بقائها سرية"
       },
       "detail": {
         "en": "Identify data that must stay confidential beyond the next decade, and put its traffic first in the post-quantum plan.",
-        "ar": "حدّد البيانات التي يجب أن تبقى سرية بعد العقد القادم، وضع حركتها في مقدمة خطة ما بعد الحوسبة الكمية."
+        "ar": "حدد البيانات التي يجب أن تبقى سرية بعد العقد القادم، وضع حركتها في مقدمة خطة ما بعد الحوسبة الكمية."
       },
       "nist": [
         "RA-3",
@@ -170,7 +170,7 @@
       },
       "detail": {
         "en": "Use hybrid key exchange that combines a classical algorithm with ML-KEM for traffic that protects long-lived data.",
-        "ar": "استخدم تبادل مفاتيح هجينًا يجمع خوارزمية تقليدية مع ML-KEM للحركة التي تحمي بيانات طويلة الأمد."
+        "ar": "استخدم تبادل مفاتيح هجينا يجمع خوارزمية تقليدية مع ML-KEM للحركة التي تحمي بيانات طويلة الأمد."
       },
       "nist": [
         "SC-8",
@@ -191,7 +191,7 @@
       },
       "detail": {
         "en": "Ask critical suppliers when they will support the NIST post-quantum standards, and make it a condition of new contracts.",
-        "ar": "اسأل الموردين الحرجين متى سيدعمون معايير NIST لما بعد الحوسبة الكمية، واجعل ذلك شرطًا في العقود الجديدة."
+        "ar": "اسأل الموردين الحرجين متى سيدعمون معايير NIST لما بعد الحوسبة الكمية، واجعل ذلك شرطا في العقود الجديدة."
       },
       "nist": [
         "SR-3",
@@ -210,31 +210,31 @@
     },
     {
       "en": "Which algorithms and protocols are approved, and by what date must the weak ones be gone?",
-      "ar": "ما الخوارزميات والبروتوكولات المعتمدة، وبأي تاريخ يجب أن يختفي الضعيف منها؟"
+      "ar": "ما الخوارزميات والبروتوكولات المعتمدة، ومتى يجب أن يختفي الضعيف منها؟"
     },
     {
       "en": "Will you move to post-quantum algorithms through hybrid modes first, and where will you start?",
-      "ar": "هل ستنتقل إلى خوارزميات ما بعد الحوسبة الكمية عبر الأنماط الهجينة أولًا، ومن أين ستبدأ؟"
+      "ar": "هل ستنتقل إلى خوارزميات ما بعد الحوسبة الكمية عبر الأنماط الهجينة أولا، ومن أين ستبدأ؟"
     }
   ],
   "tradeoffs": [
     {
       "en": "Post-quantum keys and signatures are larger, which affects bandwidth, storage, and some older devices.",
-      "ar": "مفاتيح ما بعد الحوسبة الكمية وتواقيعها أكبر حجمًا، مما يؤثر في عرض النطاق والتخزين وبعض الأجهزة القديمة."
+      "ar": "مفاتيح ما بعد الحوسبة الكمية وتواقيعها أكبر حجما، مما يؤثر في عرض النطاق والتخزين وبعض الأجهزة القديمة."
     },
     {
       "en": "Hybrid modes add complexity for a period, in exchange for safety if either algorithm fails.",
-      "ar": "تضيف الأنماط الهجينة تعقيدًا لفترة، مقابل الأمان إذا أخفقت إحدى الخوارزميتين."
+      "ar": "تضيف الأنماط الهجينة تعقيدا لفترة، لكنها تحميك إذا أخفقت إحدى الخوارزميتين."
     },
     {
       "en": "Central cryptographic services make change easy but become critical dependencies that need high availability.",
-      "ar": "تسهّل خدمات التشفير المركزية التغيير، لكنها تصبح اعتماديات حرجة تحتاج إلى توافرية عالية."
+      "ar": "تسهل خدمات التشفير المركزية التغيير، لكنها تصبح اعتماديات حرجة تحتاج إلى توافر عال."
     }
   ],
   "antipatterns": [
     {
       "en": "Certificates tracked in a spreadsheet and renewed by hand.",
-      "ar": "شهادات تُتابع في جدول بيانات وتُجدَّد يدويًا."
+      "ar": "شهادات تتابع في جدول بيانات وتجدد يدويا."
     },
     {
       "en": "Each application choosing and hard-coding its own algorithms.",
@@ -248,15 +248,15 @@
   "verify": [
     {
       "en": "Scan your external endpoints, and confirm that none accepts protocols or ciphers outside the policy.",
-      "ar": "افحص نقاط الوصول الخارجية، وتأكد من أن أيًا منها لا يقبل بروتوكولات أو خوارزميات خارج السياسة."
+      "ar": "افحص نقاط الوصول الخارجية، وتأكد من أن أيا منها لا يقبل بروتوكولات أو خوارزميات خارج السياسة."
     },
     {
       "en": "List the certificates that expire in the next thirty days, and confirm that each one will renew automatically.",
-      "ar": "اعرض الشهادات التي تنتهي خلال الأيام الثلاثين القادمة، وتأكد من أن كلًا منها سيتجدد آليًا."
+      "ar": "اعرض الشهادات التي تنتهي خلال الأيام الثلاثين القادمة، وتأكد من أن كلا منها سيتجدد آليا."
     },
     {
       "en": "Pick an application and change its key exchange algorithm through configuration alone, in a test environment.",
-      "ar": "اختر تطبيقًا وغيّر خوارزمية تبادل المفاتيح فيه عبر الإعدادات وحدها في بيئة اختبار."
+      "ar": "اختر تطبيقا وغير خوارزمية تبادل المفاتيح فيه عبر الإعدادات وحدها في بيئة اختبار."
     }
   ],
   "attack": [

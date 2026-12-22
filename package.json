@@ -1,7 +1,7 @@
 {
   "name": "bunyan",
   "version": "0.8.0",
-  "description": "Learn security architecture, then design it well. An open handbook, pattern catalogue, and design advisor in English and Arabic.",
+  "description": "A handbook, a catalogue of patterns and a design advisor for security architecture, in English and Arabic.",
   "license": "MIT",
   "author": "Ali AlEnezi",
   "type": "module",

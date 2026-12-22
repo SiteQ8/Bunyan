@@ -2,6 +2,15 @@
 
 All notable changes to Bunyan are listed here. The project follows semantic versioning.
 
+## Unreleased
+
+- The Arabic was read again from the first page to the last, and sentences that read like a translation were written anew. It carries no vowel signs, its numbers use the digits 0 to 9, and its terms agree with the author's book. The drawings carry the same words, and the tests check the new rules.
+- Dates on the sheet and in the brief are written in words, because a date with hyphens changes its order inside an Arabic line.
+- Every drawing keeps its labels at 13px or more, on a wide screen as well as on a phone, and the title of a zone stands in the middle of its zone.
+- The board of patterns is on the page from the start instead of appearing on the way down, and a row that an answer changed lights up once.
+- An About page in two languages, a short notice on the first visit and a tour of the advisor.
+- The project says that a control is mapped to CIS Controls only where it has a match, which is true of 198 of the 260 controls.
+
 ## 0.8.0, 2026-11-06
 
 - A new look for the whole site: Albert Sans with Noto Kufi Arabic, five type sizes, forest ink on plain paper, a lime fill for the action in hand, and red kept for marking up threats. The grid paper, outlined boxes, pills and thin rules are gone, and every colour, size and space comes from one set of tokens.
@@ -73,4 +82,4 @@ The first public release.
 - Sixteen security architecture patterns, each with controls at three levels mapped to NIST SP 800-53 Rev 5, CIS Controls v8.1, and ISO/IEC 27001:2022, and a diagram in each language.
 - A design advisor that asks nine questions, recommends patterns with the reason for each, lists the threats to model first, draws the architecture as a floor plan, and exports a brief in either language.
 - Four templates, three design exercises with worked answers, and a glossary of 68 terms.
-- Tests for data integrity, bilingual completeness, the writing rules, generated files, and the behaviour of the advisor, with a weekly check of every external link.
+- Tests for data integrity, bilingual completeness, the writing rules, the built pages, and the behaviour of the advisor, with a weekly check of every external link.

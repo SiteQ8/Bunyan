@@ -57,7 +57,7 @@
   --step-ui: 1rem;
   --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
   --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
-  --step-head: clamp(2rem, 1.3rem + 3.2vw, 4.5rem);
+  --step-head: clamp(2rem, 1.5rem + 2vw, 3.25rem);
   --leading: 1.5;
   --leading-head: 1.04;
 
@@ -93,7 +93,6 @@
   --measure-title-wide: 22ch;
   --measure-text: 60ch;
   --measure-wide: 44rem;
-  --measure-lead: 52rem;
   --col-narrow: 20rem;
   --col: 22rem;
   --col-wide: 26rem;
@@ -117,9 +116,7 @@
   --fade-out: 150ms;
   --press: 160ms;
   --fade: 200ms;
-  --flap: 460ms;
   --flash: 1200ms;
-  --stagger: 40ms;
   color-scheme: light;
 }
 
@@ -153,6 +150,11 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: clip;
 }
 
 html {
@@ -376,7 +378,13 @@ main > .notice {
   gap: var(--s1);
 }
 
-.lang {
+/* What the script writes joins the row it stands in. */
+.set {
+  display: contents;
+}
+
+.lang,
+.tour {
   display: inline-flex;
   align-items: center;
   min-height: var(--target);
@@ -384,6 +392,11 @@ main > .notice {
   font-size: var(--step-ui);
   font-weight: 500;
   text-decoration: none;
+}
+
+.tour {
+  border: 0;
+  background: transparent;
 }
 
 .theme {
@@ -430,6 +443,19 @@ main > .notice {
     grid-area: nav;
     justify-content: space-between;
     gap: var(--s3);
+  }
+}
+
+/* A small phone shows the name in the language of the page only. */
+@media (max-width: 29.99rem) {
+  html[lang="ar"] .masthead .brand-en,
+  html:not([lang="ar"]) .masthead .brand-ar {
+    display: none;
+  }
+
+  .lang,
+  .tour {
+    padding-inline: var(--s2);
   }
 }
 
@@ -1617,7 +1643,7 @@ main > .board {
 }
 
 .threats h2,
-.about-title {
+.about h2 {
   font-size: var(--step-lead);
   line-height: 1.2;
 }
@@ -1638,25 +1664,12 @@ main > .board {
 
 .tlist > li {
   display: grid;
-  grid-template-columns: var(--s4) minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
   column-gap: var(--s3);
   row-gap: var(--s1);
   padding-bottom: var(--s5);
   break-inside: avoid;
-}
-
-.tdot {
-  width: var(--s4);
-  height: var(--s4);
-  align-self: start;
-  margin-top: calc(var(--underline) * 1.4);
-  border-radius: 50%;
-  background: var(--tint-strong);
-}
-
-.tlist > li:has([aria-pressed="true"]) .tdot {
-  background: var(--red);
 }
 
 .ttitle {
@@ -1673,7 +1686,7 @@ main > .board {
 }
 
 .tline {
-  grid-column: 2 / -1;
+  grid-column: 1 / -1;
   color: var(--muted);
   font-size: var(--step-small);
   line-height: 1.5;
@@ -1706,50 +1719,47 @@ main > .board {
   text-decoration: none;
 }
 
-.tline .mark-btn {
-  grid-column: 2 / -1;
-}
-
 @media (max-width: 47.99rem) {
   .tlist > li {
-    grid-template-columns: var(--s4) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .tby {
-    grid-column: 2;
     text-align: start;
     white-space: normal;
   }
 }
 
-/* What Bunyan is: a lead line over four short columns. */
+/* What Bunyan is: a short paragraph over four answers. */
 
 .about {
   padding-block: var(--s9) 0;
 }
 
 .about-lead {
-  max-width: var(--measure-lead);
-  font-size: var(--step-lead);
-  line-height: 1.3;
+  max-width: var(--measure-wide);
+  margin-top: var(--s4);
+  font-size: var(--step-body);
+  line-height: 1.6;
 }
 
 .about-cols {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--s7) var(--s5);
-  margin-top: var(--s8);
+  gap: var(--s6) var(--s7);
+  margin-top: var(--s7);
+}
+
+.about-cols h3 {
+  font-size: var(--step-ui);
+  font-weight: 600;
 }
 
 .about-cols p {
+  margin-top: var(--s2);
   color: var(--muted);
   font-size: var(--step-ui);
-  line-height: 1.5;
-}
-
-.about-cols strong {
-  color: var(--ink);
-  font-weight: 600;
+  line-height: 1.6;
 }
 
 html[lang="ar"] .about-cols p,
@@ -1790,6 +1800,7 @@ html[lang="ar"] .about-lead {
 @media (max-width: 47.99rem) {
   .colophon {
     flex-direction: column;
+    align-items: flex-start;
     gap: var(--s2);
   }
 }
@@ -2410,6 +2421,12 @@ html[lang="ar"] .about-lead {
   }
 }
 
+/* Arabic letters carry marks above and below, so their lines stand further apart. */
+
+html[lang="ar"] :is(.isum, .items p, .steps p, .term dd, .tline, .plan-note, .help, .maps, .threats > p) {
+  line-height: 1.7;
+}
+
 /* Feedback: hover colour only where a pointer hovers, a press you can feel. */
 
 @media (hover: hover) and (pointer: fine) {
@@ -2442,6 +2459,7 @@ html[lang="ar"] .about-lead {
 
   .nav a:hover,
   .lang:hover,
+  .tour:hover,
   .theme:hover {
     color: var(--ink);
     background: var(--tint);
@@ -2483,6 +2501,7 @@ html[lang="ar"] .about-lead {
   .quiz-option,
   .theme,
   .lang,
+  .tour,
   .plist summary {
     transition:
       background-color var(--quick) ease,
@@ -2526,80 +2545,8 @@ html[lang="ar"] .about-lead {
     animation: panel-in var(--fade) var(--ease-out);
   }
 
-  .plist > li.flash > details > summary {
+  .plist > li:is(.flash, .fresh) > details > summary {
     animation: rowflash var(--flash) ease;
-  }
-}
-
-/* The signature move: the board's rows turn over like a departure board, once
-   when the board first comes into view and again for each row an answer
-   changes. A board that starts on screen is never hidden, and nothing moves
-   for a reader who asks for less motion, or on paper. */
-
-@media screen and (prefers-reduced-motion: no-preference) {
-  .board.reveal:not(.in) .plist > li {
-    opacity: 0;
-  }
-
-  .board.in:not(.shown) .plist > li,
-  .board.shown .plist > li.flap {
-    animation: flap var(--flap) var(--ease-out) both;
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(n + 13) {
-    animation-delay: calc(var(--stagger) * 12);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(2) {
-    animation-delay: calc(var(--stagger) * 1);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(3) {
-    animation-delay: calc(var(--stagger) * 2);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(4) {
-    animation-delay: calc(var(--stagger) * 3);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(5) {
-    animation-delay: calc(var(--stagger) * 4);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(6) {
-    animation-delay: calc(var(--stagger) * 5);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(7) {
-    animation-delay: calc(var(--stagger) * 6);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(8) {
-    animation-delay: calc(var(--stagger) * 7);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(9) {
-    animation-delay: calc(var(--stagger) * 8);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(10) {
-    animation-delay: calc(var(--stagger) * 9);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(11) {
-    animation-delay: calc(var(--stagger) * 10);
-  }
-
-  .board.in:not(.shown) .plist > li:nth-child(12) {
-    animation-delay: calc(var(--stagger) * 11);
-  }
-}
-
-@keyframes flap {
-  from {
-    opacity: 0;
-    transform: perspective(calc(var(--measure-wide) - var(--s4))) rotateX(-75deg);
-    transform-origin: 50% 0;
   }
 }
 
@@ -2723,7 +2670,7 @@ html[lang="ar"] .about-lead {
 
   .board {
     margin: 0;
-    padding: 0;
+    padding: 3mm 0 0; /* room for the marks above the first Arabic line of the page */
   }
 
   .plist > li > details > summary {

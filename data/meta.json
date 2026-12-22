@@ -2,15 +2,15 @@
   "project": {
     "name": {
       "en": "Bunyan",
-      "ar": "بُنيان"
+      "ar": "بنيان"
     },
     "tagline": {
       "en": "Learn security architecture, then design it well.",
-      "ar": "تعلّم معمارية الأمن السيبراني ثم صمّمها بإتقان."
+      "ar": "تعلم معمارية الأمن السيبراني ثم صممها بإتقان."
     },
     "description": {
-      "en": "An open handbook, pattern catalogue, and design advisor for security architecture, in English and Arabic.",
-      "ar": "دليل مفتوح وفهرس للأنماط ومستشار للتصميم في معمارية الأمن السيبراني، باللغتين العربية والإنجليزية."
+      "en": "A handbook, a catalogue of patterns and a design advisor for security architecture, in English and Arabic.",
+      "ar": "دليل وفهرس للأنماط ومستشار للتصميم في معمارية الأمن السيبراني، بالعربية والإنجليزية."
     },
     "repo": "https://github.com/SiteQ8/Bunyan",
     "site": "https://bunyan.3li.info/",
@@ -108,8 +108,8 @@
         "ar": "ما معمارية الأمن السيبراني"
       },
       "summary": {
-        "en": "What the discipline covers, what an architect produces, and how the work fits around delivery.",
-        "ar": "ما يشمله هذا التخصص وما ينتجه المعماري وكيف يتكامل عمله مع التسليم."
+        "en": "What the discipline covers, what an architect produces, and where the work sits in a project.",
+        "ar": "ما يشمله هذا التخصص وما ينتجه المعماري وموقع عمله من المشروع."
       }
     },
     {
@@ -120,7 +120,7 @@
       },
       "summary": {
         "en": "Sixteen principles that good designs share, and how to handle the ones that pull against each other.",
-        "ar": "ستة عشر مبدأً تشترك فيها التصاميم الجيدة، وكيف تتعامل مع المبادئ التي يعارض بعضها بعضًا."
+        "ar": "ستة عشر مبدأ تشترك فيها التصاميم الجيدة، وكيف تتعامل مع المبادئ التي يعارض بعضها بعضا."
       }
     },
     {
@@ -131,7 +131,7 @@
       },
       "summary": {
         "en": "Which framework answers which question, from NIST CSF and SABSA to IEC 62443 and the Gulf regulations.",
-        "ar": "أي إطار يجيب عن أي سؤال، من NIST CSF وSABSA إلى IEC 62443 وتشريعات دول الخليج."
+        "ar": "أي إطار يجيب عن أي سؤال، من NIST CSF وSABSA إلى IEC 62443 وتشريعات دول الخليج العربي."
       }
     },
     {
@@ -142,7 +142,7 @@
       },
       "summary": {
         "en": "Four questions, STRIDE, attack trees, and how to turn threats into design decisions.",
-        "ar": "أربعة أسئلة ونموذج STRIDE وأشجار الهجوم، وكيف تحوّل التهديدات إلى قرارات تصميمية."
+        "ar": "أربعة أسئلة ونموذج STRIDE وأشجار الهجوم، وكيف تحول التهديدات إلى قرارات تصميمية."
       }
     },
     {
@@ -152,8 +152,8 @@
         "ar": "منهجية التصميم"
       },
       "summary": {
-        "en": "Six steps from business context to a reviewed, verifiable design, with decision records along the way.",
-        "ar": "ست خطوات من سياق الأعمال إلى تصميم مُراجَع يمكن التحقق منه، مع سجلات للقرارات على امتداد الطريق."
+        "en": "Six steps from business context to a reviewed, verifiable design, with each decision recorded as it is made.",
+        "ar": "ست خطوات من سياق العمل إلى تصميم مراجع يمكن التحقق منه، ويوثق كل قرار فيها وقت اتخاذه."
       }
     },
     {
@@ -188,7 +188,7 @@
       },
       "summary": {
         "en": "A bank launches a mobile app with payments, partner APIs, and a regulator watching.",
-        "ar": "يطلق بنك تطبيقًا للهاتف فيه مدفوعات وواجهات برمجية للشركاء، والجهة الرقابية تتابع."
+        "ar": "يطلق بنك تطبيقا للهاتف فيه مدفوعات وواجهات برمجية للشركاء، والجهة الرقابية تتابع."
       },
       "advisor": "s=digital&h=hybrid&x=public.partners&d=regulated&o=pci.bank.national&a=critical&m=outsourced&b=inhouse.containers&l=enhanced"
     },
@@ -224,7 +224,7 @@
       },
       "summary": {
         "en": "A telecom operator's agent can change plans and replace SIM cards, so every action must carry the customer's authority.",
-        "ar": "يستطيع وكيل شركة اتصالات تغيير الباقات واستبدال الشرائح، لذا يجب أن يحمل كل إجراء صلاحيات العميل."
+        "ar": "يستطيع وكيل في شركة اتصالات تغيير الباقات واستبدال الشرائح، لذلك يجب أن ينفذ كل إجراء بصلاحيات العميل صاحبه."
       },
       "advisor": "s=ai&h=hybrid&x=public.vendors&d=regulated&o=national.privacy&a=high&m=small&b=inhouse.saas&l=enhanced"
     },
@@ -236,7 +236,7 @@
       },
       "summary": {
         "en": "A citizen portal moves to a local cloud region, with classified data, an integrator, and a directory that stays on premises.",
-        "ar": "تنتقل بوابة للخدمات الحكومية إلى منطقة سحابية محلية، مع بيانات مصنفة ومتكامل خارجي ودليل يبقى في مقر الوزارة."
+        "ar": "تنتقل بوابة للخدمات الحكومية إلى منطقة سحابية محلية، وفيها بيانات مصنفة وشركة منفذة ودليل مستخدمين يبقى في مقر الوزارة."
       },
       "advisor": "s=digital&h=hybrid&x=public.vendors&d=regulated&o=national.privacy&a=high&m=outsourced&b=inhouse.saas&l=foundation"
     },
@@ -248,7 +248,7 @@
       },
       "summary": {
         "en": "Payment files, partner banks, and SWIFT messages flow through one hub that must never change or duplicate a payment.",
-        "ar": "تمر ملفات المدفوعات والبنوك الشريكة ورسائل SWIFT عبر مركز واحد يجب ألا يغيّر أي دفعة أو يكررها."
+        "ar": "تمر ملفات المدفوعات ورسائل SWIFT ومعاملات البنوك الشريكة عبر مركز واحد يجب ألا يغير أي دفعة أو يكررها."
       },
       "advisor": "s=api&h=hybrid&x=partners&d=regulated&o=pci.swift.bank.national&a=critical&m=large&b=inhouse.containers&l=advanced"
     }
@@ -262,7 +262,7 @@
       },
       "summary": {
         "en": "The main deliverable: context, requirements, views, controls, decisions, and residual risk.",
-        "ar": "المُخرَج الرئيسي الذي يضم السياق والمتطلبات والمناظير والضوابط والقرارات والمخاطر المتبقية."
+        "ar": "المخرج الرئيسي الذي يضم السياق والمتطلبات والمناظير والضوابط والقرارات والمخاطر المتبقية."
       }
     },
     {
@@ -306,7 +306,7 @@
     },
     "navDesign": {
       "en": "Design",
-      "ar": "صمّم"
+      "ar": "صمم"
     },
     "navPatterns": {
       "en": "Patterns",
@@ -314,7 +314,7 @@
     },
     "navLearn": {
       "en": "Learn",
-      "ar": "تعلّم"
+      "ar": "تعلم"
     },
     "navGlossary": {
       "en": "Glossary",
@@ -330,15 +330,15 @@
     },
     "themeLabel": {
       "en": "Switch between light and dark",
-      "ar": "بدّل بين الوضعين الفاتح والداكن"
+      "ar": "بدل بين الوضعين الفاتح والداكن"
     },
     "designTitle": {
       "en": "Describe your system and get a design",
-      "ar": "صِف نظامك واحصل على تصميم"
+      "ar": "صف نظامك واحصل على تصميم"
     },
     "designIntro": {
-      "en": "Answer nine questions, and Bunyan suggests the patterns your design needs, says why each one is there, and draws the result as a floor plan, all inside your browser.",
-      "ar": "أجب عن تسعة أسئلة، فيقترح بُنيان الأنماط التي يحتاجها تصميمك ويبيّن سبب وجود كل منها، ثم يرسم النتيجة مخططًا معماريًا، وكل ذلك داخل متصفحك."
+      "en": "Answer nine questions about your system. Bunyan suggests the patterns the design needs, says why each one is there and draws the result as a floor plan, all in your browser.",
+      "ar": "أجب عن تسعة أسئلة عن نظامك، فيقترح بنيان الأنماط التي يحتاج إليها التصميم ويبين سبب وجود كل منها، ثم يرسم النتيجة مخططا معماريا داخل متصفحك."
     },
     "projectPlaceholder": {
       "en": "Untitled system",
@@ -354,11 +354,11 @@
     },
     "linkCopied": {
       "en": "Link copied",
-      "ar": "نُسخ الرابط"
+      "ar": "الرابط منسوخ"
     },
     "download": {
       "en": "Download brief",
-      "ar": "نزّل الملخص"
+      "ar": "نزل الملخص"
     },
     "print": {
       "en": "Print sheet",
@@ -418,7 +418,7 @@
     },
     "legendDoors": {
       "en": "A door is a point where policy is enforced.",
-      "ar": "الباب موضع تُنفَّذ فيه السياسة."
+      "ar": "الباب موضع تطبق فيه السياسة."
     },
     "legendEssential": {
       "en": "Solid: essential",
@@ -438,15 +438,15 @@
     },
     "legendFresh": {
       "en": "Green edge: changed by your last answer.",
-      "ar": "حافة خضراء: غيّرها جوابك الأخير."
+      "ar": "إطار أخضر: تغير مع جوابك الأخير."
     },
     "legendFoundations": {
       "en": "The band below holds the foundations every zone stands on.",
-      "ar": "يحمل الشريط السفلي الأساسات التي تقوم عليها كل المناطق."
+      "ar": "في الشريط السفلي الأساسات التي تقوم عليها كل المناطق."
     },
     "legendVault": {
       "en": "The vault is reachable in one direction only.",
-      "ar": "لا يمكن الوصول إلى الخزنة إلا في اتجاه واحد."
+      "ar": "الوصول إلى الخزنة في اتجاه واحد فقط."
     },
     "resultsTitle": {
       "en": "Patterns for this design",
@@ -474,7 +474,7 @@
     },
     "readPattern": {
       "en": "Read the full pattern",
-      "ar": "اقرأ النمط كاملًا"
+      "ar": "اقرأ النمط كاملا"
     },
     "threatsTitle": {
       "en": "Threats to model first",
@@ -486,7 +486,7 @@
     },
     "threatsMitigated": {
       "en": "Addressed by",
-      "ar": "يعالجها"
+      "ar": "يعالجه"
     },
     "patternsTitle": {
       "en": "Pattern index",
@@ -494,7 +494,7 @@
     },
     "patternsIntro": {
       "en": "Thirty-two patterns, each with the problem it solves, the design, controls at three levels, and how to verify it.",
-      "ar": "اثنان وثلاثون نمطًا، يضم كل منها المشكلة التي يحلها والتصميم والضوابط على ثلاثة مستويات وطريقة التحقق منه."
+      "ar": "اثنان وثلاثون نمطا، وفي كل منها المشكلة التي يحلها والتصميم والضوابط على ثلاثة مستويات وطريقة التحقق منه."
     },
     "colDomain": {
       "en": "Domain",
@@ -550,11 +550,11 @@
     },
     "learnTitle": {
       "en": "Learn",
-      "ar": "تعلّم"
+      "ar": "تعلم"
     },
     "learnIntro": {
       "en": "Read the handbook in order, practise on the exercises, and use the templates at work.",
-      "ar": "اقرأ الدليل بالترتيب، وتدرّب على التمارين، واستخدم القوالب في عملك."
+      "ar": "اقرأ الدليل بالترتيب، وتدرب على التمارين، واستخدم القوالب في عملك."
     },
     "handbookTitle": {
       "en": "Handbook",
@@ -574,7 +574,7 @@
     },
     "practiceTitle": {
       "en": "Practise with related tools",
-      "ar": "تدرّب بأدوات ذات صلة"
+      "ar": "تدرب بأدوات ذات صلة"
     },
     "openOnGitHub": {
       "en": "Read on GitHub",
@@ -586,7 +586,7 @@
     },
     "glossaryIntro": {
       "en": "The terms used across Bunyan, in English and Arabic, each with the pattern where it matters most.",
-      "ar": "المصطلحات المستخدمة في بُنيان بالإنجليزية والعربية، ولكل منها النمط الذي يرتبط به أكثر من غيره."
+      "ar": "المصطلحات المستخدمة في بنيان بالإنجليزية والعربية، ولكل منها النمط الذي يرتبط به أكثر من غيره."
     },
     "glossarySearch": {
       "en": "Search terms",
@@ -594,27 +594,27 @@
     },
     "glossaryEmpty": {
       "en": "No term matches your search. Try a shorter word.",
-      "ar": "لا يوجد مصطلح يطابق بحثك، فجرّب كلمة أقصر."
+      "ar": "لا يوجد مصطلح يطابق بحثك، فجرب كلمة أقصر."
     },
     "footerLicense": {
-      "en": "Open source under the MIT license.",
-      "ar": "مفتوح المصدر بموجب رخصة MIT."
+      "en": "Released under the MIT license.",
+      "ar": "ينشر برخصة MIT."
     },
     "footerMaintainer": {
-      "en": "Maintained by Ali AlEnezi.",
-      "ar": "يشرف عليه علي العنزي."
+      "en": "By Ali AlEnezi.",
+      "ar": "من إعداد علي العنزي."
     },
     "footerSource": {
-      "en": "Source on GitHub",
-      "ar": "المصدر على GitHub"
+      "en": "Code on GitHub",
+      "ar": "الشيفرة على GitHub"
     },
     "footerPrivacy": {
-      "en": "Nothing you enter leaves your browser.",
-      "ar": "لا يغادر أي شيء تُدخله متصفحك."
+      "en": "What you type here stays in your browser.",
+      "ar": "ما تكتبه هنا يبقى في متصفحك."
     },
     "notFound": {
       "en": "That page does not exist. Here is the design advisor instead.",
-      "ar": "هذه الصفحة غير موجودة، لذا نعرض لك مستشار التصميم بدلًا منها."
+      "ar": "هذه الصفحة غير موجودة، فهذا مستشار التصميم بدلا منها."
     },
     "navQuiz": {
       "en": "Quiz",
@@ -622,7 +622,7 @@
     },
     "planHint": {
       "en": "Point at any piece of the plan, or tap it, to see which pattern put it there and why. From the keyboard, focus the plan and move through it with the arrow keys.",
-      "ar": "أشر إلى أي عنصر في المخطط أو انقر عليه لترى النمط الذي وضعه هناك وسبب وضعه، ومن لوحة المفاتيح انتقل إلى المخطط وتنقّل بين عناصره بمفاتيح الأسهم."
+      "ar": "أشر إلى أي عنصر في المخطط أو انقر عليه لترى النمط الذي وضعه هناك وسبب وضعه، ومن لوحة المفاتيح انتقل إلى المخطط وتنقل بين عناصره بمفاتيح الأسهم."
     },
     "planHintTouch": {
       "en": "Tap any piece of the plan to see which pattern put it there and why.",
@@ -650,19 +650,19 @@
     },
     "changesTitle": {
       "en": "What your answer changed",
-      "ar": "ما الذي غيّره جوابك"
+      "ar": "ما الذي غيره جوابك"
     },
     "changeAdded": {
       "en": "{pattern} joins the design as {priority}",
-      "ar": "انضم {pattern} إلى التصميم بأولوية {priority}"
+      "ar": "دخل {pattern} في التصميم: {priority}"
     },
     "changeRemoved": {
       "en": "{pattern} is no longer needed",
-      "ar": "لم يعد {pattern} ضروريًا"
+      "ar": "لم يعد التصميم يحتاج إلى {pattern}"
     },
     "changeMoved": {
       "en": "{pattern} is now {priority}",
-      "ar": "صارت أولوية {pattern} {priority}"
+      "ar": "أولوية {pattern} الآن: {priority}"
     },
     "changeNone": {
       "en": "The patterns stay the same.",
@@ -670,15 +670,15 @@
     },
     "changesAdded": {
       "en": "{n} added",
-      "ar": "أُضيف {n}"
+      "ar": "أضيف {n}"
     },
     "changesMoved": {
       "en": "{n} changed priority",
-      "ar": "تغيّرت أولوية {n}"
+      "ar": "تغيرت أولوية {n}"
     },
     "changesRemoved": {
       "en": "{n} removed",
-      "ar": "أُزيل {n}"
+      "ar": "أزيل {n}"
     },
     "changeShow": {
       "en": "Show each change",
@@ -686,7 +686,7 @@
     },
     "examplesTitle": {
       "en": "Try an example",
-      "ar": "جرّب مثالًا"
+      "ar": "جرب مثالا"
     },
     "quizTitle": {
       "en": "Test yourself",
@@ -694,7 +694,7 @@
     },
     "quizIntro": {
       "en": "Ten questions drawn from the patterns and threats in Bunyan. Pick the pattern that fits, then read why.",
-      "ar": "عشرة أسئلة مأخوذة من أنماط بُنيان وتهديداته، فاختر النمط المناسب ثم اقرأ السبب."
+      "ar": "عشرة أسئلة مأخوذة من أنماط بنيان وتهديداته، فاختر النمط المناسب ثم اقرأ السبب."
     },
     "quizProblem": {
       "en": "Which pattern answers this problem?",
@@ -714,7 +714,7 @@
     },
     "quizWrong": {
       "en": "Not quite. The best answer is",
-      "ar": "ليست هذه الإجابة الأدق، فالأدق هو"
+      "ar": "ليست الإجابة الأدق، والأدق هو"
     },
     "quizNext": {
       "en": "Next question",
@@ -734,11 +734,11 @@
     },
     "quizAgain": {
       "en": "Try another round",
-      "ar": "جرّب جولة أخرى"
+      "ar": "جرب جولة أخرى"
     },
     "quizKeys": {
       "en": "Press 1 to 4 to answer, and Enter to go on.",
-      "ar": "اضغط من ١ إلى ٤ للإجابة، ثم Enter للمتابعة."
+      "ar": "اضغط من 1 إلى 4 للإجابة، ثم Enter للمتابعة."
     },
     "examplesTab": {
       "en": "Examples",
@@ -766,43 +766,43 @@
     },
     "aboutTitle": {
       "en": "About Bunyan",
-      "ar": "عن بُنيان"
+      "ar": "عن بنيان"
     },
     "aboutLead": {
-      "en": "Bunyan is an open handbook, pattern catalogue and design advisor for security architecture, written in English and Arabic side by side, so that a team can design to one plan in either language.",
-      "ar": "بُنيان دليل مفتوح وفهرس للأنماط ومستشار للتصميم في معمارية الأمن السيبراني، كُتب باللغتين العربية والإنجليزية جنبًا إلى جنب، لذا يستطيع الفريق أن يصمم وفق مخطط واحد بأي من اللغتين."
+      "en": "Bunyan is a handbook, a catalogue of patterns and a design advisor for security architecture. Every text in it is written in English and in Arabic, so a team can work from one plan in either language.",
+      "ar": "بنيان دليل وفهرس للأنماط ومستشار للتصميم في معمارية الأمن السيبراني، وكل نص فيه مكتوب بالعربية والإنجليزية، فيعمل الفريق على مخطط واحد بأي من اللغتين."
     },
     "aboutWhoHead": {
-      "en": "Who it is for.",
-      "ar": "لمن صُمّم"
+      "en": "Who it is for",
+      "ar": "لمن هو"
     },
     "aboutWho": {
-      "en": "Security architects, the engineers who design and run systems, and students learning the craft. Reviewers use it to ask sharper questions of a design.",
-      "ar": "لمعماريي الأمن والمهندسين الذين يصممون الأنظمة ويشغّلونها والطلاب الذين يتعلمون هذه الصنعة، بينما يستخدمه المراجعون لطرح أسئلة أدق على أي تصميم."
+      "en": "Security architects, the engineers who design and run systems, and students. Reviewers use it to ask better questions about a design.",
+      "ar": "لمعماريي الأمن وللمهندسين الذين يصممون الأنظمة ويشغلونها وللطلاب، ويستعين به المراجع ليسأل عن التصميم أسئلة أدق."
     },
     "aboutWhatHead": {
-      "en": "What it holds.",
-      "ar": "ما الذي يضمه"
+      "en": "What it holds",
+      "ar": "ما فيه"
     },
     "aboutWhat": {
-      "en": "Patterns with controls at three levels, each mapped to NIST SP 800-53, CIS Controls and ISO/IEC 27001, alongside a handbook, design exercises, templates, a glossary and a quiz.",
-      "ar": "أنماط بضوابط على ثلاثة مستويات، يرتبط كل منها بمعايير NIST SP 800-53 وCIS Controls وISO/IEC 27001، إلى جانب دليل وتمارين تصميم وقوالب ومعجم مصطلحات واختبار."
+      "en": "Patterns with controls at three levels. Each control is mapped to NIST SP 800-53 and ISO/IEC 27001, and to CIS Controls where it has a match. A handbook, design exercises, templates, a glossary and a quiz go with them.",
+      "ar": "أنماط بضوابط على ثلاثة مستويات، ويرتبط كل ضابط بمعياري NIST SP 800-53 وISO/IEC 27001، وبما يقابله في CIS Controls إن وجد، ومعها دليل وتمارين تصميم وقوالب ومصطلحات واختبار."
     },
     "aboutHowHead": {
-      "en": "How it works.",
+      "en": "How it works",
       "ar": "كيف يعمل"
     },
     "aboutHow": {
-      "en": "The advisor runs entirely in your browser. Nothing you type is sent anywhere, and a design travels as a link you can share, print or download as a brief.",
-      "ar": "يعمل المستشار داخل متصفحك بالكامل، فلا يُرسل أي شيء تكتبه إلى أي مكان، وينتقل التصميم رابطًا يمكنك مشاركته أو طباعته أو تنزيله ملخصًا."
+      "en": "The advisor runs in your browser and sends nothing you type. You pass a design on as a link, a printed sheet or a brief you download.",
+      "ar": "يعمل المستشار داخل متصفحك ولا يرسل ما تكتبه إلى أي مكان، وتشارك التصميم رابطا أو لوحة مطبوعة أو ملخصا تنزله."
     },
     "aboutJoinHead": {
-      "en": "How to take part.",
+      "en": "How to take part",
       "ar": "كيف تشارك"
     },
     "aboutJoin": {
-      "en": "Bunyan is open source under the MIT license. Suggest a pattern, correct a control or improve a translation on GitHub.",
-      "ar": "بُنيان مفتوح المصدر بموجب رخصة MIT، ويمكنك اقتراح نمط أو تصحيح ضابط أو تحسين ترجمة على GitHub."
+      "en": "Suggest a pattern, correct a control or improve a translation on GitHub. The MIT license lets you use all of it at work.",
+      "ar": "اقترح نمطا أو صحح ضابطا أو حسن ترجمة على GitHub، ورخصة MIT تتيح لك استخدامه كله في عملك."
     }
   },
   "practice": [
@@ -813,8 +813,8 @@
       },
       "url": "https://siteq8.github.io/Mimar/",
       "summary": {
-        "en": "Draw a system and threat model it with STRIDE in the browser.",
-        "ar": "ارسم نظامًا وانمذج تهديداته بطريقة STRIDE داخل المتصفح."
+        "en": "Draw a system and model its threats with STRIDE in the browser.",
+        "ar": "ارسم النظام وحلل تهديداته بطريقة STRIDE داخل المتصفح."
       }
     },
     {
@@ -825,7 +825,7 @@
       "url": "https://siteq8.github.io/Hisn/",
       "summary": {
         "en": "Security blueprints written as code.",
-        "ar": "مخططات أمنية مكتوبة بوصفها شيفرة."
+        "ar": "مخططات أمنية تكتب نصا كما تكتب الشيفرة."
       }
     },
     {

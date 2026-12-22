@@ -1,5 +1,5 @@
 // Read every data file into one bundle. The build, the tests, and (through the
-// generated docs/data/bunyan.json) the website all start from this bundle.
+// docs/data/bunyan.json that it writes) the website all start from this bundle.
 
 import fs from 'node:fs';
 import path from 'node:path';

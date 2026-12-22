@@ -4,24 +4,24 @@
   "domain": "platform",
   "title": {
     "en": "Cloud landing zone with guardrails",
-    "ar": "منطقة هبوط سحابية بضوابط وقائية"
+    "ar": "بيئة تأسيسية سحابية بحواجز حماية"
   },
   "summary": {
     "en": "Build every cloud workload on a prepared foundation of separate accounts, central identity, organisation-wide guardrails, shared networking, and logging that workload teams cannot switch off.",
-    "ar": "ابنِ كل عبء عمل سحابي على أساس مُعدّ مسبقًا من حسابات منفصلة وهوية مركزية وضوابط وقائية على مستوى المؤسسة وشبكات مشتركة وسجلات لا تستطيع فرق أعباء العمل إيقافها."
+    "ar": "ابن كل حمل عمل سحابي على أساس معد مسبقا من حسابات منفصلة وهوية مركزية وحواجز حماية على مستوى المؤسسة وشبكات مشتركة وسجلات لا تستطيع فرق أحمال العمل إيقافها."
   },
   "problem": {
     "en": "Cloud makes it easy to create resources and just as easy to expose them. Without a foundation, teams share accounts, grant wide permissions, open storage to the internet by mistake, and switch off the logs that would have shown it.",
-    "ar": "تُسهّل الحوسبة السحابية إنشاء الموارد وتُسهّل كشفها بالقدر نفسه، فإذا غاب الأساس تشاركت الفرق الحسابات ومنحت صلاحيات واسعة وكشفت وحدات التخزين على الإنترنت خطأً ثم أوقفت السجلات التي كانت ستكشف ذلك."
+    "ar": "تسهل الحوسبة السحابية إنشاء الموارد وتسهل كشفها بالقدر نفسه، فإذا غاب الأساس تشاركت الفرق الحسابات ومنحت صلاحيات واسعة وكشفت وحدات التخزين على الإنترنت خطأ ثم أوقفت السجلات التي كانت ستكشف ذلك."
   },
   "useWhen": [
     {
       "en": "You run, or are about to run, workloads in a public cloud.",
-      "ar": "تشغّل أعباء عمل في سحابة عامة أو توشك على ذلك."
+      "ar": "تشغل أحمال عمل في سحابة عامة أو توشك على ذلك."
     },
     {
       "en": "Several teams deploy to the cloud independently.",
-      "ar": "تنشر فرق عدة إلى السحابة كلٌّ على حدة."
+      "ar": "تنشر فرق عدة إلى السحابة كل على حدة."
     },
     {
       "en": "Production and non-production share accounts or subscriptions.",
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Use the provider's organisation structure to separate accounts, subscriptions, or projects by workload and environment, with dedicated accounts for security tooling, the log archive, shared networking, and identity. Apply guardrails at the organisation level: preventive policies that forbid what must never happen, such as public storage, disabled logging, or unapproved regions, and detective rules that flag drift from the baseline.",
-      "ar": "استخدم البنية التنظيمية لدى مزود الخدمة لفصل الحسابات أو الاشتراكات أو المشاريع بحسب عبء العمل والبيئة، مع تخصيص حسابات لأدوات الأمن وأرشيف السجلات والشبكات المشتركة والهوية، ثم طبّق الضوابط الوقائية على مستوى المؤسسة، أي سياسات مانعة تحظر ما يجب ألا يحدث أبدًا مثل التخزين المكشوف للعموم وإيقاف السجلات والمناطق السحابية غير المعتمدة، وقواعد كاشفة تنبه إلى أي انحراف عن خط الأساس."
+      "ar": "استخدم البنية التنظيمية لدى مزود الخدمة لفصل الحسابات أو الاشتراكات أو المشاريع بحسب حمل العمل والبيئة، مع تخصيص حسابات لأدوات الأمن وأرشيف السجلات والشبكات المشتركة والهوية، ثم طبق حواجز الحماية على مستوى المؤسسة، أي سياسات مانعة تحظر ما يجب ألا يحدث أبدا مثل التخزين المكشوف للعموم وإيقاف السجلات والمناطق السحابية غير المعتمدة، وقواعد كاشفة تنبه إلى أي انحراف عن الإعدادات الأساسية الآمنة."
     },
     {
       "en": "People sign in through the central identity provider with short-lived role sessions, never with long-lived user keys. Traffic between workloads and to the internet passes through a shared hub where it can be inspected, and the whole foundation is defined as code, reviewed, and deployed through a pipeline, so that it can be rebuilt and audited.",
-      "ar": "يدخل الأشخاص عبر مزود الهوية المركزي بجلسات أدوار قصيرة الأمد لا بمفاتيح مستخدمين طويلة الأمد، وتمر الحركة بين أعباء العمل وإلى الإنترنت عبر مركز مشترك يمكن فحصها فيه، كما يُعرَّف الأساس كله بوصفه شيفرة تُراجَع وتُنشر عبر مسار آلي، فيمكن إعادة بنائه وتدقيقه."
+      "ar": "يدخل الأشخاص عبر مزود الهوية المركزي بجلسات أدوار قصيرة الأمد لا بمفاتيح مستخدمين طويلة الأمد، وتمر الحركة بين أحمال العمل وإلى الإنترنت عبر مركز مشترك يمكن فحصها فيه، كما يكتب الأساس كله شيفرة تراجع وتنشر عبر مسار آلي، فيمكن إعادة بنائه وتدقيقه."
     }
   ],
   "controls": [
@@ -43,11 +43,11 @@
       "level": "foundation",
       "name": {
         "en": "Separate accounts by workload and environment",
-        "ar": "افصل الحسابات بحسب عبء العمل والبيئة"
+        "ar": "افصل الحسابات بحسب حمل العمل والبيئة"
       },
       "detail": {
         "en": "Give each workload and each environment its own account or subscription, and keep production apart from everything else.",
-        "ar": "امنح كل عبء عمل وكل بيئة حسابًا أو اشتراكًا خاصًا به، وأبقِ بيئة الإنتاج منفصلة عن كل ما سواها."
+        "ar": "امنح كل حمل عمل وكل بيئة حسابا أو اشتراكا خاصا به، وأبق بيئة الإنتاج منفصلة عن كل ما سواها."
       },
       "nist": [
         "SC-32"
@@ -65,11 +65,11 @@
       "level": "foundation",
       "name": {
         "en": "Centralise identity with short-lived access",
-        "ar": "وحّد الهوية مع وصول قصير الأمد"
+        "ar": "وحد الهوية مع وصول قصير الأمد"
       },
       "detail": {
         "en": "Sign people in through the central identity provider with role sessions, remove long-lived access keys for people, and protect the root or global administrator accounts with phishing-resistant MFA.",
-        "ar": "أدخل الأشخاص عبر مزود الهوية المركزي بجلسات أدوار، وأزل مفاتيح الوصول طويلة الأمد المخصصة للأشخاص، واحمِ حسابات الجذر أو المسؤول العام بتحقق متعدد العناصر مقاوم للتصيد."
+        "ar": "أدخل الأشخاص عبر مزود الهوية المركزي بجلسات أدوار، وأزل مفاتيح الوصول طويلة الأمد المخصصة للأشخاص، واحم حسابات الجذر أو المسؤول العام بمصادقة متعددة العوامل مقاومة للتصيد."
       },
       "nist": [
         "IA-2(1)",
@@ -89,11 +89,11 @@
       "level": "foundation",
       "name": {
         "en": "Turn on organisation-wide logging",
-        "ar": "فعّل السجلات على مستوى المؤسسة"
+        "ar": "فعل السجلات على مستوى المؤسسة"
       },
       "detail": {
         "en": "Enable control plane logs in every account and region, send them to a separate log archive account that workload teams cannot modify, and keep them for the retention your obligations require.",
-        "ar": "فعّل سجلات مستوى التحكم في كل حساب وكل منطقة سحابية، وأرسلها إلى حساب منفصل لأرشيف السجلات لا تستطيع فرق أعباء العمل تعديله، واحتفظ بها للمدة التي تفرضها التزاماتك."
+        "ar": "فعل سجلات مستوى التحكم في كل حساب وكل منطقة سحابية، وأرسلها إلى حساب منفصل لأرشيف السجلات لا تستطيع فرق أحمال العمل تعديله، واحتفظ بها للمدة التي تفرضها التزاماتك."
       },
       "nist": [
         "AU-2",
@@ -114,11 +114,11 @@
       "level": "enhanced",
       "name": {
         "en": "Enforce preventive guardrails",
-        "ar": "افرض الضوابط الوقائية المانعة"
+        "ar": "افرض حواجز الحماية المانعة"
       },
       "detail": {
         "en": "Apply organisation policies that block public storage, the disabling of logs or security services, unapproved regions, and unencrypted resources.",
-        "ar": "طبّق سياسات على مستوى المؤسسة تمنع التخزين المكشوف للعموم وإيقاف السجلات أو خدمات الأمن والمناطق السحابية غير المعتمدة والموارد غير المشفرة."
+        "ar": "طبق سياسات على مستوى المؤسسة تمنع التخزين المكشوف للعموم وإيقاف السجلات أو خدمات الأمن والمناطق السحابية غير المعتمدة والموارد غير المشفرة."
       },
       "nist": [
         "CM-6",
@@ -141,7 +141,7 @@
       },
       "detail": {
         "en": "Run cloud security posture checks across all accounts against a benchmark, and route findings to the owning team with a deadline by severity.",
-        "ar": "شغّل فحوص الوضع الأمني السحابي على جميع الحسابات مقارنة بمعيار مرجعي، ووجّه النتائج إلى الفريق المالك مع موعد نهائي بحسب الخطورة."
+        "ar": "شغل فحوص الوضع الأمني السحابي على جميع الحسابات مقارنة بمعيار مرجعي، ووجه النتائج إلى الفريق المالك مع موعد نهائي بحسب الخطورة."
       },
       "nist": [
         "CA-7",
@@ -161,11 +161,11 @@
       "level": "enhanced",
       "name": {
         "en": "Route traffic through a shared hub",
-        "ar": "مرّر الحركة عبر مركز مشترك"
+        "ar": "مرر الحركة عبر مركز مشترك"
       },
       "detail": {
         "en": "Send traffic between workloads and to the internet through a shared network hub with firewalls and egress control, and give workloads private endpoints to cloud services.",
-        "ar": "مرّر الحركة بين أعباء العمل وإلى الإنترنت عبر مركز شبكي مشترك فيه جدران حماية وضبط للحركة الصادرة، وامنح أعباء العمل نقاط وصول خاصة إلى الخدمات السحابية."
+        "ar": "مرر الحركة بين أحمال العمل وإلى الإنترنت عبر مركز شبكي مشترك فيه جدران حماية وضبط للحركة الصادرة، وامنح أحمال العمل نقاط اتصال خاصة بالخدمات السحابية."
       },
       "nist": [
         "SC-7",
@@ -184,11 +184,11 @@
       "level": "advanced",
       "name": {
         "en": "Define the landing zone as code",
-        "ar": "عرّف منطقة الهبوط بوصفها شيفرة"
+        "ar": "عرف البيئة التأسيسية كشيفرة"
       },
       "detail": {
         "en": "Keep every account, policy, and network definition in version control, review changes, deploy through a pipeline, and alert on changes made outside it.",
-        "ar": "احفظ تعريفات الحسابات والسياسات والشبكات كلها في نظام لإدارة الإصدارات، وراجع التغييرات، وانشرها عبر مسار آلي، وأطلق تنبيهًا عند أي تغيير يتم خارجه."
+        "ar": "احفظ تعريفات الحسابات والسياسات والشبكات كلها في نظام لإدارة الإصدارات، وراجع التغييرات، وانشرها عبر مسار آلي، وأطلق تنبيها عند أي تغيير يجري خارجه."
       },
       "nist": [
         "CM-2",
@@ -207,11 +207,11 @@
       "level": "advanced",
       "name": {
         "en": "Remediate critical drift automatically",
-        "ar": "عالج الانحرافات الحرجة آليًا"
+        "ar": "عالج الانحرافات الحرجة آليا"
       },
       "detail": {
         "en": "Automatically revert critical drift, such as a storage bucket made public, and notify the owner.",
-        "ar": "أعد الانحرافات الحرجة إلى وضعها الصحيح آليًا، مثل وحدة تخزين أصبحت مكشوفة للعموم، وأبلغ مالكها."
+        "ar": "أعد الانحرافات الحرجة إلى وضعها الصحيح آليا، مثل وحدة تخزين أصبحت مكشوفة للعموم، وأبلغ مالكها."
       },
       "nist": [
         "CM-6",
@@ -228,11 +228,11 @@
   "decisions": [
     {
       "en": "How are accounts or subscriptions structured, and who may create new ones?",
-      "ar": "كيف تُنظَّم الحسابات أو الاشتراكات، ومن يحق له إنشاء حسابات جديدة؟"
+      "ar": "كيف تنظم الحسابات أو الاشتراكات، ومن يحق له إنشاء حسابات جديدة؟"
     },
     {
       "en": "Which guardrails are preventive and which are detective, and how are exceptions granted?",
-      "ar": "ما الضوابط الوقائية المانعة وما الكاشفة، وكيف تُمنح الاستثناءات؟"
+      "ar": "ما حواجز الحماية المانعة وما الكاشفة، وكيف تمنح الاستثناءات؟"
     },
     {
       "en": "Which regions are allowed, given your data residency obligations?",
@@ -242,15 +242,15 @@
   "tradeoffs": [
     {
       "en": "Strong guardrails slow down teams that need something unusual, so exceptions need a fast, recorded path.",
-      "ar": "تُبطئ الضوابط الوقائية القوية الفرق التي تحتاج إلى أمر غير معتاد، لذلك تحتاج الاستثناءات إلى مسار سريع وموثق."
+      "ar": "تبطئ حواجز الحماية القوية الفرق التي تحتاج إلى أمر غير معتاد، لذلك تحتاج الاستثناءات إلى مسار سريع وموثق."
     },
     {
       "en": "A shared network hub simplifies inspection, but adds cost and a central point that must be highly available.",
-      "ar": "يُبسّط المركز الشبكي المشترك الفحص، لكنه يضيف تكلفة ونقطة مركزية يجب أن تعمل بتوافرية عالية."
+      "ar": "يبسط المركز الشبكي المشترك الفحص، لكنه يضيف تكلفة ونقطة مركزية يجب أن تعمل بتوافر عال."
     },
     {
       "en": "Multi-cloud doubles the guardrail work, because each provider's controls differ.",
-      "ar": "تضاعف السحابة المتعددة عمل الضوابط الوقائية، لأن ضوابط كل مزود تختلف عن غيره."
+      "ar": "تضاعف السحابة المتعددة العمل على حواجز الحماية، لأن حواجز كل مزود تختلف عن حواجز غيره."
     }
   ],
   "antipatterns": [
@@ -264,13 +264,13 @@
     },
     {
       "en": "Logs kept in the same account as the workload, where an attacker with admin rights can delete them.",
-      "ar": "حفظ السجلات في حساب عبء العمل نفسه، حيث يستطيع مهاجم يملك صلاحيات إدارية حذفها."
+      "ar": "حفظ السجلات في حساب حمل العمل نفسه، حيث يستطيع مهاجم يملك صلاحيات إدارية حذفها."
     }
   ],
   "verify": [
     {
       "en": "Try to create a public storage bucket in a workload account, and confirm the guardrail blocks it.",
-      "ar": "حاول إنشاء وحدة تخزين مكشوفة للعموم في أحد حسابات أعباء العمل، وتأكد أن الضابط الوقائي يمنعها."
+      "ar": "حاول إنشاء وحدة تخزين مكشوفة للعموم في أحد حسابات أحمال العمل، وتأكد أن حاجز الحماية يمنعها."
     },
     {
       "en": "List every long-lived access key and the person or system behind it.",
@@ -278,7 +278,7 @@
     },
     {
       "en": "As a workload administrator, try to stop logging, and confirm it is denied and alerted.",
-      "ar": "حاول إيقاف السجلات بصفتك مسؤولًا عن عبء عمل، وتأكد أن المحاولة تُرفض وتُطلق تنبيهًا."
+      "ar": "حاول إيقاف السجلات بصفتك مسؤولا عن حمل عمل، وتأكد أن المحاولة ترفض وتطلق تنبيها."
     }
   ],
   "attack": [

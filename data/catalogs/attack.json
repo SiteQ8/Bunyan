@@ -37,7 +37,7 @@
     "T1003": {
       "name": {
         "en": "OS Credential Dumping",
-        "ar": "استخراج بيانات الاعتماد من نظام التشغيل"
+        "ar": "استخراج بيانات الدخول من نظام التشغيل"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1003/"
@@ -45,7 +45,7 @@
     "T1003.006": {
       "name": {
         "en": "OS Credential Dumping: DCSync",
-        "ar": "استخراج بيانات الاعتماد من نظام التشغيل، DCSync"
+        "ar": "استخراج بيانات الدخول من نظام التشغيل، DCSync"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1003/006/"
@@ -85,7 +85,7 @@
     "T1059": {
       "name": {
         "en": "Command and Scripting Interpreter",
-        "ar": "مفسّر الأوامر والنصوص البرمجية"
+        "ar": "مفسر الأوامر والنصوص البرمجية"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1059/"
@@ -149,7 +149,7 @@
     "T1110.004": {
       "name": {
         "en": "Brute Force: Credential Stuffing",
-        "ar": "التخمين، حشو بيانات الاعتماد"
+        "ar": "التخمين، حشو بيانات الدخول"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1110/004/"
@@ -157,7 +157,7 @@
     "T1111": {
       "name": {
         "en": "Multi-Factor Authentication Interception",
-        "ar": "اعتراض التحقق متعدد العناصر"
+        "ar": "اعتراض المصادقة متعددة العوامل"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1111/"
@@ -285,7 +285,7 @@
     "T1499": {
       "name": {
         "en": "Endpoint Denial of Service",
-        "ar": "تعطيل خدمة الأنظمة الطرفية"
+        "ar": "تعطيل خدمة نقاط النهاية"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1499/"
@@ -309,7 +309,7 @@
     "T1534": {
       "name": {
         "en": "Internal Spearphishing",
-        "ar": "التصيد الموجّه الداخلي"
+        "ar": "التصيد الموجه الداخلي"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1534/"
@@ -325,7 +325,7 @@
     "T1539": {
       "name": {
         "en": "Steal Web Session Cookie",
-        "ar": "سرقة ملف تعريف جلسة الويب"
+        "ar": "سرقة ملف ارتباط جلسة الويب"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1539/"
@@ -333,7 +333,7 @@
     "T1550": {
       "name": {
         "en": "Use Alternate Authentication Material",
-        "ar": "استخدام مواد تحقق بديلة"
+        "ar": "استخدام مواد مصادقة بديلة"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1550/"
@@ -341,7 +341,7 @@
     "T1550.001": {
       "name": {
         "en": "Use Alternate Authentication Material: Application Access Token",
-        "ar": "استخدام مواد تحقق بديلة، رمز وصول التطبيق"
+        "ar": "استخدام مواد مصادقة بديلة، رمز وصول التطبيق"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1550/001/"
@@ -349,7 +349,7 @@
     "T1552.001": {
       "name": {
         "en": "Unsecured Credentials: Credentials In Files",
-        "ar": "بيانات اعتماد غير مؤمنة، بيانات الاعتماد في الملفات"
+        "ar": "بيانات دخول غير محمية، بيانات الدخول في الملفات"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1552/001/"
@@ -357,7 +357,7 @@
     "T1552.004": {
       "name": {
         "en": "Unsecured Credentials: Private Keys",
-        "ar": "بيانات اعتماد غير محمية، المفاتيح الخاصة"
+        "ar": "بيانات دخول غير محمية، المفاتيح الخاصة"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1552/004/"
@@ -365,7 +365,7 @@
     "T1556": {
       "name": {
         "en": "Modify Authentication Process",
-        "ar": "تعديل عملية التحقق من الهوية"
+        "ar": "تعديل عملية المصادقة"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1556/"
@@ -373,7 +373,7 @@
     "T1557": {
       "name": {
         "en": "Adversary-in-the-Middle",
-        "ar": "الخصم في المنتصف"
+        "ar": "المهاجم الوسيط"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1557/"
@@ -405,7 +405,7 @@
     "T1566.001": {
       "name": {
         "en": "Phishing: Spearphishing Attachment",
-        "ar": "التصيد، مرفق التصيد الموجّه"
+        "ar": "التصيد، مرفق التصيد الموجه"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1566/001/"
@@ -413,7 +413,7 @@
     "T1566.002": {
       "name": {
         "en": "Phishing: Spearphishing Link",
-        "ar": "التصيد، رابط التصيد الموجّه"
+        "ar": "التصيد، رابط التصيد الموجه"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1566/002/"
@@ -437,7 +437,7 @@
     "T1606.002": {
       "name": {
         "en": "Forge Web Credentials: SAML Tokens",
-        "ar": "تزوير بيانات اعتماد الويب، رموز SAML"
+        "ar": "تزوير بيانات دخول الويب، رموز SAML"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1606/002/"
@@ -469,7 +469,7 @@
     "T1621": {
       "name": {
         "en": "Multi-Factor Authentication Request Generation",
-        "ar": "إغراق طلبات التحقق متعدد العناصر"
+        "ar": "إغراق طلبات المصادقة متعددة العوامل"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1621/"

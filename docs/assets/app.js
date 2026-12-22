@@ -6,7 +6,7 @@
 import { advise, decodeState, encodeState, defaultAnswers, normalizeAnswers, diffPatterns, LEVELS, PRIORITIES } from './engine.js';
 import { buildQuiz } from './quiz.js';
 import { renderPlan, PRINT_WIDTH } from './plan.js';
-import { renderBrief, eastern } from './brief.js';
+import { renderBrief, longDate } from './brief.js';
 
 const doc = document.documentElement;
 const main = document.getElementById('main');
@@ -48,7 +48,7 @@ const ui = (key) => {
   if (!v) throw new Error(`Missing UI string: ${key}`);
   return t(v);
 };
-const num = (n) => (S.lang === 'ar' ? eastern(n) : String(n));
+const num = (n) => String(n);
 const sep = () => (S.lang === 'ar' ? '، ' : ', ');
 const ltr = (s) => `<span dir="ltr">${esc(s)}</span>`;
 const meta = () => S.data.meta;
@@ -61,7 +61,6 @@ const today = () => new Date().toISOString().slice(0, 10);
 const MARK =
   '<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="bm-wall" d="M7 7h18v18H16M7 7v11M7 25h2"/><path class="bm-door" d="M16 25a7 7 0 0 0-7-7M16 25V18"/></svg>';
 
-const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Fill a template such as "Question {n} of {total}" with ready-made HTML.
 const fmt = (template, values) => esc(template).replace(/\{(\w+)\}/g, (all, key) => (key in values ? values[key] : all));
 const store = (key, value) => {
@@ -76,37 +75,6 @@ const contentWidth = (el) => {
   const cs = getComputedStyle(el);
   return Math.floor(el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight));
 };
-
-// The board turns its rows over once, as it first comes into view. A board
-// that is already on screen is never hidden, and a reader who asks for less
-// motion sees no movement at all.
-const revealer =
-  typeof IntersectionObserver === 'function'
-    ? new IntersectionObserver(
-        (entries) => {
-          for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            entry.target.classList.add('in');
-            revealer.unobserve(entry.target);
-            // After its first turn, the board only turns the rows an answer changes.
-            setTimeout(() => entry.target.classList.add('shown'), 1200);
-          }
-        },
-        { rootMargin: '0px 0px -12% 0px' }
-      )
-    : null;
-
-function reveal(...sections) {
-  for (const el of sections) {
-    if (!el) continue;
-    if (!revealer || reduced() || el.getBoundingClientRect().top < innerHeight) {
-      el.classList.add('in', 'shown');
-      continue;
-    }
-    el.classList.add('reveal');
-    revealer.observe(el);
-  }
-}
 
 // Routes live in the hash: #design?<answers>, #patterns, #patterns/P01, #learn, #glossary.
 function route() {
@@ -259,9 +227,9 @@ function legendHtml() {
 }
 
 function aboutHtml() {
-  const col = (head, body) => `<p><strong>${esc(ui(head))}</strong> ${esc(ui(body))}</p>`;
+  const col = (head, body) => `<div><h3>${esc(ui(head))}</h3><p>${esc(ui(body))}</p></div>`;
   return `<section class="about" aria-labelledby="about-title">
-  <h2 id="about-title" class="sr-only">${esc(ui('aboutTitle'))}</h2>
+  <h2 id="about-title">${esc(ui('aboutTitle'))}</h2>
   <p class="about-lead">${esc(ui('aboutLead'))}</p>
   <div class="about-cols">
     ${col('aboutWhoHead', 'aboutWho')}
@@ -326,7 +294,7 @@ function viewDesign(query) {
         <div><dt>${esc(ui('sheetScale'))}</dt><dd>${esc(ui('sheetNotToScale'))}</dd></div>
         <div><dt>${esc(ui('sheetDate'))}</dt><dd id="tb-date"></dd></div>
       </dl>
-      <p class="tb-mark">${MARK}<span lang="en">Bunyan</span> <span lang="ar">بُنيان</span></p>
+      <p class="tb-mark">${MARK}<span lang="en">Bunyan</span> <span lang="ar">بنيان</span></p>
     </div>
     <div class="sheet-end">
       <div class="actions">
@@ -355,7 +323,6 @@ ${aboutHtml()}`;
   bindDesign();
   showTab(S.tab, false);
   refresh(false);
-  reveal(main.querySelector('.board'));
 }
 
 function readAnswers() {
@@ -381,7 +348,7 @@ function showTab(index, focus) {
   if (focus) tabs[S.tab].focus();
   const total = S.data.advisor.questions.length;
   document.getElementById('ask-count').textContent =
-    S.tab < total ? ui('quizProgress').replace('{n}', num(S.tab + 1)).replace('{total}', num(total)) : ui('examplesTitle');
+    S.tab < total ? ui('quizProgress').replace('{n}', num(S.tab + 1)).replace('{total}', num(total)) : '';
   main.querySelector('[data-step="-1"]').disabled = S.tab === 0;
   main.querySelector('[data-step="1"]').disabled = S.tab === last;
 }
@@ -712,7 +679,7 @@ function refreshTitleBlock() {
   const system = S.data.advisor.questions.find((q) => q.id === 'system');
   document.getElementById('tb-drawing').textContent = t(system.options.find((o) => o.id === S.answers.system).label);
   document.getElementById('tb-level').textContent = t(meta().levels[S.answers.maturity]);
-  document.getElementById('tb-date').textContent = num(today());
+  document.getElementById('tb-date').textContent = longDate(today(), S.lang);
 }
 
 // The patterns for this design, essential first, each row opening onto its detail.
@@ -734,7 +701,7 @@ function recommendationHtml(rec) {
   const next = rec.nextControls.length
     ? `<h3>${esc(ui('nextLevel'))}</h3><ul>${rec.nextControls.map((c) => `<li>${esc(t(c.name))}</li>`).join('')}</ul>`
     : '';
-  return `<li data-id="${p.id}"${S.fresh.has(p.id) ? ' class="flap"' : ''}><details name="plist"><summary><span class="ptitle">${esc(t(p.title))}</span><span class="pdomain">${esc(t(meta().domains[p.domain]))}</span><span class="pid">${ltr(p.id)}</span><span class="pstatus pst-${rec.priority}">${esc(t(meta().priorities[rec.priority]))}</span></summary>
+  return `<li data-id="${p.id}"${S.fresh.has(p.id) ? ' class="fresh"' : ''}><details name="plist"><summary><span class="ptitle">${esc(t(p.title))}</span><span class="pdomain">${esc(t(meta().domains[p.domain]))}</span><span class="pid">${ltr(p.id)}</span><span class="pstatus pst-${rec.priority}">${esc(t(meta().priorities[rec.priority]))}</span></summary>
 <div class="pbody">
   <div class="pcol">
     <h3>${esc(ui('why'))}</h3>${listOf(rec.reasons)}
@@ -744,7 +711,7 @@ function recommendationHtml(rec) {
   <div class="pcol">
     <h3>${esc(ui('controlsAtLevel'))}</h3><ul class="controls">${rec.controls.map((c) => controlHtml(c, true)).join('')}</ul>
     ${next}
-    <p class="more"><a href="#patterns/${p.id}">${esc(ui('readPattern'))}</a></p>
+    <p class="more"><a href="#patterns/${p.id}" aria-label="${esc(ui('readPattern'))}: ${esc(t(p.title))}">${esc(ui('readPattern'))}</a></p>
   </div>
 </div></details></li>`;
 }
@@ -752,7 +719,7 @@ function recommendationHtml(rec) {
 function threatHtml(threat) {
   const refs = threat.refs.map(refLink).join(sep());
   const by = threat.addressedBy.map((id) => `<a href="#patterns/${id}">${ltr(id)}</a>`).join(sep());
-  return `<li><span class="tdot" aria-hidden="true"></span><p class="ttitle" id="th-${threat.id}">${esc(t(threat.title))}</p><p class="tby">${esc(ui('threatsMitigated'))} ${by}</p><p class="tline">${refs}</p><p class="tline"><button type="button" class="mark-btn" data-threat="${threat.id}" aria-pressed="false" aria-describedby="th-${threat.id}">${esc(ui('showOnPlan'))}</button></p></li>`;
+  return `<li><p class="ttitle" id="th-${threat.id}">${esc(t(threat.title))}</p><p class="tby">${esc(ui('threatsMitigated'))} ${by}</p><p class="tline">${refs}</p><p class="tline"><button type="button" class="mark-btn" data-threat="${threat.id}" aria-pressed="false" aria-describedby="th-${threat.id}">${esc(ui('showOnPlan'))}</button></p></li>`;
 }
 
 function writeUrl() {
@@ -924,9 +891,9 @@ function viewPattern(id) {
 }
 
 // The diagram is drawn ahead of time by scripts/render-diagrams.mjs, in a wide
-// and a tall version, and styled by this page. The page takes the version that
-// sets its labels nearest their true size, and a narrow screen pans a drawing
-// it cannot fit rather than shrinking it past reading. An empty drawing of the
+// and a tall version, and styled by this page. The page takes the wide version
+// while its labels can be read and the tall one otherwise, and a narrow screen
+// pans a drawing it cannot fit rather than shrinking it past reading. An empty drawing of the
 // same size holds its place while it loads, so the text below never jumps.
 const LEGIBLE = 0.87; // the smallest scale at which 15px diagram labels stay at 13px
 function diagramChoice(p, width) {
@@ -936,13 +903,12 @@ function diagramChoice(p, width) {
   const tall = `${wide}.tall`;
   if (!size(wide)) return null;
   const fit = (name) => Math.min(1.1, width / size(name)[2]);
-  let name = wide;
-  if (fit(wide) < LEGIBLE && size(tall)) {
-    const tallHeight = size(tall)[3] * fit(tall);
-    if (width < 900 || tallHeight <= 900) name = tall;
-  }
+  const name = fit(wide) < LEGIBLE && size(tall) ? tall : wide;
   const [, , w, h] = size(name);
-  const scale = fit(name) < LEGIBLE ? Math.max(fit(name), width < 900 ? 0.93 : fit(name)) : fit(name);
+  let scale = fit(name);
+  // On a wide screen a tall drawing stays near the height of the screen, as far as its labels allow.
+  if (name === tall && width >= 900) scale = Math.min(scale, Math.max(LEGIBLE, 900 / h));
+  if (scale < LEGIBLE) scale = width < 900 ? 0.93 : LEGIBLE;
   return { name, box: boxes[name], w: Math.round(w * scale), h: Math.round(h * scale), pan: w * scale > width + 1 };
 }
 
@@ -1120,7 +1086,8 @@ function answerQuiz(id) {
   document.querySelector('[data-next]').focus();
 }
 
-// Keys: Escape clears the marks, and 1 to 4 answer the quiz, in either set of numerals.
+// Keys: Escape clears the marks, and 1 to 4 answer the quiz, also from a keyboard
+// that types Arabic-Indic digits.
 function onKey(event) {
   if (event.key === 'Escape' && S.view === 'design' && S.focus) {
     const inPlan = document.activeElement && document.activeElement.closest && document.activeElement.closest('#plan');
@@ -1130,7 +1097,7 @@ function onKey(event) {
   }
   if (S.view !== 'quiz' || event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.target.closest && event.target.closest('input, textarea')) return;
-  const digit = '1234'.indexOf(event.key) >= 0 ? '1234'.indexOf(event.key) : '١٢٣٤'.indexOf(event.key);
+  const digit = '1234'.indexOf(event.key) >= 0 ? '1234'.indexOf(event.key) : '\u0661\u0662\u0663\u0664'.indexOf(event.key);
   if (digit < 0) return;
   const option = document.querySelectorAll('.quiz-option')[digit];
   if (option && !option.disabled) option.click();
@@ -1178,7 +1145,7 @@ async function init() {
     S.data = await res.json();
   } catch {
     main.innerHTML =
-      '<p class="notice">The design data could not be loaded. Reload the page, or read Bunyan on <a href="https://github.com/SiteQ8/Bunyan">GitHub</a>. <span lang="ar" dir="rtl">تعذّر تحميل بيانات التصميم، لذا أعد تحميل الصفحة أو اقرأ بُنيان على GitHub.</span></p>';
+      '<p class="notice">The design data could not be loaded. Reload the page, or read Bunyan on <a href="https://github.com/SiteQ8/Bunyan">GitHub</a>. <span lang="ar" dir="rtl">تعذر تحميل بيانات التصميم، لذا أعد تحميل الصفحة أو اقرأ بنيان على GitHub.</span></p>';
     return;
   }
   renderChrome();

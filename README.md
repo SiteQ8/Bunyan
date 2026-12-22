@@ -1,48 +1,54 @@
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="Bunyan">
+  </picture>
+</p>
+<!-- /logo -->
+
 [العربية](README.ar.md)
 
 # Bunyan
 
-**Learn security architecture, then design it well.**
-
 [![CI](https://github.com/SiteQ8/Bunyan/actions/workflows/ci.yml/badge.svg)](https://github.com/SiteQ8/Bunyan/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/SiteQ8/Bunyan)](https://github.com/SiteQ8/Bunyan/releases) [![License](https://img.shields.io/github/license/SiteQ8/Bunyan)](LICENSE)
 
-Bunyan is an open handbook, a catalogue of design patterns, and a design advisor for security architecture, written in English and Arabic for anyone who wants to learn the discipline or use it at work. The name comes from the Arabic بُنيان, a structure whose parts hold one another up.
+Bunyan is a handbook, a catalogue of 32 patterns and a design advisor for security architecture. It is written in English and in Arabic, for people who design systems, review them or are learning to. The name is an Arabic word for a structure whose parts hold one another up.
 
-![The design advisor drawing a security architecture plan for a mobile banking platform](media/advisor-en.png)
+![The design advisor with the plan it drew for a mobile banking platform](media/advisor-en.png)
 
-## Open the design advisor
+## The design advisor
 
-Answer nine questions about your system at [bunyan.3li.info](https://bunyan.3li.info/?lang=en). The advisor suggests the patterns your design needs and explains why each one is there, draws the result as a floor plan of zones, doors, and foundations, and lists the threats to model first. Point at anything on the plan to see which pattern put it there, mark up a threat in red to see what stops it, or load an example and watch the plan change. You can share the design as a link, download a brief in Markdown, or print the sheet. On a phone the plan is drawn as a portrait sheet so that every label stays readable, and from the keyboard you can move through it with the arrow keys. Nothing you enter leaves your browser.
+Open [bunyan.3li.info](https://bunyan.3li.info/?lang=en) and answer nine questions about your system. The advisor then:
 
-| In Arabic, the plan reads right to left | The patterns for a design, set as a board |
+- suggests the patterns the design needs, with the reason for each one
+- draws them as a floor plan, where zones are rooms, enforcement points are doors and shared services are the foundations
+- lists the threats to model first, and marks in red on the plan what stops each of them
+- hands you the design as a link, a printed sheet or a brief in Markdown
+
+It runs in your browser and sends nothing you type. On a phone the plan is drawn upright so that its labels stay readable, and from the keyboard you move through it with the arrow keys.
+
+| A pattern and its drawing | A threat marked on the plan |
 | --- | --- |
-| ![The design advisor in Arabic](media/advisor-ar.png) | ![The recommended patterns in dark mode, with one of them open](media/dark-en.png) |
-
-| Every pattern with its drawing | On a phone, in both languages |
-| --- | --- |
-| ![The zero trust access pattern with its diagram](media/pattern-en.png) | ![The design advisor on two phones, in English and in Arabic](media/phones.png) |
-
-| Point at the plan, or mark up a threat in red | Test yourself |
-| --- | --- |
-| ![The API authorization threat marked up in red on the plan](media/markup-en.png) | ![A quiz question with its explanation](media/quiz-en.png) |
+| ![The zero trust access pattern with its drawing](media/pattern-en.png) | ![The threat to API authorization marked in red on the plan](media/markup-en.png) |
 
 ## What is inside
 
-| Part | What it gives you |
+| Part | What it holds |
 | --- | --- |
 | [Handbook](handbook/en/01-what-security-architecture-is.md) | Seven chapters, from what the discipline is to a learning path |
-| [Patterns](patterns/en/README.md) | Thirty-two patterns with controls at three levels, mapped to NIST SP 800-53 Rev 5, CIS Controls v8.1, and ISO/IEC 27001:2022 |
-| [Design exercises](katas/en/K01-mobile-banking.md) | Six realistic briefs with worked answers |
-| [Templates](templates/en/security-architecture-document.md) | An architecture document, a threat model worksheet, a decision record, and a review checklist |
-| [Glossary](glossary/en.md) | Short definitions of the terms used across the project |
-| [Quiz](https://bunyan.3li.info/?lang=en#quiz) | Ten questions at a time, drawn from the patterns and the threats |
+| [Patterns](patterns/en/README.md) | The 32 patterns with controls at three levels, mapped to NIST SP 800-53 Rev 5 and ISO/IEC 27001:2022, and to CIS Controls v8.1 where a control has a match |
+| [Design exercises](katas/en/K01-mobile-banking.md) | Six briefs with worked answers |
+| [Templates](templates/en/security-architecture-document.md) | An architecture document, a threat model worksheet, a decision record and a review checklist |
+| [Glossary](glossary/en.md) | The terms used in the project, in both languages |
+| [Quiz](https://bunyan.3li.info/?lang=en#quiz) | Ten questions a round, taken from the patterns and the threats |
 
 ## Where to start
 
 1. Read [what security architecture is](handbook/en/01-what-security-architecture-is.md) and the [design principles](handbook/en/02-design-principles.md).
-2. Run a system you know through the [design advisor](https://bunyan.3li.info/?lang=en).
-3. Read the patterns it suggests, then try the [first design exercise](katas/en/K01-mobile-banking.md).
-4. Use the [templates](templates/en/security-architecture-document.md) on real work.
+2. Put a system you know through the [design advisor](https://bunyan.3li.info/?lang=en).
+3. Read the patterns it suggests, then try the [first exercise](katas/en/K01-mobile-banking.md) before you read its answer.
+4. Use the [templates](templates/en/security-architecture-document.md) at work.
 
 ## The patterns
 
@@ -85,15 +91,21 @@ Answer nine questions about your system at [bunyan.3li.info](https://bunyan.3li.
 
 <!-- patterns:end -->
 
-## How the project keeps itself honest
+## How the content is checked
 
-Bunyan treats its content as data, and tests it the way software is tested:
+The patterns, the glossary and the advisor are data files, and the tests read them on every change:
 
-- Every control maps to real entries in the NIST, CIS, and ISO catalogues, and every ATT&CK and OWASP reference resolves.
-- Every English text has an Arabic twin with the same structure and the same numbers, and both follow written style rules.
-- The pattern pages, the glossary, and the website data are generated from the data, and a check fails if they drift.
-- The advisor is tested on realistic scenarios, on hundreds of random ones, and on the rule that nothing appears on the plan without the pattern that enforces it.
-- A weekly job checks every external link, including links whose target quietly moved.
+- Every control points to entries that exist in the NIST, CIS and ISO catalogues, and every ATT&CK and OWASP reference is in its catalogue.
+- Every English text has an Arabic twin with the same structure and the same numbers.
+- The pattern pages, the glossary pages and the website data are built from the data files, and a check fails when they differ.
+- The advisor is run on realistic systems and on hundreds of random ones, and nothing may appear on the plan without the pattern that enforces it.
+- A weekly job opens every external link.
+
+To correct a control or add a pattern, read the [contributing guide](CONTRIBUTING.md) first.
+
+## Limits
+
+The advisor works from nine answers. What it gives you is a starting point for a design or a review, not an assessment of a system. The mappings to NIST, CIS and ISO are this project's own reading of those documents, so check them against the official texts before you rely on them in an audit.
 
 ## Run it yourself
 
@@ -105,18 +117,58 @@ npm run build
 python3 -m http.server 8000 --directory docs
 ```
 
-The project needs Node.js 22 or later and has no dependencies. The website is plain HTML, CSS, and JavaScript in the docs folder, with no build tools.
+The project needs Node.js 22 or later and has no dependencies. The website is plain HTML, CSS and JavaScript in the docs folder.
 
 ## Related tools
 
-- [Mimar](https://siteq8.github.io/Mimar/) draws a system and threat models it with STRIDE in the browser.
+- [Mimar](https://siteq8.github.io/Mimar/) draws a system and models its threats with STRIDE in the browser.
 - [Hisn](https://siteq8.github.io/Hisn/) writes security blueprints as code.
 - The [SC-100 study companion](https://siteq8.github.io/SC-100/) prepares you for the Microsoft Cybersecurity Architect exam.
 
-## Contributing
+<!-- about -->
+## The author and the book
 
-Corrections, new patterns, and better Arabic are all welcome. Read the [contributing guide](CONTRIBUTING.md) first, because the tests enforce the writing rules.
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+
+Bunyan is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a new kind of system appears, such as agents that use tools, its pattern is written and tested here, and the chapter then takes from it the drawing and the decisions to record. It adds:
+
+- The threats to start from for each kind of system, and a worksheet to model them (chapter 5, Principles of Security Engineering and Risk)
+- Whole patterns for the architecture chapter, each with its problem, its drawing and controls at three levels (chapter 11, Security Architecture in Practice)
+- A drawing of the zero trust access broker, with the tests that show it works (chapter 12, Zero Trust Architecture)
+- An exercise on a water utility whose vendors connect from outside, with a worked answer (chapter 14, Critical Infrastructure and Operational Technology)
+
+The [About page](https://bunyan.3li.info/about/) shows where each of these lands in the book.
+
+<br clear="both">
+
+<div dir="rtl">
+
+## عن الأداة والكتاب
+
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+بنيان دليل وفهرس يضم 32 نمطا ومستشار للتصميم في معمارية الأمن السيبراني، يستخدمه من يصمم الأنظمة أو يراجعها أو يتعلم ذلك.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+حين يظهر نوع جديد من الأنظمة، مثل الوكلاء الذين يستخدمون الأدوات، يكتب نمطه هنا وتجربه الاختبارات، ثم يأخذ منه الفصل مخططه والقرارات التي توثق.
+
+- رسم وسيط الوصول وفق انعدام الثقة، ومعه ما تختبره لتتأكد من أنه يعمل (الفصل 6، الهوية والمصادقة وإدارة الصلاحيات)
+- قائمة التهديدات التي تبدأ بها لكل نوع من الأنظمة، وورقة عمل لنمذجتها (الفصل 9، أمن التطبيقات والتطوير الآمن)
+- تمرين عن مرفق مياه يصل إليه الموردون عن بعد، وإجابته النموذجية (الفصل 12، أمن الأنظمة الصناعية وإنترنت الأشياء)
+- أنماط كاملة لفصل المعمارية، في كل منها المشكلة والمخطط والضوابط على ثلاثة مستويات (الفصل 13، المعمارية الأمنية)
+
+في [صفحة عن الأداة](https://bunyan.3li.info/about/ar/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
+
+</div>
+<!-- /about -->
 
 ## License
 
-Bunyan is released under the MIT license, which you can read in [LICENSE](LICENSE). It is maintained by Ali AlEnezi.
+MIT, see [LICENSE](LICENSE).

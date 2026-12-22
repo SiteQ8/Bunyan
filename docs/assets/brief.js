@@ -3,8 +3,18 @@
 // The Arabic brief follows the same writing rules as the rest of the project,
 // and the test suite checks it with the same linter.
 
-const EASTERN = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
-export const eastern = (s) => String(s).replace(/[0-9]/g, (d) => EASTERN[d]).replace(/(\d|[٠-٩])\.(?=[٠-٩])/g, '$1٫');
+// A date in words, such as 22 December 2026, because a date written with hyphens
+// changes its order inside an Arabic line.
+export function longDate(iso, lang) {
+  const at = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(at.getTime())) return String(iso);
+  return new Intl.DateTimeFormat(lang === 'ar' ? 'ar-KW-u-ca-gregory-nu-latn' : 'en-GB', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(at);
+}
 
 const WORDS = {
   en: {
@@ -28,11 +38,11 @@ const WORDS = {
       `Run a threat model for the system, starting with the threats above, using ${repo}/blob/main/templates/en/threat-model.md`,
       `Write the design up in ${repo}/blob/main/templates/en/security-architecture-document.md and review it with ${repo}/blob/main/templates/en/design-review-checklist.md`,
     ],
-    disclaimer: 'This brief is a starting point for a design, not a design. Test every suggestion against your own context, risks, and obligations.',
+    disclaimer: 'This brief is a starting point, not a finished design. Check every suggestion against your own context, risks and obligations.',
   },
   ar: {
     title: 'معمارية الأمن المقترحة',
-    made: (date, site) => `أُعدّ هذا الملخص باستخدام بُنيان بتاريخ ${date}، ويمكنك فتح التصميم نفسه عبر الرابط ${site}`,
+    made: (date, site) => `أعد هذا الملخص في بنيان يوم ${date}، والتصميم نفسه على الرابط ${site}`,
     answers: 'إجاباتك',
     none: 'لا شيء',
     patterns: 'أنماط هذا التصميم',
@@ -44,14 +54,14 @@ const WORDS = {
     threats: 'تهديدات تبدأ بنمذجتها',
     threat: 'التهديد',
     refs: 'المراجع',
-    addressed: 'يعالجها',
+    addressed: 'تعالجه الأنماط',
     steps: 'الخطوات التالية',
     stepsList: (repo) => [
-      `وثّق كل قرار مما سبق في سجل للقرار المعماري مستخدمًا القالب ${repo}/blob/main/templates/ar/architecture-decision-record.md`,
-      `نفّذ نمذجة التهديدات للنظام بدءًا بالتهديدات السابقة مستخدمًا القالب ${repo}/blob/main/templates/ar/threat-model.md`,
+      `وثق كل قرار مما سبق في سجل القرار المعماري، وهذا قالبه ${repo}/blob/main/templates/ar/architecture-decision-record.md`,
+      `ضع نموذج التهديدات للنظام بدءا من التهديدات السابقة، وهذا قالبه ${repo}/blob/main/templates/ar/threat-model.md`,
       `اكتب التصميم في القالب ${repo}/blob/main/templates/ar/security-architecture-document.md ثم راجعه بالقائمة ${repo}/blob/main/templates/ar/design-review-checklist.md`,
     ],
-    disclaimer: 'هذا الملخص نقطة انطلاق للتصميم وليس تصميمًا مكتملًا، لذا اختبر كل اقتراح في ضوء سياقك ومخاطرك والتزاماتك.',
+    disclaimer: 'هذا الملخص بداية للتصميم وليس التصميم نفسه، لذلك راجع كل اقتراح فيه على وضع مؤسستك ومخاطرها والتزاماتها.',
   },
 };
 
@@ -74,13 +84,12 @@ export function refLabel(bundle, id, lang) {
 export function renderBrief(bundle, advice, { lang = 'en', project = '', date = '', link = '' } = {}) {
   const w = WORDS[lang];
   const t = (v) => v[lang];
-  const num = (s) => (lang === 'ar' ? eastern(s) : String(s));
   const { meta, advisor } = bundle;
   const sep = lang === 'ar' ? '، ' : ', ';
   const out = [];
   const name = project.trim();
   out.push(`# ${w.title}${name ? `: ${name}` : ''}`, '');
-  out.push(`${w.made(num(date), link || meta.project.site)}.`, '');
+  out.push(`${w.made(longDate(date, lang), link || meta.project.site)}.`, '');
   out.push(`> ${w.disclaimer}`, '');
 
   out.push(`## ${w.answers}`, '');

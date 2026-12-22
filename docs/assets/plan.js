@@ -333,7 +333,7 @@ export function renderPlan(plan, lang, ui, width = PRINT_WIDTH) {
   const box = (b) => {
     open(b.src, b.kind);
     rect(b.x, b.y, b.w, b.h, `pl-fixture ${pc(b.src.priority)}`);
-    lines(b.x + b.w / 2, b.y + 7 + LH * 0.72, b.lines, `pl-fixture-label ${pc(b.src.priority)}`, LH, 'middle');
+    lines(b.x + b.w / 2, b.y + (b.h - b.lines.length * LH) / 2 + LH * 0.72, b.lines, `pl-fixture-label ${pc(b.src.priority)}`, LH, 'middle');
     close();
   };
 

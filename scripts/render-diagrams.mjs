@@ -69,6 +69,16 @@ export function spaceArabicLines(svg) {
   });
 }
 
+// The site sets every label about its middle, while Mermaid places the title of
+// a zone by its left edge. The title goes to the middle of its zone instead,
+// a little below the dashed line.
+const TITLE_DROP = 5;
+export function centreTitles(svg) {
+  const zone =
+    /(<g class="cluster"[^>]*><rect x="(-?[\d.]+)" y="(-?[\d.]+)" width="([\d.]+)" height="[\d.]+"\s*\/><g class="cluster-label" transform="translate\()[^)]*(\))/g;
+  return svg.replace(zone, (all, open, x, y, width, close) => `${open}${Number(x) + Number(width) / 2}, ${Number(y) + TITLE_DROP}${close}`);
+}
+
 export function clean(svg, hash, arabic = false) {
   let s = svg
     .replace(/<\?xml[^>]*>\s*/, '')
@@ -89,6 +99,7 @@ export function clean(svg, hash, arabic = false) {
     const id = tag.match(/\sid="([^"]+)"/)[1];
     return `<svg xmlns="http://www.w3.org/2000/svg" id="${id}" viewBox="${viewBox}" class="diagram-svg" role="img" data-source="${hash}">`;
   });
+  s = centreTitles(s);
   if (arabic) s = spaceArabicLines(s);
   return `${s.trim()}\n`;
 }

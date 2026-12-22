@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Move files and data to and from partners through one managed exchange that authenticates each partner, encrypts and signs what moves, scans and sanitises what arrives, and keeps a record that neither side can dispute.",
-    "ar": "انقل الملفات والبيانات من الشركاء وإليهم عبر منصة تبادل مُدارة واحدة تتحقق من هوية كل شريك، وتشفّر ما ينتقل وتوقّعه، وتفحص ما يصل وتنظّفه، وتحتفظ بسجل لا يستطيع أي طرف إنكاره."
+    "ar": "انقل الملفات والبيانات من الشركاء وإليهم عبر منصة تبادل مدارة واحدة تتحقق من هوية كل شريك، وتشفر ما ينتقل وتوقعه، وتفحص ما يصل وتنظفه، وتحتفظ بسجل لا يستطيع أي طرف إنكاره."
   },
   "problem": {
     "en": "Organisations exchange payment files, statements, and customer data with banks, suppliers, and regulators over a patchwork of SFTP servers, shared mailboxes, and scripts that nobody owns. Credentials are shared and never rotated, files arrive unscanned and go straight into core systems, and when a payment file is altered in transit or a partner is compromised, there is no record to show what was sent, by whom, and whether it changed.",
-    "ar": "تتبادل المؤسسات ملفات المدفوعات والكشوف وبيانات العملاء مع البنوك والموردين والجهات الرقابية عبر خليط من خوادم SFTP وصناديق بريد مشتركة ونصوص برمجية لا يملكها أحد، فتُشارك بيانات الاعتماد ولا تُغيَّر أبدًا، وتصل الملفات دون فحص لتدخل الأنظمة الأساسية مباشرة، وحين يُعدَّل ملف مدفوعات أثناء نقله أو يُخترق شريك لا يوجد سجل يبيّن ما الذي أُرسل ومن أرسله وهل تغيّر."
+    "ar": "تتبادل المؤسسات ملفات المدفوعات والكشوف وبيانات العملاء مع البنوك والموردين والجهات الرقابية عبر خليط من خوادم SFTP وصناديق بريد مشتركة ونصوص برمجية لا يملكها أحد، فتشارك بيانات الدخول ولا تغير أبدا، وتصل الملفات دون فحص لتدخل الأنظمة الأساسية مباشرة، وحين يعدل ملف مدفوعات أثناء نقله أو يخترق شريك لا يوجد سجل يبين ما الذي أرسل ومن أرسله وهل تغير."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Run every file exchange through one managed platform, in its own zone, that terminates partner connections, authenticates each partner with its own keys or certificates, and holds files in quarantine until they pass checks. Encrypt data in transit and at rest, sign files where the business depends on their integrity, such as payment instructions, and verify signatures and checksums before anything is released to internal systems.",
-      "ar": "مرّر كل تبادل للملفات عبر منصة مُدارة واحدة في منطقتها الخاصة، تنهي اتصالات الشركاء، وتتحقق من هوية كل شريك بمفاتيحه أو شهاداته الخاصة، وتحتجز الملفات في منطقة عزل حتى تجتاز الفحوص، ثم شفّر البيانات أثناء النقل وعند الحفظ، ووقّع الملفات حيث تعتمد الأعمال على سلامتها مثل تعليمات الدفع، وتحقق من التواقيع وقيم التحقق قبل إطلاق أي ملف إلى الأنظمة الداخلية."
+      "ar": "مرر كل تبادل للملفات عبر منصة مدارة واحدة في منطقتها الخاصة، تنتهي عندها اتصالات الشركاء، وتتحقق من هوية كل شريك بمفاتيحه أو شهاداته الخاصة، وتحتجز الملفات في منطقة عزل حتى تجتاز الفحوص، ثم شفر البيانات أثناء النقل وعند الحفظ، ووقع الملفات حيث تعتمد الأعمال على سلامتها مثل تعليمات الدفع، وتحقق من التواقيع وقيم التحقق قبل إطلاق أي ملف إلى الأنظمة الداخلية."
     },
     {
       "en": "Scan everything that arrives for malware, validate it against the expected format, and rebuild risky document types with content disarm and reconstruction, so that only clean, well-formed data moves inward. Bring each partner on board with an agreement that names the data, the channel, the keys, and the contacts, rotate keys on a schedule, and log every transfer with who, what, when, and a hash, so that disputes and investigations have evidence.",
-      "ar": "افحص كل ما يصل بحثًا عن البرمجيات الضارة، وتحقق من مطابقته للصيغة المتوقعة، وأعد بناء أنواع المستندات الخطرة بتقنية نزع المحتوى وإعادة بنائه، حتى لا تنتقل إلى الداخل إلا بيانات نظيفة سليمة البنية، ثم أدخل كل شريك باتفاقية تحدد البيانات والقناة والمفاتيح وجهات التواصل، وغيّر المفاتيح وفق جدول، وسجّل كل عملية نقل بمن وماذا ومتى مع قيمة تجزئة، حتى تجد النزاعات والتحقيقات دليلًا."
+      "ar": "افحص كل ما يصل بحثا عن البرمجيات الضارة، وتحقق من مطابقته للصيغة المتوقعة، وأعد بناء أنواع المستندات الخطرة بتقنية نزع المحتوى وإعادة بنائه، حتى لا تنتقل إلى الداخل إلا بيانات نظيفة سليمة البنية، ثم أدخل كل شريك باتفاقية تحدد البيانات والقناة والمفاتيح وجهات التواصل، وغير المفاتيح وفق جدول، وسجل كل عملية نقل بمن وماذا ومتى مع قيمة تجزئة، حتى يوجد دليل عند النزاع أو التحقيق."
     }
   ],
   "controls": [
@@ -43,7 +43,7 @@
       "level": "foundation",
       "name": {
         "en": "Use one managed exchange",
-        "ar": "استخدم منصة تبادل مُدارة واحدة"
+        "ar": "استخدم منصة تبادل مدارة واحدة"
       },
       "detail": {
         "en": "Retire ad hoc SFTP servers, shared mailboxes, and scripts, and move every partner exchange onto one platform with an owner.",
@@ -68,7 +68,7 @@
       },
       "detail": {
         "en": "Give each partner its own keys or certificates, never shared passwords, and rotate them on a schedule.",
-        "ar": "امنح كل شريك مفاتيحه أو شهاداته الخاصة لا كلمات مرور مشتركة، وغيّرها وفق جدول."
+        "ar": "امنح كل شريك مفاتيحه أو شهاداته الخاصة لا كلمات مرور مشتركة، وغيرها وفق جدول."
       },
       "nist": [
         "IA-9",
@@ -83,11 +83,11 @@
       "level": "foundation",
       "name": {
         "en": "Encrypt data in transit and at rest",
-        "ar": "شفّر البيانات أثناء النقل وعند الحفظ"
+        "ar": "شفر البيانات أثناء النقل وعند الحفظ"
       },
       "detail": {
         "en": "Encrypt every transfer and every file held on the exchange, with keys managed outside it.",
-        "ar": "شفّر كل عملية نقل وكل ملف محفوظ في منصة التبادل، بمفاتيح تُدار خارجها."
+        "ar": "شفر كل عملية نقل وكل ملف محفوظ في منصة التبادل، بمفاتيح تدار خارجها."
       },
       "nist": [
         "SC-8",
@@ -109,7 +109,7 @@
       },
       "detail": {
         "en": "Hold incoming files in quarantine, scan them for malware, and validate them against the expected format before release.",
-        "ar": "احتجز الملفات الواردة في منطقة عزل، وافحصها بحثًا عن البرمجيات الضارة، وتحقق من مطابقتها للصيغة المتوقعة قبل إطلاقها."
+        "ar": "احتجز الملفات الواردة في منطقة عزل، وافحصها بحثا عن البرمجيات الضارة، وتحقق من مطابقتها للصيغة المتوقعة قبل إطلاقها."
       },
       "nist": [
         "SI-3",
@@ -126,11 +126,11 @@
       "level": "enhanced",
       "name": {
         "en": "Sign what the business depends on",
-        "ar": "وقّع ما تعتمد عليه الأعمال"
+        "ar": "وقع ما تعتمد عليه الأعمال"
       },
       "detail": {
         "en": "Sign payment instructions and other critical files, and verify signatures and checksums before they reach internal systems.",
-        "ar": "وقّع تعليمات الدفع وغيرها من الملفات الحرجة، وتحقق من التواقيع وقيم التحقق قبل وصولها إلى الأنظمة الداخلية."
+        "ar": "وقع تعليمات الدفع وغيرها من الملفات الحرجة، وتحقق من التواقيع وقيم التحقق قبل وصولها إلى الأنظمة الداخلية."
       },
       "nist": [
         "SI-7",
@@ -145,11 +145,11 @@
       "level": "enhanced",
       "name": {
         "en": "Log every transfer with a hash",
-        "ar": "سجّل كل عملية نقل مع قيمة تجزئة"
+        "ar": "سجل كل عملية نقل مع قيمة تجزئة"
       },
       "detail": {
         "en": "Record who sent what, when, and the hash of each file, and send the records to the SIEM.",
-        "ar": "وثّق من أرسل ماذا ومتى وقيمة تجزئة كل ملف، وأرسل السجلات إلى نظام إدارة السجلات."
+        "ar": "وثق من أرسل ماذا ومتى وقيمة تجزئة كل ملف، وأرسل السجلات إلى نظام إدارة السجلات."
       },
       "nist": [
         "AU-2",
@@ -188,11 +188,11 @@
       "level": "advanced",
       "name": {
         "en": "Govern each exchange with an agreement",
-        "ar": "احكم كل تبادل باتفاقية"
+        "ar": "اضبط كل تبادل باتفاقية"
       },
       "detail": {
         "en": "Record the data, channel, keys, contacts, and incident duties for each partner in an agreement, and review it every year.",
-        "ar": "وثّق لكل شريك البيانات والقناة والمفاتيح وجهات التواصل وواجبات الحوادث في اتفاقية، وراجعها كل عام."
+        "ar": "وثق لكل شريك البيانات والقناة والمفاتيح وجهات التواصل وواجبات الحوادث في اتفاقية، وراجعها كل عام."
       },
       "nist": [
         "CA-3",
@@ -224,7 +224,7 @@
   "tradeoffs": [
     {
       "en": "Moving partners onto one platform takes coordination with each of them, so it happens in waves.",
-      "ar": "يتطلب نقل الشركاء إلى منصة واحدة تنسيقًا مع كل منهم، لذا يحدث على مراحل."
+      "ar": "يتطلب نقل الشركاء إلى منصة واحدة تنسيقا مع كل منهم، لذا يحدث على مراحل."
     },
     {
       "en": "Rebuilding documents removes macros and active content that some partners rely on.",
@@ -232,7 +232,7 @@
     },
     {
       "en": "Signing and key rotation add work for partners with small technical teams.",
-      "ar": "يضيف التوقيع وتغيير المفاتيح عملًا على الشركاء الذين يملكون فرقًا تقنية صغيرة."
+      "ar": "يضيف التوقيع وتغيير المفاتيح عملا على الشركاء الذين يملكون فرقا تقنية صغيرة."
     }
   ],
   "antipatterns": [
@@ -242,7 +242,7 @@
     },
     {
       "en": "Incoming files dropped straight into the folder that core systems read.",
-      "ar": "ملفات واردة تُلقى مباشرة في المجلد الذي تقرأ منه الأنظمة الأساسية."
+      "ar": "ملفات واردة تلقى مباشرة في المجلد الذي تقرأ منه الأنظمة الأساسية."
     },
     {
       "en": "Payment files exchanged by email.",
@@ -252,15 +252,15 @@
   "verify": [
     {
       "en": "Send a test file with a harmless malware signature, and confirm that it stays in quarantine.",
-      "ar": "أرسل ملفًا اختباريًا يحمل توقيع برمجية ضارة غير مؤذٍ، وتأكد من بقائه في منطقة العزل."
+      "ar": "أرسل ملفا اختباريا غير مؤذ يحمل توقيع برمجية ضارة، وتأكد من بقائه في منطقة العزل."
     },
     {
       "en": "Change one byte of a signed test payment file, and confirm that it is rejected before release.",
-      "ar": "غيّر بايتًا واحدًا في ملف مدفوعات اختباري موقّع، وتأكد من رفضه قبل إطلاقه."
+      "ar": "غير بايتا واحدا في ملف مدفوعات اختباري موقع، وتأكد من رفضه قبل إطلاقه."
     },
     {
       "en": "Pick a transfer from last month, and confirm that the logs show who sent it, when, and its hash.",
-      "ar": "اختر عملية نقل من الشهر الماضي، وتأكد من أن السجلات تُظهر من أرسلها ومتى وقيمة تجزئتها."
+      "ar": "اختر عملية نقل من الشهر الماضي، وتأكد من أن السجلات تظهر من أرسلها ومتى وقيمة تجزئتها."
     }
   ],
   "attack": [
@@ -293,7 +293,7 @@
     {
       "title": {
         "en": "RFC 4130, Secure business data interchange over HTTP (AS2)",
-        "ar": "المعيار RFC 4130 لتبادل بيانات الأعمال الآمن عبر HTTP، ويُعرف باسم AS2"
+        "ar": "المعيار RFC 4130 لتبادل بيانات الأعمال الآمن عبر HTTP، ويعرف باسم AS2"
       },
       "url": "https://datatracker.ietf.org/doc/html/rfc4130"
     }

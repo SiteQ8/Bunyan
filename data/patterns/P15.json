@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "When regulated data is spread across the network, every system that touches it or can reach it falls into scope, and the strictest requirements have to be met everywhere. That is expensive and rarely achieved, and the gaps that remain are where attackers find the data.",
-    "ar": "إذا انتشرت البيانات الخاضعة للتنظيم في أنحاء الشبكة دخل في النطاق كل نظام يتعامل معها أو يستطيع الوصول إليها، ووجب تطبيق أشد المتطلبات في كل مكان، وهذا مكلف ونادرًا ما يتحقق، وفي الثغرات المتبقية يجد المهاجمون البيانات."
+    "ar": "إذا انتشرت البيانات الخاضعة للتنظيم في أنحاء الشبكة دخل في النطاق كل نظام يتعامل معها أو يستطيع الوصول إليها، ووجب تطبيق أشد المتطلبات في كل مكان، وهذا مكلف وقلما يتحقق، وفي الثغرات المتبقية يجد المهاجمون البيانات."
   },
   "useWhen": [
     {
@@ -25,17 +25,17 @@
     },
     {
       "en": "A regulator requires specific controls for a defined set of systems.",
-      "ar": "تشترط جهة تنظيمية ضوابط محددة لمجموعة معرّفة من الأنظمة."
+      "ar": "تشترط جهة تنظيمية ضوابط محددة لمجموعة معرفة من الأنظمة."
     }
   ],
   "design": [
     {
       "en": "Reduce first. Remove regulated data you do not need, and replace stored card numbers with tokens from a tokenization service or payment provider, so that fewer systems ever see the real data. Then build the enclave: a segmented network with its own firewalls and deny-by-default rules, administration only through jump hosts inside the enclave, separate identities or at least separate privileged groups, and its own logging and file integrity monitoring.",
-      "ar": "ابدأ بالتقليص، فاحذف البيانات الخاضعة للتنظيم التي لا تحتاجها، واستبدل أرقام البطاقات المخزنة برموز من خدمة استبدال رمزي أو من مزود المدفوعات حتى يقل عدد الأنظمة التي ترى البيانات الحقيقية، ثم ابنِ النطاق المعزول بشبكة مقسّمة لها جدران حمايتها وقواعد المنع الافتراضي، وبإدارة لا تتم إلا عبر خوادم وسيطة داخل النطاق، وبهويات منفصلة أو على الأقل بمجموعات صلاحيات هامة منفصلة، مع سجلات خاصة به ومراقبة لسلامة الملفات."
+      "ar": "ابدأ بالتقليص، فاحذف البيانات الخاضعة للتنظيم التي لا تحتاج إليها، واستبدل أرقام البطاقات المخزنة برموز من خدمة استبدال بالرموز أو من مزود المدفوعات حتى يقل عدد الأنظمة التي ترى البيانات الحقيقية، ثم ابن النطاق المعزول بشبكة مقسمة لها جدران حمايتها وقواعد المنع الافتراضي، وبإدارة لا تجري إلا عبر خوادم قفز داخل النطاق، وبهويات منفصلة أو على الأقل بمجموعات صلاحيات حساسة منفصلة، مع سجلات خاصة به ومراقبة لسلامة الملفات."
     },
     {
       "en": "Document every connection into and out of the enclave with its business reason, and test segmentation regularly to prove that out-of-scope systems really cannot reach it. For SWIFT the same idea appears as the secure zone of the Customer Security Controls Framework, and for payment cards as the cardholder data environment of PCI DSS.",
-      "ar": "وثّق كل اتصال يدخل النطاق المعزول أو يخرج منه مع مبرره في الأعمال، واختبر التقسيم بانتظام لتثبت أن الأنظمة الخارجة عن النطاق لا تستطيع الوصول إليه فعلًا، وتظهر الفكرة نفسها في سويفت باسم المنطقة الآمنة ضمن إطار الضوابط الأمنية للعملاء، بينما تظهر في بطاقات الدفع باسم بيئة بيانات حاملي البطاقات في PCI DSS."
+      "ar": "وثق كل اتصال يدخل النطاق المعزول أو يخرج منه مع مبرره في الأعمال، واختبر التجزئة بانتظام لتثبت أن الأنظمة الخارجة عن النطاق لا تستطيع الوصول إليه فعلا، وتظهر الفكرة نفسها في سويفت باسم المنطقة الآمنة ضمن إطار الضوابط الأمنية للعملاء، بينما تظهر في بطاقات الدفع باسم بيئة بيانات حاملي البطاقات في PCI DSS."
     }
   ],
   "controls": [
@@ -43,11 +43,11 @@
       "level": "foundation",
       "name": {
         "en": "Minimise regulated data",
-        "ar": "قلّل البيانات الخاضعة للتنظيم"
+        "ar": "قلل البيانات الخاضعة للتنظيم"
       },
       "detail": {
         "en": "Stop storing regulated data you do not need, and replace stored card numbers with tokens wherever the business process allows.",
-        "ar": "توقف عن حفظ البيانات الخاضعة للتنظيم التي لا تحتاجها، واستبدل أرقام البطاقات المخزنة برموز حيثما تسمح عملية الأعمال."
+        "ar": "توقف عن حفظ البيانات الخاضعة للتنظيم التي لا تحتاج إليها، واستبدل أرقام البطاقات المخزنة برموز حيثما تسمح عملية الأعمال."
       },
       "nist": [
         "SI-12"
@@ -63,11 +63,11 @@
       "level": "foundation",
       "name": {
         "en": "Segment the enclave",
-        "ar": "اعزل النطاق بالتقسيم"
+        "ar": "اعزل النطاق بالتجزئة"
       },
       "detail": {
         "en": "Isolate enclave systems in their own network segment, with deny-by-default filtering and a documented list of allowed connections.",
-        "ar": "اعزل أنظمة النطاق في قطاع شبكي خاص بها، مع تصفية قائمة على المنع الافتراضي وقائمة موثقة بالاتصالات المسموح بها."
+        "ar": "اعزل أنظمة النطاق في قطاع شبكي خاص بها، مع ترشيح للحركة أصله المنع وقائمة موثقة بالاتصالات المسموح بها."
       },
       "nist": [
         "SC-7",
@@ -87,11 +87,11 @@
       "level": "foundation",
       "name": {
         "en": "Administer the enclave separately",
-        "ar": "أدر النطاق المعزول بصورة منفصلة"
+        "ar": "أدر النطاق المعزول إدارة منفصلة"
       },
       "detail": {
         "en": "Administer enclave systems only through jump hosts inside the enclave, with MFA and with accounts used for nothing else.",
-        "ar": "لا تُدر أنظمة النطاق إلا عبر خوادم وسيطة داخله، مع تحقق متعدد العناصر وحسابات لا تُستخدم لأي غرض آخر."
+        "ar": "لا تدر أنظمة النطاق إلا عبر خوادم قفز داخله، مع مصادقة متعددة العوامل وحسابات لا تستخدم لأي غرض آخر."
       },
       "nist": [
         "AC-6(5)",
@@ -115,7 +115,7 @@
       },
       "detail": {
         "en": "Run file integrity monitoring on critical enclave files, log all access to regulated data, and review the alerts every day.",
-        "ar": "شغّل مراقبة سلامة الملفات على الملفات الحرجة في النطاق، وسجّل كل وصول إلى البيانات الخاضعة للتنظيم، وراجع التنبيهات كل يوم."
+        "ar": "شغل مراقبة سلامة الملفات على الملفات الحرجة في النطاق، وسجل كل وصول إلى البيانات الخاضعة للتنظيم، وراجع التنبيهات كل يوم."
       },
       "nist": [
         "SI-7",
@@ -134,7 +134,7 @@
       "level": "enhanced",
       "name": {
         "en": "Test segmentation",
-        "ar": "اختبر التقسيم"
+        "ar": "اختبر التجزئة"
       },
       "detail": {
         "en": "Prove on a fixed schedule, at least as often as your obligations require and after every change, that systems outside the enclave cannot reach it.",
@@ -154,11 +154,11 @@
       "level": "enhanced",
       "name": {
         "en": "Harden enclave systems",
-        "ar": "حصّن أنظمة النطاق"
+        "ar": "حصن أنظمة النطاق"
       },
       "detail": {
         "en": "Apply a hardening baseline, remove unnecessary services, and restrict software on enclave systems to an allow list.",
-        "ar": "طبّق خط أساس للتحصين، وأزل الخدمات غير الضرورية، واقصر البرمجيات على أنظمة النطاق على قائمة سماح."
+        "ar": "طبق إعدادات أساسية محصنة، وأزل الخدمات غير الضرورية، واقصر البرمجيات على أنظمة النطاق على قائمة سماح."
       },
       "nist": [
         "CM-6",
@@ -182,7 +182,7 @@
       },
       "detail": {
         "en": "Use a separate directory or tenant for the enclave, so that a compromise of the corporate directory does not grant access to it.",
-        "ar": "استخدم دليلًا أو مستأجرًا منفصلًا للنطاق، حتى لا يمنح اختراق دليل المؤسسة وصولًا إليه."
+        "ar": "استخدم دليلا أو مستأجرا منفصلا للنطاق، حتى لا يمنح اختراق دليل المؤسسة وصولا إليه."
       },
       "nist": [
         "AC-2",
@@ -201,7 +201,7 @@
       },
       "detail": {
         "en": "Protect the keys for regulated data in hardware security modules, with dual control for key management.",
-        "ar": "احمِ مفاتيح البيانات الخاضعة للتنظيم في وحدات أمن الأجهزة، مع رقابة ثنائية على إدارة المفاتيح."
+        "ar": "احم مفاتيح البيانات الخاضعة للتنظيم في وحدات أمن الأجهزة، مع رقابة ثنائية على إدارة المفاتيح."
       },
       "nist": [
         "SC-12",
@@ -218,7 +218,7 @@
   "decisions": [
     {
       "en": "Which systems are in scope, and which were taken out of scope by tokenization or outsourcing?",
-      "ar": "ما الأنظمة الداخلة في النطاق، وما الأنظمة التي خرجت منه بفضل الاستبدال الرمزي أو الإسناد الخارجي؟"
+      "ar": "ما الأنظمة الداخلة في النطاق، وما الأنظمة التي خرجت منه بفضل الاستبدال بالرموز أو الإسناد الخارجي؟"
     },
     {
       "en": "Which connections cross the enclave boundary, and what is the business reason for each?",
@@ -232,21 +232,21 @@
   "tradeoffs": [
     {
       "en": "A separate enclave duplicates some infrastructure, such as jump hosts and monitoring, which adds cost.",
-      "ar": "يكرر النطاق المعزول جزءًا من البنية التحتية مثل الخوادم الوسيطة وأدوات المراقبة، مما يزيد التكلفة."
+      "ar": "يكرر النطاق المعزول جزءا من البنية التحتية مثل خوادم القفز وأدوات المراقبة، مما يزيد التكلفة."
     },
     {
       "en": "Outsourcing card processing shrinks scope but moves trust to the provider, which must itself be assessed.",
-      "ar": "يقلص إسناد معالجة البطاقات إلى جهة خارجية النطاق، لكنه ينقل الثقة إلى المزود الذي يجب تقييمه هو أيضًا."
+      "ar": "يقلص إسناد معالجة البطاقات إلى جهة خارجية النطاق، لكنه ينقل الثقة إلى المزود الذي يجب تقييمه هو أيضا."
     },
     {
       "en": "Every new connection a project asks for weakens the boundary, so review each one.",
-      "ar": "يُضعف كل اتصال جديد يطلبه مشروع ما الحدود، لذا راجع كل طلب على حدة."
+      "ar": "يضعف كل اتصال جديد يطلبه مشروع ما الحدود، لذا راجع كل طلب على حدة."
     }
   ],
   "antipatterns": [
     {
       "en": "Scope drawn around a diagram rather than around the real data flows.",
-      "ar": "رسم حدود النطاق حول مخطط بدلًا من رسمها حول تدفقات البيانات الحقيقية."
+      "ar": "رسم حدود النطاق حول مخطط بدلا من رسمها حول تدفقات البيانات الحقيقية."
     },
     {
       "en": "Enclave systems administered from ordinary corporate laptops.",
@@ -302,7 +302,7 @@
     {
       "title": {
         "en": "CORF Workbook, an open assessment tool for the Central Bank of Kuwait Cyber and Operational Resilience Framework",
-        "ar": "أداة مفتوحة للتقييم وفق إطار الصمود السيبراني والتشغيلي الصادر عن بنك الكويت المركزي"
+        "ar": "أداة تقييم وفق إطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي"
       },
       "url": "https://github.com/SiteQ8/CORF"
     }

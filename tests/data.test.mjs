@@ -96,7 +96,7 @@ test('controls cover all three levels and map to real catalogue entries', () => 
       for (const id of c.iso) assert.ok(catalogs.iso.controls[id], `${label}: ISO A.${id} is an Annex A control`);
       for (const list of [c.nist, c.cis, c.iso]) assert.equal(new Set(list).size, list.length, `${label} has no duplicate mapping`);
     }
-    // Levels appear in order, so the generated pages and the advisor read naturally.
+    // Levels appear in order, so the pages and the advisor read naturally.
     const order = p.controls.map((c) => LEVELS.indexOf(c.level));
     assert.deepEqual(order, [...order].sort((a, b) => a - b), `${p.id} lists controls from foundation to advanced`);
   }

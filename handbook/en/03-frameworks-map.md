@@ -37,7 +37,7 @@ In the Gulf, national and sector regulations add their own requirements, and the
 
 ## A practical stack
 
-Most organisations need fewer frameworks than they think. A practical stack is NIST CSF 2.0 to organise the programme, CIS Controls to decide what comes first, one control catalogue as the shared vocabulary, either NIST SP 800-53 or Annex A of ISO/IEC 27001, then ATT&CK to test designs against real attacks, and the regulation of your sector on top. Every control in the Bunyan patterns is mapped to SP 800-53, CIS, and ISO, so that one design can serve several frameworks at once.
+Most organisations need fewer frameworks than they think. A practical stack is NIST CSF 2.0 to organise the programme, CIS Controls to decide what comes first, one control catalogue as the shared vocabulary, either NIST SP 800-53 or Annex A of ISO/IEC 27001, then ATT&CK to test designs against real attacks, and the regulation of your sector on top. Every control in the Bunyan patterns is mapped to SP 800-53 and ISO, and to CIS where it has a match, so that one design can serve several frameworks at once.
 
 ## Do not collect frameworks
 

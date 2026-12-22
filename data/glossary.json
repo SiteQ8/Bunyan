@@ -20,7 +20,7 @@
       },
       "definition": {
         "en": "A check that a container platform runs before accepting a workload, used to reject unsigned images or unsafe settings.",
-        "ar": "فحص تجريه منصة الحاويات قبل قبول عبء العمل، ويُستخدم لرفض الصور غير الموقّعة أو الإعدادات غير الآمنة."
+        "ar": "فحص تجريه منصة الحاويات قبل قبول حمل العمل، ويستخدم لرفض الصور غير الموقعة أو الإعدادات غير الآمنة."
       },
       "pattern": "P16"
     },
@@ -32,7 +32,7 @@
       },
       "definition": {
         "en": "A list of what is permitted, such as destinations, software, or senders, where everything else is refused.",
-        "ar": "قائمة بما يُسمح به من وجهات أو برمجيات أو مرسلين، ويُرفض كل ما سواها."
+        "ar": "قائمة بما يسمح به من وجهات أو برمجيات أو مرسلين، ويرفض كل ما سواها."
       }
     },
     {
@@ -43,7 +43,7 @@
       },
       "definition": {
         "en": "A signed statement from the mobile platform that a request comes from your genuine app on a genuine device.",
-        "ar": "إفادة موقّعة من منصة الهاتف تثبت أن الطلب صادر عن تطبيقك الأصلي على جهاز سليم."
+        "ar": "إفادة موقعة من منصة الهاتف تثبت أن الطلب صادر عن تطبيقك الأصلي على جهاز سليم."
       },
       "pattern": "P27"
     },
@@ -55,7 +55,7 @@
       },
       "definition": {
         "en": "A short document that records one design decision, the options considered, and the reasons for the choice.",
-        "ar": "وثيقة قصيرة تسجّل قرارًا تصميميًا واحدًا والخيارات التي دُرست وأسباب الاختيار."
+        "ar": "وثيقة قصيرة تسجل قرارا تصميميا واحدا والخيارات التي درست وأسباب الاختيار."
       }
     },
     {
@@ -66,7 +66,7 @@
       },
       "definition": {
         "en": "A design stance that plans for an attacker already being inside, and limits what they could reach and how quickly they would be seen.",
-        "ar": "موقف تصميمي يخطط لوجود مهاجم في الداخل بالفعل، فيحدّ مما يستطيع الوصول إليه ويسرّع اكتشافه."
+        "ar": "مبدأ في التصميم يخطط لوجود مهاجم في الداخل بالفعل، فيحد مما يستطيع الوصول إليه ويسرع اكتشافه."
       }
     },
     {
@@ -88,18 +88,18 @@
       },
       "definition": {
         "en": "A diagram that breaks an attacker's goal into the different ways of reaching it, so that defences can be placed where paths meet.",
-        "ar": "مخطط يقسّم هدف المهاجم إلى الطرق المختلفة لبلوغه، حتى توضع الدفاعات حيث تلتقي المسارات."
+        "ar": "مخطط يقسم هدف المهاجم إلى الطرق المختلفة لبلوغه، حتى توضع الدفاعات حيث تلتقي المسارات."
       }
     },
     {
       "id": "authentication",
       "term": {
         "en": "Authentication",
-        "ar": "التحقق من الهوية"
+        "ar": "المصادقة"
       },
       "definition": {
         "en": "Proving that a person, device, or service is who it claims to be.",
-        "ar": "إثبات أن الشخص أو الجهاز أو الخدمة هو فعلًا من يدّعي أنه هو."
+        "ar": "إثبات أن الشخص أو الجهاز أو الخدمة هو من يقول إنه هو."
       },
       "pattern": "P02"
     },
@@ -123,7 +123,7 @@
       },
       "definition": {
         "en": "How much an attacker could reach or damage from a single compromised account, system, or key.",
-        "ar": "مقدار ما يستطيع المهاجم الوصول إليه أو الإضرار به انطلاقًا من حساب أو نظام أو مفتاح واحد مخترق."
+        "ar": "مقدار ما يستطيع المهاجم الوصول إليه أو الإضرار به انطلاقا من حساب أو نظام أو مفتاح واحد مخترق."
       }
     },
     {
@@ -134,7 +134,7 @@
       },
       "definition": {
         "en": "An emergency account kept sealed for when normal administration fails, whose every use raises an alert.",
-        "ar": "حساب للطوارئ يبقى مغلقًا لحين تعطل الإدارة المعتادة، ويُطلق كل استخدام له تنبيهًا."
+        "ar": "حساب للطوارئ يبقى مغلقا لحين تعطل الإدارة المعتادة، ويطلق كل استخدام له تنبيها."
       },
       "pattern": "P03"
     },
@@ -146,7 +146,7 @@
       },
       "definition": {
         "en": "Signed evidence of how, where, and from what source an artifact was built.",
-        "ar": "دليل موقّع يبيّن كيف بُني المُخرَج وأين بُني ومن أي مصدر."
+        "ar": "دليل موقع يبين كيف بني المخرج وأين بني ومن أي مصدر."
       },
       "pattern": "P11"
     },
@@ -158,7 +158,7 @@
       },
       "definition": {
         "en": "Fraud in which an attacker uses a spoofed or compromised mailbox to trick staff into paying money or sending data.",
-        "ar": "احتيال يستخدم فيه المهاجم صندوق بريد منتحلًا أو مخترقًا لخداع الموظفين كي يدفعوا مالًا أو يرسلوا بيانات."
+        "ar": "احتيال يستخدم فيه المهاجم صندوق بريد منتحلا أو مخترقا لخداع الموظفين كي يدفعوا مالا أو يرسلوا بيانات."
       },
       "pattern": "P18"
     },
@@ -170,7 +170,7 @@
       },
       "definition": {
         "en": "The service that issues and signs digital certificates, whose keys must be among the best protected in the organisation.",
-        "ar": "الخدمة التي تُصدر الشهادات الرقمية وتوقّعها، ويجب أن تكون مفاتيحها من أكثر ما يُحمى في المؤسسة."
+        "ar": "الخدمة التي تصدر الشهادات الرقمية وتوقعها، ويجب أن تكون مفاتيحها من أكثر ما يحمى في المؤسسة."
       },
       "pattern": "P08"
     },
@@ -178,11 +178,11 @@
       "id": "chain-of-custody",
       "term": {
         "en": "Chain of custody",
-        "ar": "سلسلة الحفظ"
+        "ar": "سلسلة الحيازة"
       },
       "definition": {
         "en": "The record of who collected, handled, and stored a piece of evidence, and when, which lets it be trusted later.",
-        "ar": "سجل من جمع الدليل وتعامل معه وحفظه ومتى، وهو ما يسمح بالوثوق به لاحقًا."
+        "ar": "سجل من جمع الدليل وتعامل معه وحفظه ومتى، وهو ما يسمح بالوثوق به لاحقا."
       },
       "pattern": "P24"
     },
@@ -194,7 +194,7 @@
       },
       "definition": {
         "en": "A service that discovers which SaaS services people use, and governs and protects that use.",
-        "ar": "خدمة تكتشف الخدمات السحابية الجاهزة التي يستخدمها الناس، وتحكم ذلك الاستخدام وتحميه."
+        "ar": "خدمة تكتشف الخدمات السحابية الجاهزة التي يستخدمها الناس، وتضبط ذلك الاستخدام وتحميه."
       },
       "pattern": "P20"
     },
@@ -202,11 +202,11 @@
       "id": "compensating-control",
       "term": {
         "en": "Compensating control",
-        "ar": "الضابط البديل"
+        "ar": "الضابط التعويضي"
       },
       "definition": {
         "en": "A control put in place because the preferred control is not possible, which reduces the same risk another way.",
-        "ar": "ضابط يُطبَّق لتعذّر تطبيق الضابط المفضل، ويقلل الخطر نفسه بطريقة أخرى."
+        "ar": "ضابط يطبق لتعذر تطبيق الضابط المفضل، ويقلل الخطر نفسه بطريقة أخرى."
       }
     },
     {
@@ -217,7 +217,7 @@
       },
       "definition": {
         "en": "Policies in the identity provider that decide sign-in based on the user, device, location, and risk.",
-        "ar": "سياسات في مزود الهوية تحدد قبول الدخول بناءً على المستخدم والجهاز والموقع ودرجة المخاطر."
+        "ar": "سياسات في مزود الهوية تحدد قبول الدخول بناء على المستخدم والجهاز والموقع ودرجة المخاطر."
       },
       "pattern": "P02"
     },
@@ -253,7 +253,7 @@
       },
       "definition": {
         "en": "An attack that tricks a user into granting a malicious app access to their mail or files, with no password stolen at all.",
-        "ar": "هجوم يخدع المستخدم كي يمنح تطبيقًا خبيثًا وصولًا إلى بريده أو ملفاته، دون سرقة أي كلمة مرور."
+        "ar": "هجوم يخدع المستخدم كي يمنح تطبيقا خبيثا وصولا إلى بريده أو ملفاته، دون سرقة أي كلمة مرور."
       },
       "pattern": "P25"
     },
@@ -277,14 +277,14 @@
       },
       "definition": {
         "en": "The management layer of a platform, such as a cloud console or a cluster API, from which everything else is configured.",
-        "ar": "طبقة الإدارة في المنصة مثل لوحة تحكم السحابة أو الواجهة البرمجية للعنقود، ومنها يُضبط كل ما سواها."
+        "ar": "طبقة الإدارة في المنصة مثل لوحة تحكم السحابة أو الواجهة البرمجية للعنقود، ومنها يضبط كل ما سواها."
       }
     },
     {
       "id": "crypto-agility",
       "term": {
         "en": "Crypto agility",
-        "ar": "المرونة في التشفير"
+        "ar": "مرونة التشفير"
       },
       "definition": {
         "en": "The ability to change algorithms and keys without redesigning systems, needed for the move to post-quantum cryptography.",
@@ -300,7 +300,7 @@
       },
       "definition": {
         "en": "An inventory of the algorithms, keys, certificates, and protocols that a system uses, often shortened to CBOM.",
-        "ar": "حصر للخوارزميات والمفاتيح والشهادات والبروتوكولات التي يستخدمها النظام، ويُختصر إلى CBOM في الغالب."
+        "ar": "حصر للخوارزميات والمفاتيح والشهادات والبروتوكولات التي يستخدمها النظام، ويختصر إلى CBOM في الغالب."
       },
       "pattern": "P23"
     },
@@ -324,7 +324,7 @@
       },
       "definition": {
         "en": "Tools and rules that detect sensitive data leaving through email, web, devices, or cloud services, and alert or block it.",
-        "ar": "أدوات وقواعد تكشف خروج البيانات الحساسة عبر البريد أو الويب أو الأجهزة أو الخدمات السحابية، فتنبّه إليه أو تمنعه."
+        "ar": "أدوات وقواعد تكشف خروج البيانات الحساسة عبر البريد أو الويب أو الأجهزة أو الخدمات السحابية، فتنبه إليه أو تمنعه."
       },
       "pattern": "P09"
     },
@@ -344,7 +344,7 @@
       "id": "data-residency",
       "term": {
         "en": "Data residency",
-        "ar": "إقامة البيانات"
+        "ar": "توطين البيانات"
       },
       "definition": {
         "en": "The requirement that data be stored and processed only in a particular country or region.",
@@ -372,7 +372,7 @@
       },
       "definition": {
         "en": "A rule set in which nothing is allowed unless a rule explicitly permits it.",
-        "ar": "مجموعة قواعد لا يُسمح فيها بأي شيء ما لم تسمح به قاعدة صراحةً."
+        "ar": "مجموعة قواعد لا يسمح فيها بأي شيء ما لم تسمح به قاعدة صراحة."
       },
       "pattern": "P04"
     },
@@ -380,7 +380,7 @@
       "id": "defense-in-depth",
       "term": {
         "en": "Defense in depth",
-        "ar": "مبدأ الدفاع الأمني متعدد المراحل"
+        "ar": "الدفاع في العمق"
       },
       "definition": {
         "en": "Layering independent controls so that the failure of one does not expose the asset.",
@@ -391,7 +391,7 @@
       "id": "dmz",
       "term": {
         "en": "Demilitarized zone",
-        "ar": "المنطقة المعزولة"
+        "ar": "المنطقة المحايدة"
       },
       "definition": {
         "en": "A network zone between an untrusted network and a trusted one, where connections from each side end.",
@@ -407,7 +407,7 @@
       },
       "definition": {
         "en": "A DNS record that tells receiving mail servers what to do with messages that fail the SPF and DKIM checks for your domain, and where to send reports.",
-        "ar": "سجل في نظام أسماء النطاقات يخبر خوادم البريد المستقبِلة بما تفعله بالرسائل التي تخفق في فحص SPF وDKIM لنطاقك، وإلى أين ترسل التقارير."
+        "ar": "سجل في نظام أسماء النطاقات يخبر خوادم البريد المستقبلة بما تفعله بالرسائل التي تخفق في فحص SPF وDKIM لنطاقك، وإلى أين ترسل التقارير."
       },
       "pattern": "P18"
     },
@@ -427,11 +427,11 @@
       "id": "egress-filtering",
       "term": {
         "en": "Egress filtering",
-        "ar": "تصفية الحركة الصادرة"
+        "ar": "ترشيح الحركة الصادرة"
       },
       "definition": {
         "en": "Controlling which destinations systems may connect to on the way out.",
-        "ar": "التحكم في الوجهات التي يُسمح للأنظمة بالاتصال بها عند الخروج."
+        "ar": "التحكم في الوجهات التي يسمح للأنظمة بالاتصال بها عند الخروج."
       },
       "pattern": "P05"
     },
@@ -439,11 +439,11 @@
       "id": "edr",
       "term": {
         "en": "Endpoint detection and response",
-        "ar": "الكشف والاستجابة على الأجهزة الطرفية"
+        "ar": "كشف نقاط النهاية والاستجابة"
       },
       "definition": {
         "en": "Software on each device that records activity, detects attacks, and lets responders investigate and isolate the device remotely.",
-        "ar": "برمجية على كل جهاز تسجل النشاط وتكشف الهجمات، وتمكّن المستجيبين من التحقيق وعزل الجهاز عن بعد."
+        "ar": "برمجية على كل جهاز تسجل النشاط وتكشف الهجمات، وتمكن المستجيبين من التحقيق وعزل الجهاز عن بعد."
       },
       "pattern": "P19"
     },
@@ -467,7 +467,7 @@
       },
       "definition": {
         "en": "The Exploit Prediction Scoring System, which estimates the probability that a vulnerability will be exploited in the next thirty days.",
-        "ar": "نظام للتنبؤ باستغلال الثغرات، يقدّر احتمال استغلال الثغرة خلال الأيام الثلاثين القادمة."
+        "ar": "نظام للتنبؤ باستغلال الثغرات، يقدر احتمال استغلال الثغرة خلال الأيام الثلاثين القادمة."
       },
       "pattern": "P21"
     },
@@ -479,7 +479,7 @@
       },
       "definition": {
         "en": "Giving an AI system more tools, permissions, or autonomy than its task needs, so that a manipulated model can do real harm.",
-        "ar": "منح نظام الذكاء الاصطناعي أدوات أو صلاحيات أو استقلالية تفوق ما تحتاجه مهمته، فيستطيع النموذج المتلاعب به إحداث ضرر حقيقي."
+        "ar": "منح نظام الذكاء الاصطناعي أدوات أو صلاحيات أو استقلالية تفوق ما تحتاج إليه مهمته، فيستطيع النموذج المتلاعب به إحداث ضرر حقيقي."
       },
       "pattern": "P29"
     },
@@ -491,7 +491,7 @@
       },
       "definition": {
         "en": "Designing a control so that when it breaks it denies access rather than allowing it.",
-        "ar": "تصميم الضابط بحيث يرفض الوصول عند تعطله بدلًا من أن يسمح به."
+        "ar": "تصميم الضابط بحيث يرفض الوصول عند تعطله بدلا من أن يسمح به."
       }
     },
     {
@@ -502,7 +502,7 @@
       },
       "definition": {
         "en": "Moving a service from a failed site or component to a standby that takes over.",
-        "ar": "نقل الخدمة من موقع أو مكوّن أخفق إلى بديل احتياطي يتولى العمل."
+        "ar": "نقل الخدمة من موقع أو مكون أخفق إلى بديل احتياطي يتولى العمل."
       },
       "pattern": "P22"
     },
@@ -514,7 +514,7 @@
       },
       "definition": {
         "en": "A tamper-resistant device that generates and holds keys and performs cryptographic operations without exposing them.",
-        "ar": "جهاز مقاوم للعبث يُنشئ المفاتيح ويحفظها وينفّذ عمليات التشفير دون كشفها."
+        "ar": "جهاز مقاوم للعبث ينشئ المفاتيح ويحفظها وينفذ عمليات التشفير دون كشفها."
       },
       "pattern": "P08"
     },
@@ -538,7 +538,7 @@
       },
       "definition": {
         "en": "The service that authenticates people and issues the tokens that applications trust.",
-        "ar": "الخدمة التي تتحقق من هوية الأشخاص وتُصدر الرموز التي تثق بها التطبيقات."
+        "ar": "الخدمة التي تتحقق من هوية الأشخاص وتصدر الرموز التي تثق بها التطبيقات."
       },
       "pattern": "P02"
     },
@@ -570,11 +570,11 @@
       "id": "iac",
       "term": {
         "en": "Infrastructure as code",
-        "ar": "البنية التحتية بوصفها شيفرة"
+        "ar": "البنية التحتية كشيفرة"
       },
       "definition": {
         "en": "Defining infrastructure in version-controlled files that a pipeline applies, instead of configuring it by hand.",
-        "ar": "تعريف البنية التحتية في ملفات تُدار إصداراتها ويطبّقها مسار نشر، بدلًا من إعدادها يدويًا."
+        "ar": "تعريف البنية التحتية في ملفات تدار إصداراتها ويطبقها مسار نشر، بدلا من إعدادها يدويا."
       },
       "pattern": "P06"
     },
@@ -586,7 +586,7 @@
       },
       "definition": {
         "en": "Privileged access granted for a specific task and a limited time, then removed automatically.",
-        "ar": "وصول بصلاحيات هامة يُمنح لمهمة محددة ولوقت محدود ثم يُسحب آليًا."
+        "ar": "وصول بصلاحيات حساسة يمنح لمهمة محددة ولوقت محدود ثم يسحب آليا."
       },
       "pattern": "P03"
     },
@@ -610,7 +610,7 @@
       },
       "definition": {
         "en": "Vulnerabilities with evidence of exploitation in the wild, listed in catalogues such as the one CISA maintains.",
-        "ar": "ثغرات يوجد دليل على استغلالها فعليًا، وتُدرج في فهارس مثل الفهرس الذي تحتفظ به CISA."
+        "ar": "ثغرات يوجد دليل على استغلالها فعليا، وتدرج في فهارس مثل الفهرس الذي تحتفظ به CISA."
       },
       "pattern": "P21"
     },
@@ -618,11 +618,11 @@
       "id": "landing-zone",
       "term": {
         "en": "Landing zone",
-        "ar": "منطقة الإطلاق السحابية"
+        "ar": "البيئة التأسيسية السحابية"
       },
       "definition": {
         "en": "A prepared cloud foundation of accounts, identity, network, logging, and guardrails that new workloads are deployed into.",
-        "ar": "أساس سحابي مُعدّ مسبقًا من الحسابات والهوية والشبكة والسجلات والضوابط الوقائية، تُنشر فيه أعباء العمل الجديدة."
+        "ar": "أساس سحابي معد مسبقا من الحسابات والهوية والشبكة والسجلات وحواجز الحماية، تنشر فيه أحمال العمل الجديدة."
       },
       "pattern": "P06"
     },
@@ -630,7 +630,7 @@
       "id": "lateral-movement",
       "term": {
         "en": "Lateral movement",
-        "ar": "التنقل الجانبي"
+        "ar": "الحركة الجانبية"
       },
       "definition": {
         "en": "An attacker moving from the first compromised system to others inside the network.",
@@ -646,7 +646,7 @@
       },
       "definition": {
         "en": "Giving each identity only the access it needs, for only as long as it needs it.",
-        "ar": "منح كل هوية الصلاحيات التي تحتاجها فقط وللمدة التي تحتاجها فقط."
+        "ar": "منح كل هوية الصلاحيات التي تحتاج إليها فقط وللمدة التي تحتاج إليها فقط."
       }
     },
     {
@@ -657,7 +657,7 @@
       },
       "definition": {
         "en": "Malware inside the browser that changes what the user sends or sees, while the connection itself stays secure.",
-        "ar": "برمجية ضارة داخل المتصفح تغيّر ما يرسله المستخدم أو يراه، بينما يبقى الاتصال نفسه آمنًا."
+        "ar": "برمجية ضارة داخل المتصفح تغير ما يرسله المستخدم أو يراه، بينما يبقى الاتصال نفسه آمنا."
       },
       "pattern": "P32"
     },
@@ -665,11 +665,11 @@
       "id": "mft",
       "term": {
         "en": "Managed file transfer",
-        "ar": "النقل المُدار للملفات"
+        "ar": "النقل المدار للملفات"
       },
       "definition": {
         "en": "A platform that runs file exchanges with partners centrally, with authentication, encryption, scanning, and a record of every transfer.",
-        "ar": "منصة تدير تبادل الملفات مع الشركاء مركزيًا، مع التحقق من الهوية والتشفير والفحص وسجل لكل عملية نقل."
+        "ar": "منصة تدير تبادل الملفات مع الشركاء مركزيا، مع التحقق من الهوية والتشفير والفحص وسجل لكل عملية نقل."
       },
       "pattern": "P26"
     },
@@ -677,11 +677,11 @@
       "id": "microsegmentation",
       "term": {
         "en": "Microsegmentation",
-        "ar": "التقسيم الدقيق"
+        "ar": "التجزئة الدقيقة"
       },
       "definition": {
         "en": "Segmentation applied to individual workloads, so that each one can reach only its named dependencies.",
-        "ar": "تقسيم يُطبَّق على كل عبء عمل على حدة، فلا يصل كل منها إلا إلى اعتمادياته المسماة."
+        "ar": "تجزئة تطبق على كل حمل عمل على حدة، فلا يصل كل منها إلا إلى اعتمادياته المسماة."
       },
       "pattern": "P04"
     },
@@ -693,7 +693,7 @@
       },
       "definition": {
         "en": "An open protocol that connects AI applications to tools and data sources through servers that expose them.",
-        "ar": "بروتوكول مفتوح يربط تطبيقات الذكاء الاصطناعي بالأدوات ومصادر البيانات عبر خوادم تتيحها."
+        "ar": "بروتوكول معلن المواصفات يربط تطبيقات الذكاء الاصطناعي بالأدوات ومصادر البيانات عبر خوادم تتيحها."
       },
       "pattern": "P29"
     },
@@ -701,11 +701,11 @@
       "id": "mfa",
       "term": {
         "en": "Multi-factor authentication",
-        "ar": "التحقق متعدد العناصر"
+        "ar": "المصادقة متعددة العوامل"
       },
       "definition": {
         "en": "Authentication that requires two or more different kinds of evidence, such as something you have and something you know.",
-        "ar": "تحقق من الهوية يتطلب نوعين مختلفين أو أكثر من الأدلة، مثل شيء تملكه وشيء تعرفه."
+        "ar": "مصادقة تتطلب نوعين مختلفين أو أكثر من الأدلة، مثل شيء تملكه وشيء تعرفه."
       },
       "pattern": "P02"
     },
@@ -741,7 +741,7 @@
       },
       "definition": {
         "en": "A FIDO2 credential bound to a device and a website, which cannot be phished or reused on another site.",
-        "ar": "بيانات اعتماد وفق FIDO2 مرتبطة بجهاز وموقع، لا يمكن اصطيادها أو إعادة استخدامها في موقع آخر."
+        "ar": "بيانات دخول وفق FIDO2 مرتبطة بجهاز وموقع، لا يمكن اصطيادها أو إعادة استخدامها في موقع آخر."
       },
       "pattern": "P02"
     },
@@ -749,11 +749,11 @@
       "id": "phishing-resistant-mfa",
       "term": {
         "en": "Phishing-resistant MFA",
-        "ar": "التحقق متعدد العناصر المقاوم للتصيد"
+        "ar": "المصادقة متعددة العوامل المقاومة للتصيد"
       },
       "definition": {
         "en": "MFA that an attacker cannot relay through a fake site, such as passkeys, security keys, or smart cards.",
-        "ar": "تحقق متعدد العناصر لا يستطيع المهاجم تمريره عبر موقع مزيف، مثل مفاتيح المرور ومفاتيح الأمان والبطاقات الذكية."
+        "ar": "مصادقة متعددة العوامل لا يستطيع المهاجم تمريرها عبر موقع مزيف، مثل مفاتيح المرور ومفاتيح الأمان والبطاقات الذكية."
       },
       "pattern": "P02"
     },
@@ -765,7 +765,7 @@
       },
       "definition": {
         "en": "The component that evaluates a request against policy and signals and returns allow or deny.",
-        "ar": "المكوّن الذي يقيّم الطلب في ضوء السياسة والمؤشرات، ثم يعيد قرار السماح أو الرفض."
+        "ar": "المكون الذي يقيم الطلب في ضوء السياسة والمؤشرات، ثم يعيد قرار السماح أو الرفض."
       },
       "pattern": "P01"
     },
@@ -777,7 +777,7 @@
       },
       "definition": {
         "en": "The component that sits in the path of a request and carries out the decision of the policy decision point.",
-        "ar": "المكوّن الذي يقع في مسار الطلب وينفّذ قرار نقطة قرار السياسة."
+        "ar": "المكون الذي يقع في مسار الطلب وينفذ قرار نقطة قرار السياسة."
       },
       "pattern": "P01"
     },
@@ -789,7 +789,7 @@
       },
       "definition": {
         "en": "Public key algorithms designed to resist attack by quantum computers, such as ML-KEM and ML-DSA.",
-        "ar": "خوارزميات للمفتاح العام صُممت لمقاومة هجمات الحواسيب الكمية، مثل ML-KEM وML-DSA."
+        "ar": "خوارزميات للمفتاح العام صممت لمقاومة هجمات الحواسيب الكمية، مثل ML-KEM وML-DSA."
       },
       "pattern": "P23"
     },
@@ -797,11 +797,11 @@
       "id": "guardrail",
       "term": {
         "en": "Preventive guardrail",
-        "ar": "الضابط الوقائي المانع"
+        "ar": "حاجز الحماية المانع"
       },
       "definition": {
         "en": "A policy set above workloads that makes certain actions impossible, such as disabling logs or creating public storage.",
-        "ar": "سياسة تُطبَّق فوق أعباء العمل فتجعل بعض الإجراءات مستحيلة، مثل تعطيل السجلات أو إنشاء تخزين عام."
+        "ar": "سياسة تطبق فوق أحمال العمل فتجعل بعض الإجراءات مستحيلة، مثل تعطيل السجلات أو إنشاء تخزين عام."
       },
       "pattern": "P06"
     },
@@ -809,11 +809,11 @@
       "id": "pam",
       "term": {
         "en": "Privileged access management",
-        "ar": "إدارة الصلاحيات الهامة والحساسة"
+        "ar": "إدارة الصلاحيات الحساسة"
       },
       "definition": {
         "en": "Tools and processes that broker, time-limit, approve, and record privileged access.",
-        "ar": "أدوات وعمليات تجعل الوصول بالصلاحيات الهامة يمر عبر وسيط ومحدد المدة ومعتمدًا ومسجلًا."
+        "ar": "أدوات وعمليات تجعل الوصول بالصلاحيات الحساسة يمر عبر وسيط ومحدد المدة ومعتمدا ومسجلا."
       },
       "pattern": "P03"
     },
@@ -821,11 +821,11 @@
       "id": "paw",
       "term": {
         "en": "Privileged access workstation",
-        "ar": "محطة العمل المخصصة للصلاحيات الهامة"
+        "ar": "محطة العمل المخصصة للصلاحيات الحساسة"
       },
       "definition": {
         "en": "A hardened device used only for administration, with no email or general web browsing.",
-        "ar": "جهاز محصّن لا يُستخدم إلا للإدارة، دون بريد إلكتروني ودون تصفح عام للويب."
+        "ar": "جهاز محصن لا يستخدم إلا للإدارة، دون بريد إلكتروني ودون تصفح عام للويب."
       },
       "pattern": "P03"
     },
@@ -833,7 +833,7 @@
       "id": "prompt-injection",
       "term": {
         "en": "Prompt injection",
-        "ar": "حقن التعليمات"
+        "ar": "حقن الأوامر"
       },
       "definition": {
         "en": "Instructions hidden in input or retrieved content that make a language model ignore its intended behaviour.",
@@ -845,11 +845,11 @@
       "id": "rpo",
       "term": {
         "en": "Recovery point objective",
-        "ar": "نقطة الاستعادة المستهدفة"
+        "ar": "هدف نقطة التعافي"
       },
       "definition": {
         "en": "The maximum amount of data, measured in time, that the business accepts to lose.",
-        "ar": "أقصى مقدار من البيانات، مقيسًا بالوقت، تقبل الأعمال فقدانه."
+        "ar": "أقصى مقدار من البيانات، مقيسا بالوقت، تقبل الأعمال فقدانه."
       },
       "pattern": "P12"
     },
@@ -857,7 +857,7 @@
       "id": "rto",
       "term": {
         "en": "Recovery time objective",
-        "ar": "وقت الاستعادة المستهدف"
+        "ar": "هدف زمن التعافي"
       },
       "definition": {
         "en": "The maximum time the business accepts for a service to be restored after a disruption.",
@@ -880,7 +880,7 @@
       "id": "risk-appetite",
       "term": {
         "en": "Risk appetite",
-        "ar": "مستوى تقبل المخاطر"
+        "ar": "شهية المخاطر"
       },
       "definition": {
         "en": "The amount and kind of risk an organisation is willing to accept in pursuit of its goals.",
@@ -907,7 +907,7 @@
       },
       "definition": {
         "en": "Tools that check the configuration of SaaS tenants against a baseline, and report drift and risky settings.",
-        "ar": "أدوات تفحص إعدادات مستأجري الخدمات السحابية الجاهزة مقابل خط أساس، وتبلّغ عن الانحراف والإعدادات الخطرة."
+        "ar": "أدوات تقارن إعدادات مستأجري الخدمات السحابية الجاهزة بإعدادات أساسية آمنة، وتبلغ عن الانحراف والإعدادات الخطرة."
       },
       "pattern": "P25"
     },
@@ -919,7 +919,7 @@
       },
       "definition": {
         "en": "The structure of controls, trust boundaries, and decisions that makes a system secure by design and keeps it that way.",
-        "ar": "بنية الضوابط وحدود الثقة والقرارات التي تجعل النظام آمنًا من التصميم وتحافظ على أمنه."
+        "ar": "بنية الضوابط وحدود الثقة والقرارات التي تجعل النظام آمنا من التصميم وتحافظ على أمنه."
       }
     },
     {
@@ -942,7 +942,7 @@
       },
       "definition": {
         "en": "A cloud service that applies web filtering, SaaS controls, data loss prevention, and private application access to users wherever they are.",
-        "ar": "خدمة سحابية تطبق فلترة الويب وضوابط الخدمات السحابية الجاهزة ومنع تسرب البيانات والوصول إلى التطبيقات الخاصة على المستخدمين أينما كانوا."
+        "ar": "خدمة سحابية تطبق ترشيح الويب وضوابط الخدمات السحابية الجاهزة ومنع تسرب البيانات والوصول إلى التطبيقات الخاصة على المستخدمين أينما كانوا."
       },
       "pattern": "P20"
     },
@@ -962,7 +962,7 @@
       "id": "segmentation",
       "term": {
         "en": "Segmentation",
-        "ar": "العزل والتقسيم"
+        "ar": "تجزئة الشبكة"
       },
       "definition": {
         "en": "Dividing a network into zones and controlling the traffic between them.",
@@ -985,11 +985,11 @@
       "id": "siem",
       "term": {
         "en": "SIEM",
-        "ar": "نظام إدارة سجلات الأحداث ومراقبة الأمن السيبراني"
+        "ar": "نظام إدارة المعلومات والأحداث الأمنية"
       },
       "definition": {
         "en": "A platform that collects security events from many sources, correlates them, and raises alerts.",
-        "ar": "منصة تجمع الأحداث الأمنية من مصادر كثيرة وتربط بينها وتُطلق التنبيهات."
+        "ar": "منصة تجمع الأحداث الأمنية من مصادر كثيرة وتربط بينها وتطلق التنبيهات."
       },
       "pattern": "P10"
     },
@@ -1013,7 +1013,7 @@
       },
       "definition": {
         "en": "A list of the components and versions inside a piece of software, used to find affected systems when a flaw is announced.",
-        "ar": "قائمة بالمكونات وإصداراتها داخل البرمجية، تُستخدم لتحديد الأنظمة المتأثرة عند الإعلان عن ثغرة."
+        "ar": "قائمة بالمكونات وإصداراتها داخل البرمجية، تستخدم لتحديد الأنظمة المتأثرة عند الإعلان عن ثغرة."
       },
       "pattern": "P11"
     },
@@ -1025,7 +1025,7 @@
       },
       "definition": {
         "en": "Analysis of the third-party components in an application for known vulnerabilities and licence issues.",
-        "ar": "تحليل المكونات الخارجية في التطبيق بحثًا عن الثغرات المعروفة ومشكلات التراخيص."
+        "ar": "تحليل المكونات الخارجية في التطبيق بحثا عن الثغرات المعروفة ومشكلات التراخيص."
       },
       "pattern": "P28"
     },
@@ -1049,7 +1049,7 @@
       },
       "definition": {
         "en": "Analysis of source code for security weaknesses without running it, usually on every pull request.",
-        "ar": "تحليل الشيفرة المصدرية بحثًا عن نقاط الضعف الأمنية دون تشغيلها، ويكون في الغالب عند كل طلب دمج."
+        "ar": "تحليل الشيفرة المصدرية بحثا عن نقاط الضعف الأمنية دون تشغيلها، ويكون في الغالب عند كل طلب دمج."
       },
       "pattern": "P28"
     },
@@ -1061,18 +1061,18 @@
       },
       "definition": {
         "en": "A threat modeling mnemonic for spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege.",
-        "ar": "أداة لتذكّر فئات التهديد في نمذجة التهديدات، وهي انتحال الهوية والعبث والإنكار وكشف المعلومات وتعطيل الخدمة ورفع الصلاحيات."
+        "ar": "أداة لتذكر فئات التهديد في نمذجة التهديدات، وهي انتحال الهوية والعبث والإنكار وكشف المعلومات وتعطيل الخدمة ورفع الصلاحيات."
       }
     },
     {
       "id": "threat-intelligence",
       "term": {
         "en": "Threat intelligence",
-        "ar": "المعلومات الاستباقية"
+        "ar": "استخبارات التهديدات"
       },
       "definition": {
         "en": "Information about attackers, their methods, and their targets, used to set priorities for defence.",
-        "ar": "معلومات عن المهاجمين وأساليبهم وأهدافهم، تُستخدم لترتيب أولويات الدفاع."
+        "ar": "معلومات عن المهاجمين وأساليبهم وأهدافهم، تستخدم لترتيب أولويات الدفاع."
       }
     },
     {
@@ -1083,7 +1083,7 @@
       },
       "definition": {
         "en": "A structured description of what can go wrong with a system and what is being done about it.",
-        "ar": "وصف منظم لما قد يسوء في النظام ولما يُتخذ حياله."
+        "ar": "وصف منظم لما قد يسوء في النظام ولما يتخذ حياله."
       }
     },
     {
@@ -1094,7 +1094,7 @@
       },
       "definition": {
         "en": "Separating administrative accounts and devices by the value of what they manage, so that credentials never flow downward.",
-        "ar": "فصل حسابات الإدارة وأجهزتها بحسب قيمة ما تديره، حتى لا تنتقل بيانات الاعتماد أبدًا إلى طبقة أدنى."
+        "ar": "فصل حسابات الإدارة وأجهزتها بحسب قيمة ما تديره، حتى لا تنتقل بيانات الدخول أبدا إلى طبقة أدنى."
       },
       "pattern": "P03"
     },
@@ -1102,7 +1102,7 @@
       "id": "tokenization",
       "term": {
         "en": "Tokenization",
-        "ar": "الاستبدال الرمزي"
+        "ar": "الاستبدال بالرموز"
       },
       "definition": {
         "en": "Replacing a sensitive value, such as a card number, with a token that is useless to an attacker.",
@@ -1118,7 +1118,7 @@
       },
       "definition": {
         "en": "Approving a transaction with a key that signs its exact details, such as the amount and the payee, so that the approval cannot be reused for anything else.",
-        "ar": "اعتماد المعاملة بمفتاح يوقّع تفاصيلها نفسها مثل المبلغ والمستفيد، حتى لا يمكن استخدام الاعتماد لأي شيء آخر."
+        "ar": "اعتماد المعاملة بمفتاح يوقع تفاصيلها نفسها مثل المبلغ والمستفيد، حتى لا يمكن استخدام الاعتماد لأي شيء آخر."
       },
       "pattern": "P32"
     },
@@ -1141,7 +1141,7 @@
       },
       "definition": {
         "en": "A device that physically allows data to flow in one direction only.",
-        "ar": "جهاز يسمح ماديًا بتدفق البيانات في اتجاه واحد فقط."
+        "ar": "جهاز يسمح ماديا بتدفق البيانات في اتجاه واحد فقط."
       },
       "pattern": "P13"
     },
@@ -1149,11 +1149,11 @@
       "id": "workload-identity",
       "term": {
         "en": "Workload identity",
-        "ar": "هوية عبء العمل"
+        "ar": "هوية حمل العمل"
       },
       "definition": {
         "en": "An identity issued by a platform to a service, used to obtain short-lived credentials instead of stored secrets.",
-        "ar": "هوية تصدرها المنصة لخدمة ما، وتُستخدم للحصول على بيانات اعتماد قصيرة الأمد بدلًا من الأسرار المخزنة."
+        "ar": "هوية تصدرها المنصة لخدمة ما، وتستخدم للحصول على بيانات دخول قصيرة الأمد بدلا من الأسرار المخزنة."
       },
       "pattern": "P08"
     },
@@ -1161,11 +1161,11 @@
       "id": "zero-trust",
       "term": {
         "en": "Zero trust",
-        "ar": "الثقة الصفرية"
+        "ar": "انعدام الثقة"
       },
       "definition": {
         "en": "An approach in which no user, device, or network location is trusted by default, and every request is verified.",
-        "ar": "نهج لا يُمنح فيه أي مستخدم أو جهاز أو موقع شبكي ثقة افتراضية، ويُتحقق فيه من كل طلب."
+        "ar": "نهج لا يمنح فيه أي مستخدم أو جهاز أو موقع شبكي ثقة افتراضية، ويتحقق فيه من كل طلب."
       },
       "pattern": "P01"
     }

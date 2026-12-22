@@ -4,21 +4,21 @@
     "API1:2023": {
       "name": {
         "en": "Broken Object Level Authorization",
-        "ar": "كسر التفويض على مستوى الكائن"
+        "ar": "خلل التفويض على مستوى الكائن"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/"
     },
     "API2:2023": {
       "name": {
         "en": "Broken Authentication",
-        "ar": "كسر التحقق من الهوية"
+        "ar": "خلل المصادقة"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa2-broken-authentication/"
     },
     "API3:2023": {
       "name": {
         "en": "Broken Object Property Level Authorization",
-        "ar": "كسر التفويض على مستوى خصائص الكائن"
+        "ar": "خلل التفويض على مستوى خصائص الكائن"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa3-broken-object-property-level-authorization/"
     },
@@ -32,7 +32,7 @@
     "API5:2023": {
       "name": {
         "en": "Broken Function Level Authorization",
-        "ar": "كسر التفويض على مستوى الوظيفة"
+        "ar": "خلل التفويض على مستوى الوظيفة"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa5-broken-function-level-authorization/"
     },
@@ -53,7 +53,7 @@
     "LLM01:2025": {
       "name": {
         "en": "Prompt Injection",
-        "ar": "حقن التعليمات"
+        "ar": "حقن الأوامر"
       },
       "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
     },
@@ -102,14 +102,14 @@
     "M1:2024": {
       "name": {
         "en": "Improper Credential Usage",
-        "ar": "الاستخدام غير السليم لبيانات الاعتماد"
+        "ar": "الاستخدام غير السليم لبيانات الدخول"
       },
       "url": "https://github.com/OWASP/www-project-mobile-top-10/blob/master/2023-risks/m1-improper-credential-usage.md"
     },
     "M3:2024": {
       "name": {
         "en": "Insecure Authentication/Authorization",
-        "ar": "ضعف التحقق من الهوية والتفويض"
+        "ar": "ضعف المصادقة والتفويض"
       },
       "url": "https://github.com/OWASP/www-project-mobile-top-10/blob/master/2023-risks/m3-insecure-authentication-authorization.md"
     },

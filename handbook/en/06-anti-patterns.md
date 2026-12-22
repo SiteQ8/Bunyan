@@ -60,7 +60,7 @@ Instead, give every exception an owner, a reason, and an expiry date in a decisi
 
 ## An agent with the keys to everything
 
-An assistant built on a language model is connected to a service account that can read every document and call powerful tools. It fails because anyone who can put text in front of the model can steer it.
+An assistant built on a language model is connected to a service account that can read every document and call tools with wide permissions. It fails because anyone who can put text in front of the model can steer it.
 
 Instead, retrieve with the user's own permissions, expose only narrow tools, and ask a person to approve actions with consequences, as in [P14](../../patterns/en/P14-llm-application-guardrails.md).
 
