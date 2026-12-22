@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Inbound, place a content delivery and DDoS protection layer in front, then a web application firewall and reverse proxy that terminate TLS and normalise requests, and only then the application, which accepts traffic from the edge alone. Keep the origin's addresses private so that the edge cannot be bypassed.",
-      "ar": "ضع في الاتجاه الوارد طبقة لتوزيع المحتوى والحماية من هجمات حجب الخدمة في المقدمة، يليها جدار الحماية لتطبيقات الويب وخادم وسيط عكسي ينهيان اتصال TLS ويوحدان صيغة الطلبات، ثم يأتي التطبيق الذي لا يقبل الحركة إلا من الحافة، واحرص على إخفاء عناوين الخادم الأصلي حتى لا يمكن تجاوز الحافة."
+      "ar": "ضع في الاتجاه الوارد طبقة لتوزيع المحتوى والحماية من هجمات حجب الخدمة في المقدمة، يليها جدار تطبيقات الويب وخادم وسيط عكسي ينهيان اتصال TLS ويوحدان صيغة الطلبات، ثم يأتي التطبيق الذي لا يقبل الحركة إلا من الحافة، واحرص على إخفاء عناوين الخادم الأصلي حتى لا يمكن تجاوز الحافة."
     },
     {
       "en": "Outbound, deny direct internet access from servers, and send what is needed through an egress proxy or firewall with an allow list of destinations, DNS filtering, and logging. User traffic goes through a secure web gateway, whether users are in the office or remote.",
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Publish internet-facing applications only through the web application firewall and reverse proxy, and restrict origins to accept traffic from the edge alone.",
-        "ar": "لا تنشر التطبيقات المكشوفة على الإنترنت إلا عبر جدار الحماية لتطبيقات الويب والخادم الوسيط العكسي، واقصر الخوادم الأصلية على قبول الحركة من الحافة وحدها."
+        "ar": "لا تنشر التطبيقات المكشوفة على الإنترنت إلا عبر جدار تطبيقات الويب والخادم الوسيط العكسي، واقصر الخوادم الأصلية على قبول الحركة من الحافة وحدها."
       },
       "nist": [
         "SC-7"
@@ -88,11 +88,11 @@
       "level": "foundation",
       "name": {
         "en": "Use protective DNS",
-        "ar": "استخدم خدمة DNS وقائية"
+        "ar": "استخدم خدمة أسماء نطاقات وقائية"
       },
       "detail": {
         "en": "Resolve names through filtering resolvers that block known malicious domains, and log every query.",
-        "ar": "استعلم عن الأسماء عبر خوادم DNS تحجب النطاقات الخبيثة المعروفة، وسجل كل استعلام."
+        "ar": "مرر استعلامات أسماء النطاقات عبر خوادم تحجب النطاقات الخبيثة المعروفة، وسجل كل استعلام."
       },
       "nist": [
         "SC-7",
@@ -131,7 +131,7 @@
       "level": "enhanced",
       "name": {
         "en": "Tune the web application firewall to the application",
-        "ar": "اضبط جدار الحماية لتطبيقات الويب على التطبيق"
+        "ar": "اضبط جدار تطبيقات الويب على التطبيق"
       },
       "detail": {
         "en": "Run managed rule sets in blocking mode, add rules for the application's own paths and parameters, and review false positives every week.",
@@ -236,7 +236,7 @@
     },
     {
       "en": "A web application firewall reduces risk but does not fix vulnerable code, and aggressive rules block real customers.",
-      "ar": "يقلل جدار الحماية لتطبيقات الويب المخاطر لكنه لا يصلح ثغرات الشيفرة، كما أن القواعد المتشددة تحجب عملاء حقيقيين."
+      "ar": "يقلل جدار تطبيقات الويب المخاطر لكنه لا يصلح ثغرات الشيفرة، كما أن القواعد المتشددة تحجب عملاء حقيقيين."
     }
   ],
   "antipatterns": [
@@ -250,7 +250,7 @@
     },
     {
       "en": "A web application firewall left in monitoring mode for years.",
-      "ar": "ترك جدار الحماية لتطبيقات الويب في وضع المراقبة سنوات عدة."
+      "ar": "ترك جدار تطبيقات الويب في وضع المراقبة سنوات عدة."
     }
   ],
   "verify": [
@@ -264,7 +264,7 @@
     },
     {
       "en": "Resolve a known malicious test domain, and confirm protective DNS blocks it.",
-      "ar": "استعلم عن نطاق اختبار معروف بأنه خبيث، وتأكد من أن خدمة DNS الوقائية تحجبه."
+      "ar": "استعلم عن نطاق اختبار معروف بأنه خبيث، وتأكد من أن خدمة أسماء النطاقات الوقائية تحجبه."
     }
   ],
   "attack": [
@@ -286,7 +286,7 @@
     {
       "title": {
         "en": "OWASP Core Rule Set for web application firewalls",
-        "ar": "مجموعة القواعد الأساسية من OWASP لجدران الحماية لتطبيقات الويب"
+        "ar": "مجموعة القواعد الأساسية من OWASP لجدران تطبيقات الويب"
       },
       "url": "https://coreruleset.org/"
     },

@@ -88,7 +88,7 @@
       },
       "detail": {
         "en": "Record each prompt, tool call, and result with the identity of the user and the agent, and send them to the SIEM.",
-        "ar": "وثق كل تعليمة واستدعاء للأدوات ونتيجته مع هوية المستخدم والوكيل، وأرسلها إلى نظام إدارة السجلات."
+        "ar": "وثق كل تعليمة واستدعاء للأدوات ونتيجته مع هوية المستخدم والوكيل، وأرسلها إلى نظام إدارة المعلومات والأحداث الأمنية."
       },
       "nist": [
         "AU-2",
@@ -277,7 +277,7 @@
     {
       "title": {
         "en": "OWASP Top 10 for LLM Applications 2025",
-        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات النماذج اللغوية الكبيرة لعام 2025"
+        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات نماذج اللغة الكبيرة لعام 2025"
       },
       "url": "https://genai.owasp.org/llm-top-10/"
     },

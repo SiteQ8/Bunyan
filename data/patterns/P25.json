@@ -4,20 +4,20 @@
   "domain": "platform",
   "title": {
     "en": "SaaS tenant guardrails",
-    "ar": "ضوابط بيئات الخدمات السحابية الجاهزة"
+    "ar": "ضوابط بيئات البرمجيات كخدمة"
   },
   "summary": {
     "en": "Treat every SaaS tenant as a platform you run: harden its configuration against a baseline, keep administration small and strong, govern the third-party apps and integrations that can reach its data, and watch its logs, because the provider secures the service but you secure how it is set up.",
-    "ar": "عامل بيئة مؤسستك في كل خدمة سحابية جاهزة معاملة المنصة التي تديرها أنت، فحصنها وفق إعدادات أساسية آمنة، وأبق الإدارة محدودة وقوية، واضبط التطبيقات والتكاملات الخارجية التي تصل إلى بياناتها، وراقب سجلاتها، لأن المزود يؤمن الخدمة بينما تؤمن أنت طريقة إعدادها."
+    "ar": "عامل كل بيئة لمؤسستك في البرمجيات كخدمة معاملة المنصة التي تديرها أنت، فحصنها وفق إعدادات أساسية آمنة، وأبق الإدارة محدودة وقوية، واضبط التطبيقات والتكاملات الخارجية التي تصل إلى بياناتها، وراقب سجلاتها، لأن المزود يؤمن الخدمة بينما تؤمن أنت طريقة إعدادها."
   },
   "problem": {
     "en": "Most SaaS breaches are failures not of the provider but of the customer's settings: sharing open to anyone with the link, legacy protocols that skip MFA, too many global administrators, and third-party apps granted broad access through a single consent click. Each SaaS product has hundreds of settings that drift over time, audit logs that are often off or kept briefly, and data that the provider does not back up for your purposes.",
-    "ar": "لا تنتج معظم اختراقات الخدمات السحابية الجاهزة عن إخفاق المزود بل عن إعدادات العميل، مثل مشاركة متاحة لكل من يملك الرابط، وبروتوكولات قديمة تتجاوز المصادقة متعددة العوامل، وعدد كبير من المسؤولين العامين، وتطبيقات خارجية منحت وصولا واسعا بنقرة موافقة واحدة، كما يضم كل منتج مئات الإعدادات التي تنحرف مع الوقت، وسجلات تدقيق معطلة في الغالب أو محفوظة مدة قصيرة، وبيانات لا ينسخها المزود احتياطيا بما يناسب احتياجاتك."
+    "ar": "لا تنتج معظم اختراقات البرمجيات كخدمة عن إخفاق المزود بل عن إعدادات العميل، مثل مشاركة متاحة لكل من يملك الرابط، وبروتوكولات قديمة تتجاوز المصادقة متعددة العوامل، وعدد كبير من المسؤولين العامين، وتطبيقات خارجية منحت وصولا واسعا بنقرة موافقة واحدة، كما يضم كل منتج مئات الإعدادات التي تنحرف مع الوقت، وسجلات تدقيق معطلة في الغالب أو محفوظة مدة قصيرة، وبيانات لا ينسخها المزود احتياطيا بما يناسب احتياجاتك."
   },
   "useWhen": [
     {
       "en": "The business runs on SaaS such as email, collaboration, CRM, or HR platforms.",
-      "ar": "تعتمد الأعمال على خدمات سحابية جاهزة مثل البريد والتعاون وإدارة علاقات العملاء والموارد البشرية."
+      "ar": "تعتمد الأعمال على البرمجيات كخدمة، مثل البريد والتعاون وإدارة علاقات العملاء والموارد البشرية."
     },
     {
       "en": "Several teams administer their own SaaS tenants with no shared baseline.",
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Keep an inventory of every SaaS tenant with an owner, connect each one to the corporate identity provider with single sign-on and MFA, and disable local accounts and legacy protocols. Define a configuration baseline for each major tenant, such as the CISA SCuBA baselines, check the tenant against it continuously with a posture management tool, and treat drift as a finding with an owner.",
-      "ar": "احتفظ بجرد لبيئات مؤسستك في الخدمات السحابية الجاهزة مع مالك لكل منها، واربط كلا منها بمزود هوية المؤسسة مع الدخول الموحد والمصادقة متعددة العوامل، وعطل الحسابات المحلية والبروتوكولات القديمة، ثم عرف إعدادات أساسية آمنة لكل بيئة رئيسية مثل الإعدادات الأساسية في مشروع SCuBA من CISA، وقارن البيئة بها باستمرار بأداة لإدارة الوضع الأمني، وسجل أي انحراف ملاحظة لها مالك."
+      "ar": "احتفظ بجرد لبيئات مؤسستك في البرمجيات كخدمة مع مالك لكل منها، واربط كلا منها بمزود هوية المؤسسة مع الدخول الموحد والمصادقة متعددة العوامل، وعطل الحسابات المحلية والبروتوكولات القديمة، ثم عرف إعدادات أساسية آمنة لكل بيئة رئيسية مثل الإعدادات الأساسية في مشروع SCuBA من CISA، وقارن البيئة بها باستمرار بأداة لإدارة الوضع الأمني، وسجل أي انحراف ملاحظة لها مالك."
     },
     {
       "en": "Keep a handful of administrators with separate, phishing-resistant accounts and just-in-time elevation, and allow third-party apps only through an approval process that reviews the permissions they ask for. Send the tenant's audit logs to the SIEM with enough retention for investigations, alert on risky changes such as new forwarding rules or broad sharing, and back up the data you cannot afford to lose to a place the tenant's administrators cannot delete.",
-      "ar": "أبق عدد المسؤولين قليلا، مع حسابات منفصلة مقاومة للتصيد ورفع للصلاحيات عند الحاجة فقط، ولا تسمح بالتطبيقات الخارجية إلا عبر عملية اعتماد تراجع الصلاحيات التي تطلبها، ثم أرسل سجلات تدقيق البيئة إلى نظام إدارة السجلات مع مدة حفظ تكفي للتحقيقات، ونبه عند التغييرات الخطرة مثل قواعد التحويل الجديدة أو المشاركة الواسعة، وانسخ احتياطيا البيانات التي لا تحتمل فقدانها إلى مكان لا تصل إليه صلاحيات مسؤولي البيئة."
+      "ar": "أبق عدد المسؤولين قليلا، مع حسابات منفصلة مقاومة للتصيد ورفع للصلاحيات عند الحاجة فقط، ولا تسمح بالتطبيقات الخارجية إلا عبر عملية اعتماد تراجع الصلاحيات التي تطلبها، ثم أرسل سجلات تدقيق البيئة إلى نظام إدارة المعلومات والأحداث الأمنية مع مدة حفظ تكفي للتحقيقات، ونبه عند التغييرات الخطرة مثل قواعد التحويل الجديدة أو المشاركة الواسعة، وانسخ احتياطيا البيانات التي لا تحتمل فقدانها إلى مكان لا تصل إليه صلاحيات مسؤولي البيئة."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Record every SaaS tenant the organisation uses, with its owner, its data, and its administrators.",
-        "ar": "وثق كل بيئة تستخدمها المؤسسة في الخدمات السحابية الجاهزة، مع مالكها وبياناتها ومسؤوليها."
+        "ar": "وثق كل بيئة تستخدمها المؤسسة في البرمجيات كخدمة، مع مالكها وبياناتها ومسؤوليها."
       },
       "nist": [
         "CM-8",
@@ -154,7 +154,7 @@
       },
       "detail": {
         "en": "Send tenant audit logs to the SIEM, keep them long enough for investigations, and alert on forwarding rules, broad sharing, and new administrators.",
-        "ar": "أرسل سجلات تدقيق البيئة إلى نظام إدارة السجلات، واحفظها مدة تكفي للتحقيقات، ونبه عند قواعد التحويل والمشاركة الواسعة وإضافة المسؤولين."
+        "ar": "أرسل سجلات تدقيق البيئة إلى نظام إدارة المعلومات والأحداث الأمنية، واحفظها مدة تكفي للتحقيقات، ونبه عند قواعد التحويل والمشاركة الواسعة وإضافة المسؤولين."
       },
       "nist": [
         "AU-2",

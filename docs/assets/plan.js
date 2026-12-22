@@ -43,7 +43,8 @@ export function wrap(text, width, size, factor = FACTOR.en) {
       line = piece;
     }
   };
-  for (const word of String(text).split(/\s+/)) {
+  // A no-break space keeps two words on one line, such as the name of a protocol.
+  for (const word of String(text).split(/[ \n\t]+/)) {
     // A word breaks after its hyphens, as in print, when it is too long for a
     // line or would leave a very short line before it.
     const stub = line.length > 0 && line.length <= max / 3 && line.length + 1 + word.length > max;

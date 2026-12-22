@@ -10,7 +10,7 @@ All notable changes to Bunyan are listed here. The project follows semantic vers
 - The board of patterns is on the page from the start instead of appearing on the way down, and a row that an answer changed lights up once.
 - An About page in two languages, a short notice on the first visit and a tour of the advisor.
 - The project says that a control is mapped to CIS Controls only where it has a match, which is true of 198 of the 260 controls.
-- One name for each thing in Arabic, the one the author's book uses: authorisation, APIs, malware, identity federation, replication, inventory, denial of service and the national authorities among them. The English has one spelling throughout, the British one, and official names keep their own.
+- One name for each thing in Arabic, the one the author's book uses: authorisation, APIs, SIEM, VPN, SaaS, web application firewalls, data loss prevention, language models, malware, identity federation, replication, inventory, denial of service and the national authorities among them. The English has one spelling throughout, the British one, and official names keep their own.
 - The handbook gives the scope of ECC-2:2024 as the Authority does: government bodies in Saudi Arabia, and private ones that own, operate or host critical national infrastructure.
 - A drawing wider than a phone opens on its first box. In the drawings and on the plan, labels break at natural places and no longer end on one short word, and the label of an arrow sits on that arrow.
 

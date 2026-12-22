@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Controls built around systems miss the fact that data moves. Copies land in test environments, analytics platforms, spreadsheets, and SaaS tools that were never meant to hold them, and you cannot protect what you have not found or set priorities without knowing what matters most.",
-    "ar": "تغفل الضوابط المبنية حول الأنظمة أن البيانات تتنقل، فتنتهي نسخ منها في بيئات الاختبار ومنصات التحليل وجداول البيانات وأدوات الخدمات السحابية التي لم تصمم لحفظها، ولا يمكنك حماية ما لم تكتشفه بعد ولا ترتيب الأولويات دون معرفة الأهم."
+    "ar": "تغفل الضوابط المبنية حول الأنظمة أن البيانات تتنقل، فتنتهي نسخ منها في بيئات الاختبار ومنصات التحليل وجداول البيانات وأدوات من البرمجيات كخدمة لم تصمم لحفظها، ولا يمكنك حماية ما لم تكتشفه بعد ولا ترتيب الأولويات دون معرفة الأهم."
   },
   "useWhen": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "en": "Enforce the rules where data moves: monitor database activity on restricted stores, run data loss prevention on the email, web, endpoint, and SaaS channels people use, and have data owners review who has access. Collect and keep as little as you can, because the safest data is data you do not hold.",
-      "ar": "طبق القواعد حيث تتحرك البيانات، فراقب نشاط قواعد البيانات في المخازن المقيدة، وشغل منع تسرب البيانات على قنوات البريد الإلكتروني والويب ونقاط النهاية والخدمات السحابية التي يستخدمها الناس، واطلب من مالكي البيانات مراجعة من يملك حق الوصول إليها، ثم قلل ما تجمعه وما تحتفظ به قدر الإمكان، لأن أكثر البيانات أمانا هي التي لا تحتفظ بها."
+      "ar": "طبق القواعد حيث تتحرك البيانات، فراقب نشاط قواعد البيانات في المخازن المقيدة، وشغل منع تسريب البيانات على قنوات البريد الإلكتروني والويب ونقاط النهاية والخدمات السحابية التي يستخدمها الناس، واطلب من مالكي البيانات مراجعة من يملك حق الوصول إليها، ثم قلل ما تجمعه وما تحتفظ به قدر الإمكان، لأن أكثر البيانات أمانا هي التي لا تحتفظ بها."
     }
   ],
   "controls": [
@@ -126,7 +126,7 @@
       "level": "enhanced",
       "name": {
         "en": "Run data loss prevention on the main channels",
-        "ar": "شغل منع تسرب البيانات على القنوات الرئيسية"
+        "ar": "شغل منع تسريب البيانات على القنوات الرئيسية"
       },
       "detail": {
         "en": "Monitor, and where clear enough block, restricted data leaving through email, web uploads, external storage media, and sanctioned SaaS.",
@@ -224,7 +224,7 @@
   "tradeoffs": [
     {
       "en": "Data loss prevention produces false positives that frustrate people, so start by monitoring and block only the clearest cases.",
-      "ar": "ينتج منع تسرب البيانات إنذارات خاطئة تزعج الناس، لذا ابدأ بالمراقبة ولا تمنع إلا أوضح الحالات."
+      "ar": "ينتج منع تسريب البيانات إنذارات خاطئة تزعج الناس، لذا ابدأ بالمراقبة ولا تمنع إلا أوضح الحالات."
     },
     {
       "en": "Tokenisation reduces exposure, but adds a critical service that must be available and protected.",

@@ -4,7 +4,7 @@
   "domain": "ai",
   "title": {
     "en": "Guardrails for LLM applications and agents",
-    "ar": "حواجز الحماية لتطبيقات النماذج اللغوية والوكلاء الذكيين"
+    "ar": "حواجز الحماية لتطبيقات نماذج اللغة والوكلاء الذكيين"
   },
   "summary": {
     "en": "Treat model input and output as untrusted, give the model only the data and tools the current user is allowed to use, and surround any action with consequences with deterministic checks and human approval.",
@@ -12,12 +12,12 @@
   },
   "problem": {
     "en": "Large language models follow instructions found anywhere in their context, including in a document, email, or web page that an attacker controls. Connected to company data and tools, a model can be steered to reveal information the user should not see or to take actions nobody approved, and its output can carry injected code into other systems.",
-    "ar": "تتبع النماذج اللغوية الكبيرة التعليمات أينما وجدتها في سياقها، بما في ذلك مستند أو رسالة بريد أو صفحة ويب يتحكم فيها مهاجم، فإذا ربط النموذج ببيانات المؤسسة وأدواتها أمكن توجيهه إلى كشف معلومات لا يحق للمستخدم رؤيتها أو إلى تنفيذ إجراءات لم يوافق عليها أحد، كما قد تحمل مخرجاته شيفرة محقونة إلى أنظمة أخرى."
+    "ar": "تتبع نماذج اللغة الكبيرة التعليمات أينما وجدتها في سياقها، بما في ذلك مستند أو رسالة بريد أو صفحة ويب يتحكم فيها مهاجم، فإذا ربط النموذج ببيانات المؤسسة وأدواتها أمكن توجيهه إلى كشف معلومات لا يحق للمستخدم رؤيتها أو إلى تنفيذ إجراءات لم يوافق عليها أحد، كما قد تحمل مخرجاته شيفرة محقونة إلى أنظمة أخرى."
   },
   "useWhen": [
     {
       "en": "You build an assistant, a chatbot, or an agent on a large language model.",
-      "ar": "تبني مساعدا أو روبوت محادثة أو وكيلا ذكيا على نموذج لغوي كبير."
+      "ar": "تبني مساعدا أو روبوت محادثة أو وكيلا ذكيا على نموذج لغة كبير."
     },
     {
       "en": "The model can read internal documents through retrieval.",
@@ -302,7 +302,7 @@
     {
       "title": {
         "en": "OWASP Top 10 for LLM Applications 2025",
-        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات النماذج اللغوية الكبيرة لعام 2025"
+        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات نماذج اللغة الكبيرة لعام 2025"
       },
       "url": "https://genai.owasp.org/llm-top-10/"
     },

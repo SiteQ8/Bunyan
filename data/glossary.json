@@ -190,11 +190,11 @@
       "id": "casb",
       "term": {
         "en": "Cloud access security broker",
-        "ar": "وسيط أمن الوصول إلى السحابة"
+        "ar": "وسيط أمن الوصول السحابي"
       },
       "definition": {
         "en": "A service that discovers which SaaS services people use, and governs and protects that use.",
-        "ar": "خدمة تكتشف الخدمات السحابية الجاهزة التي يستخدمها الناس، وتضبط ذلك الاستخدام وتحميه."
+        "ar": "خدمة تكتشف ما يستخدمه الناس من البرمجيات كخدمة، وتضبط ذلك الاستخدام وتحميه."
       },
       "pattern": "P20"
     },
@@ -320,7 +320,7 @@
       "id": "dlp",
       "term": {
         "en": "Data loss prevention",
-        "ar": "منع تسرب البيانات"
+        "ar": "منع تسريب البيانات"
       },
       "definition": {
         "en": "Tools and rules that detect sensitive data leaving through email, web, devices, or cloud services, and alert or block it.",
@@ -837,7 +837,7 @@
       },
       "definition": {
         "en": "Instructions hidden in input or retrieved content that make a language model ignore its intended behaviour.",
-        "ar": "تعليمات مخفية في المدخلات أو المحتوى المسترجع تجعل النموذج اللغوي يتجاهل السلوك المقصود منه."
+        "ar": "تعليمات مخفية في المدخلات أو المحتوى المسترجع تجعل نموذج اللغة يتجاهل السلوك المقصود منه."
       },
       "pattern": "P14"
     },
@@ -903,11 +903,11 @@
       "id": "sspm",
       "term": {
         "en": "SaaS security posture management",
-        "ar": "إدارة الوضع الأمني للخدمات السحابية الجاهزة"
+        "ar": "إدارة الوضع الأمني للبرمجيات كخدمة"
       },
       "definition": {
         "en": "Tools that check the configuration of SaaS tenants against a baseline, and report drift and risky settings.",
-        "ar": "أدوات تقارن إعدادات بيئات المؤسسة لدى الخدمات السحابية الجاهزة بإعدادات أساسية آمنة، وتبلغ عن الانحراف والإعدادات الخطرة."
+        "ar": "أدوات تقارن إعدادات بيئات المؤسسة في البرمجيات كخدمة بإعدادات أساسية آمنة، وتبلغ عن الانحراف والإعدادات الخطرة."
       },
       "pattern": "P25"
     },
@@ -926,7 +926,7 @@
       "id": "security-champion",
       "term": {
         "en": "Security champion",
-        "ar": "ممثل الأمن"
+        "ar": "البطل الأمني"
       },
       "definition": {
         "en": "A developer who acts as the security contact for their team, with time and training for the role.",
@@ -942,7 +942,7 @@
       },
       "definition": {
         "en": "A cloud service that applies web filtering, SaaS controls, data loss prevention, and private application access to users wherever they are.",
-        "ar": "خدمة سحابية تطبق ترشيح الويب وضوابط الخدمات السحابية الجاهزة ومنع تسرب البيانات والوصول إلى التطبيقات الخاصة على المستخدمين أينما كانوا."
+        "ar": "خدمة سحابية تطبق على المستخدمين أينما كانوا ترشيح الويب وضوابط البرمجيات كخدمة ومنع تسريب البيانات والوصول إلى التطبيقات الخاصة."
       },
       "pattern": "P20"
     },

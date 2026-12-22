@@ -35,7 +35,7 @@
     },
     {
       "en": "Make payment and bank detail changes requested by email subject to a call back on a known number, whatever the message looks like. In collaboration tools, allow external access only from approved domains, require guests to sign in, expire shared links, and apply the same malware and data loss checks to files and messages as to email. Give people one button to report a suspicious message, and send reports and mail telemetry to the SOC.",
-      "ar": "أخضع طلبات الدفع وتغيير البيانات المصرفية الواردة بالبريد لاتصال تأكيد على رقم معروف مهما بدت الرسالة سليمة، واسمح في أدوات التعاون بالوصول الخارجي من النطاقات المعتمدة فقط، واشترط دخول الضيوف، واجعل لروابط المشاركة مدة انتهاء، وطبق على الملفات والرسائل فحوص البرمجيات الخبيثة ومنع تسرب البيانات نفسها المطبقة على البريد، ثم امنح الموظفين زرا واحدا للإبلاغ عن أي رسالة مريبة، وأرسل البلاغات وبيانات رصد البريد إلى مركز العمليات الأمنية."
+      "ar": "أخضع طلبات الدفع وتغيير البيانات المصرفية الواردة بالبريد لاتصال تأكيد على رقم معروف مهما بدت الرسالة سليمة، واسمح في أدوات التعاون بالوصول الخارجي من النطاقات المعتمدة فقط، واشترط دخول الضيوف، واجعل لروابط المشاركة مدة انتهاء، وطبق على الملفات والرسائل فحوص البرمجيات الخبيثة ومنع تسريب البيانات نفسها المطبقة على البريد، ثم امنح الموظفين زرا واحدا للإبلاغ عن أي رسالة مريبة، وأرسل البلاغات وبيانات رصد البريد إلى مركز العمليات الأمنية."
     }
   ],
   "controls": [

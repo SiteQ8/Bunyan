@@ -35,7 +35,7 @@
     },
     {
       "en": "Collect the signals that show identity attacks, such as ticket requests, directory replication, group changes, changes to federation and token signing, and risky sign-ins, and write detections for them in the SIEM. Plant decoy accounts and credentials that no one should ever use, and prepare playbooks that disable accounts, revoke sessions and tokens, reset the Kerberos ticket key twice, and rotate token signing certificates, rehearsed before they are needed.",
-      "ar": "اجمع المؤشرات التي تكشف هجمات الهوية مثل طلبات التذاكر ونسخ الدليل وتغييرات المجموعات وتغييرات اتحاد الهويات وتوقيع الرموز وعمليات الدخول الخطرة، واكتب لها قواعد كشف في نظام إدارة السجلات، ثم ازرع حسابات وبيانات دخول خادعة لا ينبغي أن يستخدمها أحد أبدا، وجهز أدلة استجابة تعطل الحسابات، وتلغي الجلسات والرموز، وتعيد تعيين مفتاح منح التذاكر في Kerberos مرتين، وتغير شهادات توقيع الرموز، وتدرب عليها قبل الحاجة إليها."
+      "ar": "اجمع المؤشرات التي تكشف هجمات الهوية مثل طلبات التذاكر ونسخ الدليل وتغييرات المجموعات وتغييرات اتحاد الهويات وتوقيع الرموز وعمليات الدخول الخطرة، واكتب لها قواعد كشف في نظام إدارة المعلومات والأحداث الأمنية، ثم ازرع حسابات وبيانات دخول خادعة لا ينبغي أن يستخدمها أحد أبدا، وجهز أدلة استجابة تعطل الحسابات، وتلغي الجلسات والرموز، وتعيد تعيين مفتاح منح التذاكر في Kerberos مرتين، وتغير شهادات توقيع الرموز، وتدرب عليها قبل الحاجة إليها."
     }
   ],
   "controls": [
@@ -91,7 +91,7 @@
       },
       "detail": {
         "en": "Collect directory, ticket, replication, group change, and sign-in events, and send them to the SIEM.",
-        "ar": "اجمع أحداث الدليل والتذاكر والنسخ المتماثل وتغييرات المجموعات وعمليات الدخول، وأرسلها إلى نظام إدارة السجلات."
+        "ar": "اجمع أحداث الدليل والتذاكر والنسخ المتماثل وتغييرات المجموعات وعمليات الدخول، وأرسلها إلى نظام إدارة المعلومات والأحداث الأمنية."
       },
       "nist": [
         "AU-2",

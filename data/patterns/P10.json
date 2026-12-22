@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Start from detection questions, not from data sources. List the attacks you most need to catch, map them to ATT&CK techniques, and collect the telemetry that reveals them, which usually means identity and sign-in logs, endpoint detection and response, cloud control plane logs, DNS and proxy logs, and the logs of critical applications. Synchronise time everywhere, and send everything through a pipeline that parses and enriches it before it reaches a SIEM or security data lake held in a separate trust domain.",
-      "ar": "انطلق من أسئلة الكشف لا من مصادر البيانات، فاكتب قائمة بالهجمات التي تحتاج أكثر من غيرها إلى كشفها، واربطها بأساليب ATT&CK، ثم اجمع بيانات الرصد التي تكشفها، وهي عادة سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات DNS والخادم الوسيط وسجلات التطبيقات الحرجة، ثم وحد التوقيت في كل مكان، وأرسل كل ذلك عبر مسار يحلل البيانات ويثريها قبل وصولها إلى نظام إدارة المعلومات والأحداث الأمنية أو إلى بحيرة بيانات أمنية ضمن نطاق ثقة منفصل."
+      "ar": "انطلق من أسئلة الكشف لا من مصادر البيانات، فاكتب قائمة بالهجمات التي تحتاج أكثر من غيرها إلى كشفها، واربطها بأساليب ATT&CK، ثم اجمع بيانات الرصد التي تكشفها، وهي عادة سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات أسماء النطاقات والخادم الوسيط وسجلات التطبيقات الحرجة، ثم وحد التوقيت في كل مكان، وأرسل كل ذلك عبر مسار يحلل البيانات ويثريها قبل وصولها إلى نظام إدارة المعلومات والأحداث الأمنية أو إلى بحيرة بيانات أمنية ضمن نطاق ثقة منفصل."
     },
     {
       "en": "Write detections as code, test them against simulated attacks, and give each one a playbook, an owner, and a severity. Automate the repetitive parts of response, such as enriching an alert, isolating a device, or disabling an account, and measure how long it takes to detect and to respond.",
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Centralise identity and sign-in logs, endpoint detection and response telemetry, cloud control plane logs, firewall and proxy logs, and DNS query logs.",
-        "ar": "اجمع مركزيا سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات جدران الحماية والخادم الوسيط وسجلات استعلامات DNS."
+        "ar": "اجمع مركزيا سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات جدران الحماية والخادم الوسيط وسجلات استعلامات أسماء النطاقات."
       },
       "nist": [
         "AU-2",
@@ -263,7 +263,7 @@
   "antipatterns": [
     {
       "en": "A SIEM full of data, running only the vendor's default rules.",
-      "ar": "نظام لإدارة السجلات مليء بالبيانات لا يعمل فيه إلا القواعد الافتراضية للمورد."
+      "ar": "نظام لإدارة المعلومات والأحداث الأمنية مليء بالبيانات لا يعمل فيه إلا القواعد الافتراضية للمورد."
     },
     {
       "en": "Logs kept in the same domain that an attacker would compromise first.",

@@ -14,7 +14,7 @@
   "useWhen": [
     { "en": "You operate industrial, building management, or utility control systems.", "ar": "تشغل أنظمة تحكم صناعية أو أنظمة لإدارة المباني أو المرافق." },
     { "en": "Vendors maintain control systems remotely.", "ar": "يصون الموردون أنظمة التحكم عن بعد." },
-    { "en": "Office and plant networks are connected without a DMZ between them.", "ar": "ترتبط شبكات المكاتب والموقع التشغيلي دون منطقة معزولة بينهما." }
+    { "en": "Office and plant networks are connected without a DMZ between them.", "ar": "ترتبط شبكات المكاتب والموقع التشغيلي دون منطقة محايدة بينهما." }
   ],
   "design": [
     {

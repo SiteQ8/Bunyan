@@ -35,7 +35,7 @@
     },
     {
       "en": "Treat account recovery and changes to contact details as the riskiest sign-ins of all: require the strongest factor the customer has, notify the old contact details, and hold high-value actions for a cooling-off period. Bind sessions to the device, keep them short for sensitive actions, and send identity events to fraud monitoring and the SIEM, so that a takeover in progress can be stopped rather than refunded.",
-      "ar": "عامل استعادة الحساب وتغيير بيانات التواصل معاملة أخطر عمليات الدخول، فاطلب أقوى عامل يملكه العميل، وأبلغه على بيانات التواصل القديمة، وأوقف الإجراءات عالية القيمة مدة تهدئة، ثم اربط الجلسات بالجهاز واجعلها قصيرة للإجراءات الحساسة، وأرسل أحداث الهوية إلى أنظمة مكافحة الاحتيال ونظام إدارة السجلات، حتى يوقف الاستيلاء أثناء حدوثه بدلا من تعويض العميل بعده."
+      "ar": "عامل استعادة الحساب وتغيير بيانات التواصل معاملة أخطر عمليات الدخول، فاطلب أقوى عامل يملكه العميل، وأبلغه على بيانات التواصل القديمة، وأوقف الإجراءات عالية القيمة مدة تهدئة، ثم اربط الجلسات بالجهاز واجعلها قصيرة للإجراءات الحساسة، وأرسل أحداث الهوية إلى أنظمة مكافحة الاحتيال ونظام إدارة المعلومات والأحداث الأمنية، حتى يوقف الاستيلاء أثناء حدوثه بدلا من تعويض العميل بعده."
     }
   ],
   "controls": [
@@ -144,7 +144,7 @@
       },
       "detail": {
         "en": "Stream sign-ins, recoveries, and changes to contact details into fraud monitoring and the SIEM, with rules for takeover patterns.",
-        "ar": "مرر عمليات الدخول والاستعادة وتغيير بيانات التواصل إلى أنظمة مكافحة الاحتيال ونظام إدارة السجلات، مع قواعد تكشف أنماط الاستيلاء."
+        "ar": "مرر عمليات الدخول والاستعادة وتغيير بيانات التواصل إلى أنظمة مكافحة الاحتيال ونظام إدارة المعلومات والأحداث الأمنية، مع قواعد تكشف أنماط الاستيلاء."
       },
       "nist": [
         "AU-2",

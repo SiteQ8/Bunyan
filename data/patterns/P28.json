@@ -35,7 +35,7 @@
     },
     {
       "en": "Block merges only on findings that matter, such as leaked secrets, critical vulnerabilities, and exploitable dependencies, and send the rest to the backlog with fix times by severity. Test running applications with dynamic scans and targeted penetration tests before major releases, train developers on the weaknesses you actually find, and give each team a security champion who knows when to ask for help.",
-      "ar": "امنع الدمج فقط عند الملاحظات المهمة مثل الأسرار المسربة والثغرات الحرجة والاعتماديات القابلة للاستغلال، وأرسل البقية إلى قائمة العمل مع مدد إصلاح بحسب الخطورة، ثم اختبر التطبيقات أثناء تشغيلها بالفحص الديناميكي واختبارات الاختراق الموجهة قبل الإصدارات الرئيسية، ودرب المطورين على أنواع الضعف التي تكتشفها فعلا، وامنح كل فريق ممثلا للأمن يعرف متى يطلب المساعدة."
+      "ar": "امنع الدمج فقط عند الملاحظات المهمة مثل الأسرار المسربة والثغرات الحرجة والاعتماديات القابلة للاستغلال، وأرسل البقية إلى قائمة العمل مع مدد إصلاح بحسب الخطورة، ثم اختبر التطبيقات أثناء تشغيلها بالفحص الديناميكي واختبارات الاختراق الموجهة قبل الإصدارات الرئيسية، ودرب المطورين على أنواع الضعف التي تكتشفها فعلا، وعين لكل فريق بطلا أمنيا يعرف متى يطلب المساعدة."
     }
   ],
   "controls": [
@@ -196,11 +196,11 @@
       "level": "advanced",
       "name": {
         "en": "Train developers and name security champions",
-        "ar": "درب المطورين وعين ممثلين للأمن"
+        "ar": "درب المطورين وعين أبطالا للأمن"
       },
       "detail": {
         "en": "Train developers on the weaknesses you actually find, and give each team a security champion with time for the role.",
-        "ar": "درب المطورين على أنواع الضعف التي تكتشفها فعلا، وامنح كل فريق ممثلا للأمن يملك وقتا لأداء دوره."
+        "ar": "درب المطورين على أنواع الضعف التي تكتشفها فعلا، وعين لكل فريق بطلا أمنيا يملك وقتا لأداء دوره."
       },
       "nist": [
         "AT-3"
@@ -238,7 +238,7 @@
     },
     {
       "en": "Security champions need time from their teams, which competes with work on features.",
-      "ar": "يحتاج ممثلو الأمن إلى وقت من فرقهم، وهذا ينافس العمل على الميزات."
+      "ar": "يحتاج الأبطال الأمنيون إلى وقت من فرقهم، وهذا ينافس العمل على الميزات."
     }
   ],
   "antipatterns": [

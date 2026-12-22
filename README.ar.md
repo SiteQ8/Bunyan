@@ -71,7 +71,7 @@
 | P11 | [سلسلة إمداد برمجيات موثوقة](patterns/ar/P11-software-supply-chain.md) | التطبيقات |
 | P12 | [استعادة صامدة أمام برمجيات الفدية](patterns/ar/P12-resilient-recovery.md) | العمليات |
 | P13 | [المناطق والقنوات في التقنيات التشغيلية](patterns/ar/P13-ot-zones-and-conduits.md) | التقنيات التشغيلية |
-| P14 | [حواجز الحماية لتطبيقات النماذج اللغوية والوكلاء الذكيين](patterns/ar/P14-llm-application-guardrails.md) | الذكاء الاصطناعي |
+| P14 | [حواجز الحماية لتطبيقات نماذج اللغة والوكلاء الذكيين](patterns/ar/P14-llm-application-guardrails.md) | الذكاء الاصطناعي |
 | P15 | [النطاق المعزول الخاضع للتنظيم](patterns/ar/P15-regulated-enclave.md) | البيانات |
 | P16 | [حواجز الحماية لمنصات الحاويات](patterns/ar/P16-container-platform-guardrails.md) | المنصة |
 | P17 | [هوية العملاء وحماية حساباتهم](patterns/ar/P17-customer-identity.md) | الهوية |
@@ -82,7 +82,7 @@
 | P22 | [توافر يصمد بين المواقع](patterns/ar/P22-resilient-availability.md) | العمليات |
 | P23 | [مرونة التشفير والجاهزية لما بعد الحوسبة الكمية](patterns/ar/P23-crypto-agility.md) | البيانات |
 | P24 | [الجاهزية للتحقيق الرقمي والاستجابة للحوادث](patterns/ar/P24-forensic-readiness.md) | العمليات |
-| P25 | [ضوابط بيئات الخدمات السحابية الجاهزة](patterns/ar/P25-saas-guardrails.md) | المنصة |
+| P25 | [ضوابط بيئات البرمجيات كخدمة](patterns/ar/P25-saas-guardrails.md) | المنصة |
 | P26 | [تبادل آمن للبيانات مع الشركاء](patterns/ar/P26-partner-data-exchange.md) | البيانات |
 | P27 | [حماية تطبيقات الهاتف](patterns/ar/P27-mobile-app-protection.md) | التطبيقات |
 | P28 | [دورة حياة التطوير الآمن](patterns/ar/P28-secure-development.md) | التطبيقات |

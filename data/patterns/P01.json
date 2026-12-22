@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "A VPN or an office network puts a user on the inside, and the inside is usually wide open. Once connected, a stolen account or an infected laptop can reach far more than the one application the user needed, which is why valid accounts and external remote services are among the most common ways attackers get in.",
-    "ar": "تضع الشبكة الافتراضية الخاصة أو شبكة المكتب المستخدم في الداخل، والداخل عادة بلا حواجز، فإذا اتصل حساب مسروق أو حاسوب مصاب وصل إلى ما هو أبعد بكثير من التطبيق الوحيد الذي يحتاج إليه المستخدم، ولذلك تعد الحسابات الصالحة وخدمات الوصول عن بعد المكشوفة للخارج من أكثر مداخل المهاجمين شيوعا."
+    "ar": "تضع الشبكة الخاصة الافتراضية أو شبكة المكتب المستخدم في الداخل، والداخل عادة بلا حواجز، فإذا اتصل حساب مسروق أو حاسوب مصاب وصل إلى ما هو أبعد بكثير من التطبيق الوحيد الذي يحتاج إليه المستخدم، ولذلك تعد الحسابات الصالحة وخدمات الوصول عن بعد المكشوفة للخارج من أكثر مداخل المهاجمين شيوعا."
   },
   "useWhen": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "You still rely on a VPN that lands users on a broad internal network.",
-      "ar": "ما زلت تعتمد على شبكة افتراضية خاصة تضع المستخدمين في شبكة داخلية واسعة."
+      "ar": "ما زلت تعتمد على شبكة خاصة افتراضية تضع المستخدمين في شبكة داخلية واسعة."
     },
     {
       "en": "You need to prove who accessed which application, and from which device.",
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Publish internal applications only through an identity-aware proxy or access broker, and remove direct inbound access from the internet and from the VPN pool.",
-        "ar": "لا تنشر التطبيقات الداخلية إلا عبر وسيط يتحقق من الهوية، وألغ الوصول الوارد المباشر من الإنترنت ومن نطاق عناوين الشبكة الافتراضية الخاصة."
+        "ar": "لا تنشر التطبيقات الداخلية إلا عبر وسيط يتحقق من الهوية، وألغ الوصول الوارد المباشر من الإنترنت ومن نطاق عناوين الشبكة الخاصة الافتراضية."
       },
       "nist": [
         "AC-3",
@@ -133,11 +133,11 @@
       "level": "enhanced",
       "name": {
         "en": "Retire network-wide VPN access",
-        "ar": "ألغ الوصول الشامل عبر الشبكة الافتراضية الخاصة"
+        "ar": "ألغ الوصول الشامل عبر الشبكة الخاصة الافتراضية"
       },
       "detail": {
         "en": "Move applications behind the broker one group at a time, starting with the most sensitive, and shrink the VPN to the few protocols that still need it.",
-        "ar": "انقل التطبيقات خلف الوسيط مجموعة بعد أخرى بدءا بالأكثر حساسية، وقلص الشبكة الافتراضية الخاصة إلى البروتوكولات القليلة التي ما زالت تحتاج إليها."
+        "ar": "انقل التطبيقات خلف الوسيط مجموعة بعد أخرى بدءا بالأكثر حساسية، وقلص الشبكة الخاصة الافتراضية إلى البروتوكولات القليلة التي ما زالت تحتاج إليها."
       },
       "nist": [
         "AC-17",
@@ -221,7 +221,7 @@
   "decisions": [
     {
       "en": "Which applications move behind the broker first, and what is the plan and deadline for retiring network-wide VPN access?",
-      "ar": "ما التطبيقات التي تنتقل أولا خلف الوسيط، وما خطة إلغاء الوصول الشامل عبر الشبكة الافتراضية الخاصة وما موعدها؟"
+      "ar": "ما التطبيقات التي تنتقل أولا خلف الوسيط، وما خطة إلغاء الوصول الشامل عبر الشبكة الخاصة الافتراضية وما موعدها؟"
     },
     {
       "en": "What happens when the policy decision point is unavailable: which applications fail closed, and is there a controlled emergency path?",
@@ -249,7 +249,7 @@
   "antipatterns": [
     {
       "en": "Renaming the VPN to zero trust while users still land on a flat internal network.",
-      "ar": "إطلاق اسم انعدام الثقة على الشبكة الافتراضية الخاصة بينما يصل المستخدمون إلى شبكة داخلية مسطحة كما كانوا."
+      "ar": "إطلاق اسم انعدام الثقة على الشبكة الخاصة الافتراضية بينما يصل المستخدمون إلى شبكة داخلية مسطحة كما كانوا."
     },
     {
       "en": "Checking identity once at sign-in and trusting the session for days.",
@@ -263,7 +263,7 @@
   "verify": [
     {
       "en": "From an unmanaged device and from the old VPN pool, try to reach an application directly, and confirm the attempt fails.",
-      "ar": "حاول الوصول إلى تطبيق مباشرة من جهاز غير مدار ومن نطاق عناوين الشبكة الافتراضية القديمة، وتأكد من أن المحاولة تفشل."
+      "ar": "حاول الوصول إلى تطبيق مباشرة من جهاز غير مدار ومن نطاق عناوين الشبكة الخاصة الافتراضية القديمة، وتأكد من أن المحاولة تفشل."
     },
     {
       "en": "Disable a user in the identity provider and confirm that open sessions end within the target time.",

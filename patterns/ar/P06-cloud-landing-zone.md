@@ -10,7 +10,7 @@
 
 | المجال | أنماط ذات صلة |
 | --- | --- |
-| المنصة | [P02 الهوية مركز التحكم](P02-identity-control-plane.md)، [P08 الأسرار والمفاتيح وهوية أحمال العمل](P08-secrets-keys-workload-identity.md)، [P10 بيانات الرصد ومسار الكشف](P10-detection-telemetry.md)، [P16 حواجز الحماية لمنصات الحاويات](P16-container-platform-guardrails.md)، [P25 ضوابط بيئات الخدمات السحابية الجاهزة](P25-saas-guardrails.md)، [P30 السحابة السيادية وتوطين البيانات](P30-sovereign-cloud.md) |
+| المنصة | [P02 الهوية مركز التحكم](P02-identity-control-plane.md)، [P08 الأسرار والمفاتيح وهوية أحمال العمل](P08-secrets-keys-workload-identity.md)، [P10 بيانات الرصد ومسار الكشف](P10-detection-telemetry.md)، [P16 حواجز الحماية لمنصات الحاويات](P16-container-platform-guardrails.md)، [P25 ضوابط بيئات البرمجيات كخدمة](P25-saas-guardrails.md)، [P30 السحابة السيادية وتوطين البيانات](P30-sovereign-cloud.md) |
 
 ## المشكلة
 
