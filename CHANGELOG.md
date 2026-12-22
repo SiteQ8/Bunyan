@@ -12,7 +12,7 @@ All notable changes to Bunyan are listed here. The project follows semantic vers
 - The project says that a control is mapped to CIS Controls only where it has a match, which is true of 198 of the 260 controls.
 - One name for each thing in Arabic, the one the author's book uses: authorisation, APIs, SIEM, VPN, SaaS, web application firewalls, data loss prevention, language models, malware, identity federation, replication, inventory, denial of service and the national authorities among them. The English has one spelling throughout, the British one, and official names keep their own.
 - The handbook gives the scope of ECC-2:2024 as the Authority does: government bodies in Saudi Arabia, and private ones that own, operate or host critical national infrastructure.
-- A drawing wider than a phone opens on its first box. In the drawings and on the plan, labels break at natural places and no longer end on one short word, and the label of an arrow sits on that arrow.
+- A drawing wider than a phone opens on its first box. In the drawings and on the plan, labels break at natural places and no longer end on one short word, the label of an arrow sits on that arrow, and no arrow runs through the title of a zone.
 
 ## 0.8.0, 2026-11-06
 

@@ -125,6 +125,19 @@ test('every diagram is drawn for the site from its current source and is safe to
   }
 });
 
+test('no arrow runs through the title of a zone', async () => {
+  const { OUT, TITLE_ROW, arrowPoints } = await import('../scripts/render-diagrams.mjs');
+  for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.svg'))) {
+    const svg = fs.readFileSync(path.join(OUT, f), 'utf8');
+    const zones = /<g class="cluster"[^>]*><rect x="[^"]+" y="([^"]+)"[^>]*><g class="cluster-label" transform="translate\(([^,]+),[^)]*\)">([\s\S]*?)<\/text>/g;
+    for (const [, y, x, label] of svg.matchAll(zones)) {
+      const title = label.replace(/<[^>]+>/g, '');
+      const hit = arrowPoints(svg).find(([px, py]) => py > Number(y) && py < Number(y) + TITLE_ROW && Math.abs(px - Number(x)) < title.length * 3);
+      assert.ok(!hit, `${f}: an arrow runs through "${title}"`);
+    }
+  }
+});
+
 test('the site data knows the size of every drawing, so the page can hold its place', async () => {
   const { OUT } = await import('../scripts/render-diagrams.mjs');
   const { diagrams } = JSON.parse(read('data/bunyan.json'));

@@ -69,14 +69,46 @@ export function spaceArabicLines(svg) {
   });
 }
 
+// Points along every arrow, close enough together to tell what it runs through.
+export function arrowPoints(svg) {
+  const points = [];
+  for (const [, d] of svg.matchAll(/<path d="([^"]+)"[^>]*\bflowchart-link\b/g)) {
+    let at = [0, 0];
+    for (const [, step, rest] of d.matchAll(/([MLC])([^MLC]+)/g)) {
+      const n = rest.match(/-?[\d.]+/g).map(Number);
+      const to = [n.at(-2), n.at(-1)];
+      const [a, b] = step === 'C' ? [n.slice(0, 2), n.slice(2, 4)] : [at, to];
+      for (let i = 0; step !== 'M' && i <= 20; i += 1) {
+        const t = i / 20;
+        const u = 1 - t;
+        points.push([0, 1].map((k) => u ** 3 * at[k] + 3 * u * u * t * a[k] + 3 * u * t * t * b[k] + t ** 3 * to[k]));
+      }
+      at = to;
+    }
+  }
+  return points;
+}
+
 // The site sets every label about its middle, while Mermaid places the title of
 // a zone by its left edge. The title goes to the middle of its zone instead,
-// a little below the dashed line.
+// a little below the dashed line, and steps aside when an arrow runs through it.
 const TITLE_DROP = 5;
+export const TITLE_ROW = 26;
+const TITLE_GAP = 8;
 export function centreTitles(svg) {
   const zone =
-    /(<g class="cluster"[^>]*><rect x="(-?[\d.]+)" y="(-?[\d.]+)" width="([\d.]+)" height="[\d.]+"\s*\/><g class="cluster-label" transform="translate\()[^)]*(\))/g;
-  return svg.replace(zone, (all, open, x, y, width, close) => `${open}${Number(x) + Number(width) / 2}, ${Number(y) + TITLE_DROP}${close}`);
+    /(<g class="cluster"[^>]*><rect x="(-?[\d.]+)" y="(-?[\d.]+)" width="([\d.]+)" height="[\d.]+"\s*\/><g class="cluster-label" transform="translate\()(-?[\d.]+)[^)]*(\))/g;
+  const points = arrowPoints(svg);
+  return svg.replace(zone, (all, open, x, y, width, left, close) => {
+    const [zx, zy, zw] = [x, y, width].map(Number);
+    const middle = zx + zw / 2;
+    const half = middle - Number(left) + TITLE_GAP;
+    const arrows = points.filter(([px, py]) => py > zy && py < zy + TITLE_ROW && px > zx && px < zx + zw).map(([px]) => px);
+    const [place = middle] = [middle, ...arrows.flatMap((px) => [px - half, px + half])]
+      .filter((c) => c - half >= zx && c + half <= zx + zw && arrows.every((px) => Math.abs(px - c) > half - 0.01))
+      .sort((p, q) => Math.abs(p - middle) - Math.abs(q - middle));
+    return `${open}${Math.round(place * 100) / 100}, ${zy + TITLE_DROP}${close}`;
+  });
 }
 
 export function clean(svg, hash, arabic = false) {
