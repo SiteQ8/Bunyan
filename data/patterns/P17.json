@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Customer accounts are attacked at scale with passwords leaked from other sites, with phishing pages that relay one-time codes in real time, and with SIM swaps that redirect text messages. Each successful takeover becomes fraud, a complaint, and a question from the regulator, while controls that frustrate honest customers push them to call centres, where recovery is often the weakest link.",
-    "ar": "تتعرض حسابات العملاء لهجمات واسعة ببيانات دخول مسربة من مواقع أخرى، وبصفحات تصيد تمرر الرموز المؤقتة لحظة إدخالها، وبتبديل شرائح الاتصال لتحويل الرسائل النصية، ثم يتحول كل استيلاء ناجح إلى احتيال وشكوى وسؤال من الجهة الرقابية، بينما تدفع الضوابط التي تزعج العملاء الصادقين إلى مراكز الاتصال، حيث تكون استعادة الحساب في الغالب أضعف حلقة."
+    "ar": "تتعرض حسابات العملاء لهجمات واسعة ببيانات دخول مسربة من مواقع أخرى، وبصفحات تصيد تمرر الرموز المؤقتة لحظة إدخالها، وبتبديل شرائح الاتصال لتحويل الرسائل النصية، ثم يتحول كل استيلاء ناجح إلى احتيال وشكوى وسؤال من الجهة الرقابية، بينما تدفع الضوابط التي تزعج العملاء الصادقين إلى مراكز الاتصال، وهناك تكون استعادة الحساب في الغالب أضعف حلقة."
   },
   "useWhen": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "en": "Treat account recovery and changes to contact details as the riskiest sign-ins of all: require the strongest factor the customer has, notify the old contact details, and hold high-value actions for a cooling-off period. Bind sessions to the device, keep them short for sensitive actions, and send identity events to fraud monitoring and the SIEM, so that a takeover in progress can be stopped rather than refunded.",
-      "ar": "عامل استعادة الحساب وتغيير بيانات التواصل كأخطر عمليات الدخول، فاطلب أقوى عنصر يملكه العميل، وأبلغه عبر بيانات التواصل القديمة، وأوقف الإجراءات عالية القيمة مدة تهدئة، ثم اربط الجلسات بالجهاز واجعلها قصيرة للإجراءات الحساسة، وأرسل أحداث الهوية إلى أنظمة مكافحة الاحتيال ونظام إدارة السجلات، حتى يوقف الاستيلاء أثناء حدوثه بدلا من تعويض العميل بعده."
+      "ar": "عامل استعادة الحساب وتغيير بيانات التواصل معاملة أخطر عمليات الدخول، فاطلب أقوى عامل يملكه العميل، وأبلغه على بيانات التواصل القديمة، وأوقف الإجراءات عالية القيمة مدة تهدئة، ثم اربط الجلسات بالجهاز واجعلها قصيرة للإجراءات الحساسة، وأرسل أحداث الهوية إلى أنظمة مكافحة الاحتيال ونظام إدارة السجلات، حتى يوقف الاستيلاء أثناء حدوثه بدلا من تعويض العميل بعده."
     }
   ],
   "controls": [
@@ -66,7 +66,7 @@
       },
       "detail": {
         "en": "Offer passkeys or an app-based approval to every customer, and require them for sensitive actions such as payments to new payees.",
-        "ar": "قدم مفاتيح المرور أو الموافقة عبر التطبيق لكل عميل، واشترطها للإجراءات الحساسة مثل الدفع إلى مستفيد جديد."
+        "ar": "قدم مفاتيح المرور أو الموافقة في التطبيق لكل عميل، واشترطها للإجراءات الحساسة مثل الدفع إلى مستفيد جديد."
       },
       "nist": [
         "IA-2(1)",
@@ -87,7 +87,7 @@
       },
       "detail": {
         "en": "Make recovery and changes to contact details require the strongest factor the customer has, and notify the customer through the old channel.",
-        "ar": "اشترط للاستعادة وتغيير بيانات التواصل أقوى عنصر يملكه العميل، وأبلغ العميل عبر القناة القديمة."
+        "ar": "اشترط للاستعادة وتغيير بيانات التواصل أقوى عامل يملكه العميل، وأبلغ العميل على القناة القديمة."
       },
       "nist": [
         "IA-5",
@@ -166,7 +166,7 @@
       },
       "detail": {
         "en": "Enrol customers in passkeys by default, and retire text message codes for sensitive actions once enough customers have a phishing-resistant factor.",
-        "ar": "سجل العملاء في مفاتيح المرور افتراضيا، وأوقف الرموز النصية للإجراءات الحساسة حين يملك عدد كاف من العملاء عنصرا مقاوما للتصيد."
+        "ar": "سجل العملاء في مفاتيح المرور افتراضيا، وأوقف الرموز النصية للإجراءات الحساسة حين يملك عدد كاف من العملاء عاملا مقاوما للتصيد."
       },
       "nist": [
         "IA-2(1)",
@@ -187,7 +187,7 @@
       },
       "detail": {
         "en": "Delay high-value payments after a recovery or a change of contact details, and let the customer cancel them from a trusted channel.",
-        "ar": "أخر المدفوعات عالية القيمة بعد الاستعادة أو تغيير بيانات التواصل، ومكن العميل من إلغائها عبر قناة موثوقة."
+        "ar": "أخر المدفوعات عالية القيمة بعد الاستعادة أو تغيير بيانات التواصل، ومكن العميل من إلغائها في قناة موثوقة."
       },
       "nist": [
         "AC-3",
@@ -230,7 +230,7 @@
   "antipatterns": [
     {
       "en": "Text message codes as the only second factor for payments.",
-      "ar": "الرموز النصية عنصرا ثانيا وحيدا للمدفوعات."
+      "ar": "الرموز النصية عاملا ثانيا وحيدا للمدفوعات."
     },
     {
       "en": "A call centre that resets accounts after a few personal questions.",
@@ -248,7 +248,7 @@
     },
     {
       "en": "Change the phone number on a test account, and confirm the notice to the old number and the hold on payments.",
-      "ar": "غير رقم الهاتف في حساب اختباري، وتأكد من وصول الإشعار إلى الرقم القديم ومن إيقاف المدفوعات."
+      "ar": "بدل رقم الهاتف في حساب اختباري، وتأكد من وصول الإشعار إلى الرقم القديم ومن إيقاف المدفوعات."
     },
     {
       "en": "Run a credential stuffing test at low volume, and confirm that throttling and detection both trigger.",
@@ -275,7 +275,7 @@
     {
       "title": {
         "en": "FIDO Alliance, passkeys",
-        "ar": "تحالف FIDO، مفاتيح المرور"
+        "ar": "مفاتيح المرور من تحالف FIDO"
       },
       "url": "https://fidoalliance.org/passkeys/"
     },

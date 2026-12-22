@@ -30,7 +30,7 @@ Keep a handful of administrators with separate, phishing-resistant accounts and 
 flowchart LR
   USERS["Users"] --> IDP["Identity provider<br/>single sign-on and MFA"]
   IDP --> T["SaaS tenant"]
-  ADM["A few administrators<br/>separate accounts, just in time"] --> T
+  ADM["A few administrators<br/>separate accounts,<br/>just in time"] --> T
   APPS["Third-party apps"] -- "approved consent only" --> T
   SSPM["Posture management<br/>baseline and drift"] --> T
   T -- "audit logs" --> SIEM["SIEM<br/>alerts on risky changes"]

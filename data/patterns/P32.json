@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Confirm every sensitive transaction on its own details, the amount and the payee, with a factor that an attacker in the browser or the phone cannot change, and check the signed details on the server, so that a hijacked session cannot redirect money.",
-    "ar": "أكد كل معاملة حساسة بتفاصيلها نفسها، أي المبلغ والمستفيد، بعنصر لا يستطيع المهاجم في المتصفح أو الهاتف تغييره، وتحقق في الخوادم من التفاصيل الموقعة، حتى لا تستطيع جلسة مختطفة تحويل الأموال إلى وجهة أخرى."
+    "ar": "أكد كل معاملة حساسة بتفاصيلها نفسها، أي المبلغ والمستفيد، بعامل لا يستطيع المهاجم في المتصفح أو الهاتف تغييره، وتحقق في الخوادم من التفاصيل الموقعة، حتى لا تستطيع جلسة مختطفة تحويل الأموال إلى وجهة أخرى."
   },
   "problem": {
     "en": "Strong sign-in does not protect a payment made after sign-in. Malware in the browser or on the phone can change the payee and the amount after the customer enters them, show the customer the original details, and pass the one-time code through, and a phishing proxy can do the same with a live session. Codes that are not bound to the transaction approve whatever the attacker submits, and fraud teams see a payment that was authenticated correctly.",
-    "ar": "لا يحمي الدخول القوي دفعة تجرى بعد الدخول، إذ تستطيع برمجية ضارة في المتصفح أو الهاتف تغيير المستفيد والمبلغ بعد أن يدخلهما العميل، وعرض التفاصيل الأصلية عليه، وتمرير الرمز المؤقت، كما يستطيع وكيل تصيد فعل الشيء نفسه بجلسة قائمة، بينما تعتمد الرموز غير المرتبطة بالمعاملة أي شيء يرسله المهاجم، فيرى فريق الاحتيال دفعة تحقق منها النظام بطريقة صحيحة."
+    "ar": "لا يحمي الدخول القوي دفعة تجرى بعد الدخول، إذ تستطيع برمجية ضارة في المتصفح أو الهاتف تغيير المستفيد والمبلغ بعد أن يدخلهما العميل، وعرض التفاصيل الأصلية عليه، وتمرير الرمز المؤقت، كما يستطيع خادم تصيد وسيط فعل الشيء نفسه بجلسة قائمة، بينما تعتمد الرموز غير المرتبطة بالمعاملة أي شيء يرسله المهاجم، فيرى فريق الاحتيال دفعة تحقق منها النظام بطريقة صحيحة."
   },
   "useWhen": [
     {
@@ -25,17 +25,17 @@
     },
     {
       "en": "Fraud through malware or real-time phishing already reaches your customers.",
-      "ar": "يصل الاحتيال عبر البرمجيات الضارة أو التصيد اللحظي إلى عملائك بالفعل."
+      "ar": "يصل الاحتيال بالبرمجيات الضارة أو التصيد اللحظي إلى عملائك بالفعل."
     }
   ],
   "design": [
     {
       "en": "Show the amount and the payee on a channel that the attacker cannot change, such as the bank's app on a registered device or a signing device, and have the customer approve those exact details with a key that signs them. The server rebuilds the transaction from what it received, checks the signature against those details, and refuses any payment whose details differ from what was signed.",
-      "ar": "اعرض المبلغ والمستفيد عبر قناة لا يستطيع المهاجم تغييرها، مثل تطبيق البنك على جهاز مسجل أو جهاز توقيع، واجعل العميل يعتمد تلك التفاصيل نفسها بمفتاح يوقعها، ثم تعيد الخوادم بناء المعاملة مما استلمته، وتتحقق من مطابقة التوقيع لتلك التفاصيل، وترفض أي دفعة تختلف تفاصيلها عما وقع."
+      "ar": "اعرض المبلغ والمستفيد في قناة لا يستطيع المهاجم تغييرها، مثل تطبيق البنك على جهاز مسجل أو جهاز توقيع، واجعل العميل يعتمد تلك التفاصيل نفسها بمفتاح يوقعها، ثم تعيد الخوادم بناء المعاملة مما استلمته، وتتحقق من مطابقة التوقيع لتلك التفاصيل، وترفض أي دفعة تختلف تفاصيلها عما وقع."
     },
     {
       "en": "Apply signing by risk: new payees, large amounts, changes to limits, and changes to contact details always need it, while small payments to trusted payees may not. Send signing results and device signals to fraud monitoring, hold unusual payments for review, and use standards such as FIDO-based payment confirmation where the customer's platform supports them.",
-      "ar": "طبق التوقيع حسب المخاطر، فالمستفيدون الجدد والمبالغ الكبيرة وتغيير الحدود وتغيير بيانات التواصل تحتاج إليه دائما، بينما قد لا تحتاج إليه المدفوعات الصغيرة إلى مستفيدين موثوقين، ثم أرسل نتائج التوقيع ومؤشرات الأجهزة إلى أنظمة مكافحة الاحتيال، وأوقف المدفوعات غير المعتادة للمراجعة، واستخدم معايير مثل تأكيد الدفع المبني على FIDO حيث تدعمها منصة العميل."
+      "ar": "طبق التوقيع بحسب المخاطر، فالمستفيدون الجدد والمبالغ الكبيرة وتغيير الحدود وتغيير بيانات التواصل تحتاج إليه دائما، بينما قد لا تحتاج إليه المدفوعات الصغيرة إلى مستفيدين موثوقين، ثم أرسل نتائج التوقيع ومؤشرات الأجهزة إلى أنظمة مكافحة الاحتيال، وأوقف المدفوعات غير المعتادة للمراجعة، واستخدم معايير مثل تأكيد الدفع المبني على FIDO إذا دعمتها منصة العميل."
     }
   ],
   "controls": [
@@ -62,7 +62,7 @@
       "level": "foundation",
       "name": {
         "en": "Show the details on a separate channel",
-        "ar": "اعرض التفاصيل عبر قناة منفصلة"
+        "ar": "اعرض التفاصيل في قناة منفصلة"
       },
       "detail": {
         "en": "Show the amount and the payee in the registered app or on a signing device, not only in the browser that started the payment.",
@@ -102,7 +102,7 @@
       "level": "enhanced",
       "name": {
         "en": "Sign by risk",
-        "ar": "وقع حسب المخاطر"
+        "ar": "وقع بحسب المخاطر"
       },
       "detail": {
         "en": "Require signing for new payees, large amounts, and changes to limits or contact details, and allow exemptions only by rule.",
@@ -186,7 +186,7 @@
       },
       "detail": {
         "en": "Treat registering a new signing device as a high-risk change, with strong checks, a notice, and a delay before first use.",
-        "ar": "عامل تسجيل جهاز توقيع جديد كتغيير عالي المخاطر، مع فحوص قوية وإشعار ومهلة قبل أول استخدام."
+        "ar": "عامل تسجيل جهاز توقيع جديد معاملة التغيير عالي المخاطر، مع فحوص قوية وإشعار ومهلة قبل أول استخدام."
       },
       "nist": [
         "IA-3",
@@ -215,7 +215,7 @@
   "tradeoffs": [
     {
       "en": "Signing every payment adds friction, so exemptions for low risk must be defined carefully.",
-      "ar": "يضيف توقيع كل دفعة صعوبة، لذا يجب تعريف الاستثناءات منخفضة المخاطر بعناية."
+      "ar": "يضيف توقيع كل دفعة عبئا على العميل، لذا يجب تعريف الاستثناءات منخفضة المخاطر بعناية."
     },
     {
       "en": "Customers without a smartphone or a signing device need another secure channel, which costs more to run.",
@@ -243,7 +243,7 @@
   "verify": [
     {
       "en": "Change the payee of a test payment after approval, and confirm that the server refuses it.",
-      "ar": "غير المستفيد في دفعة اختبارية بعد اعتمادها، وتأكد من أن الخوادم ترفضها."
+      "ar": "بدل المستفيد في دفعة اختبارية بعد اعتمادها، وتأكد من أن الخوادم ترفضها."
     },
     {
       "en": "Replay the approval of one payment on another, and confirm that it fails.",
@@ -270,7 +270,7 @@
     {
       "title": {
         "en": "OWASP Transaction Authorization Cheat Sheet",
-        "ar": "دليل OWASP المختصر لتفويض المعاملات"
+        "ar": "دليل OWASP المختصر لاعتماد المعاملات"
       },
       "url": "https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html"
     },

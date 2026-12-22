@@ -29,7 +29,7 @@ Apply signing by risk: new payees, large amounts, changes to limits, and changes
 ```mermaid
 flowchart LR
   C["Customer starts a payment<br/>in the browser"] --> SRV["Payment service"]
-  SRV -- "amount and payee" --> APP["Bank app on the registered device"]
+  SRV -- "amount and payee" --> APP["Bank app on<br/>the registered device"]
   APP -- "customer checks the details" --> KEY["Hardware-backed key<br/>signs amount and payee"]
   KEY -- "signature" --> SRV
   SRV --> VER["Rebuild and verify<br/>refuse if details differ"]

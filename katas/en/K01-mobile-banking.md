@@ -34,7 +34,7 @@ From the outside in: the internet edge with the CDN, the WAF, and the API gatewa
 
 ### Patterns
 
-- The edge and the APIs, [P05](../../patterns/en/P05-internet-edge-and-egress.md) and [P07](../../patterns/en/P07-api-security.md), because every customer and partner request arrives there, and object level authorization decides whose account a request can touch.
+- The edge and the APIs, [P05](../../patterns/en/P05-internet-edge-and-egress.md) and [P07](../../patterns/en/P07-api-security.md), because every customer and partner request arrives there, and object-level authorisation decides whose account a request can touch.
 - Identity and administration, [P02](../../patterns/en/P02-identity-control-plane.md), [P03](../../patterns/en/P03-tiered-privileged-access.md), and [P01](../../patterns/en/P01-zero-trust-access.md), with phishing-resistant MFA for staff and brokered, recorded sessions for the vendor.
 - The platform, [P06](../../patterns/en/P06-cloud-landing-zone.md), [P16](../../patterns/en/P16-container-platform-guardrails.md), [P08](../../patterns/en/P08-secrets-keys-workload-identity.md), and [P11](../../patterns/en/P11-software-supply-chain.md), because the APIs are built in house and run on containers in the cloud.
 - Data and the enclave, [P09](../../patterns/en/P09-data-centric-protection.md) and [P15](../../patterns/en/P15-regulated-enclave.md), so that card numbers stay inside the enclave and the rest of the system handles tokens.
@@ -44,7 +44,7 @@ From the outside in: the internet edge with the CDN, the WAF, and the API gatewa
 
 ### Key decisions
 
-- Where card data is tokenized, and which systems may ever see a real card number.
+- Where card data is tokenised, and which systems may ever see a real card number.
 - How partners authenticate, with mutual TLS and certificate-bound tokens, and how they are onboarded and offboarded.
 - How the cloud connects to the data centre, and which flows may cross that link.
 

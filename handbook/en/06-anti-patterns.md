@@ -38,7 +38,7 @@ Instead, use workload identity and a secrets manager, and scan every change for 
 
 Security decisions are made in the mobile app or the browser: hidden buttons, checks that run on the client, and identifiers that the server trusts. It fails because attackers control the client and call the API directly.
 
-Instead, authorize every request on the server, for every object and every function, as in [P07](../../patterns/en/P07-api-security.md).
+Instead, authorise every request on the server, for every object and every function, as in [P07](../../patterns/en/P07-api-security.md).
 
 ## Logging everything, detecting nothing
 

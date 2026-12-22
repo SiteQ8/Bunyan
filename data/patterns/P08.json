@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Passwords, API keys, and certificates end up in source code, configuration files, pipeline variables, and chat messages, where they are copied, leaked, and rarely rotated. One leaked cloud key or database password can be enough for a breach, and encryption is only as strong as the protection of its keys.",
-    "ar": "تنتهي كلمات المرور ومفاتيح الواجهات والشهادات في الشيفرة المصدرية وملفات الإعداد ومتغيرات مسارات النشر ورسائل المحادثة، حيث تنسخ وتتسرب وقلما تغير، وقد يكفي تسرب مفتاح سحابي واحد أو كلمة مرور واحدة لقاعدة بيانات لوقوع اختراق، كما أن قوة التشفير لا تتجاوز قوة حماية مفاتيحه."
+    "ar": "تنتهي كلمات المرور ومفاتيح الواجهات والشهادات في الشيفرة المصدرية وملفات الإعداد ومتغيرات مسارات النشر ورسائل المحادثة، فتنسخ وتتسرب وقلما تغير، وقد يكفي تسرب مفتاح سحابي واحد أو كلمة مرور واحدة لقاعدة بيانات لوقوع اختراق، كما أن قوة التشفير لا تتجاوز قوة حماية مفاتيحه."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Give workloads identities issued by the platform, such as cloud workload identities, Kubernetes service account tokens, or SPIFFE certificates, and use them to obtain short-lived credentials at runtime. Where a static secret cannot be avoided, keep it in a secrets manager, let each workload read only its own secrets, rotate automatically, and never write secrets to code, images, or logs.",
-      "ar": "امنح أحمال العمل هويات تصدرها المنصة، مثل هويات أحمال العمل السحابية ورموز حسابات الخدمة في Kubernetes وشهادات SPIFFE، واستخدمها للحصول على بيانات دخول قصيرة الأمد أثناء التشغيل، وإذا تعذر تجنب سر ثابت فاحفظه في مدير للأسرار واجعل كل حمل عمل يقرأ أسراره وحدها، ثم دوره آليا ولا تكتبه أبدا في الشيفرة أو صور الحاويات أو السجلات."
+      "ar": "امنح أحمال العمل هويات تصدرها المنصة، مثل هويات أحمال العمل السحابية ورموز حسابات الخدمة في Kubernetes وشهادات SPIFFE، واستخدمها للحصول على بيانات دخول قصيرة الأمد أثناء التشغيل، وإذا تعذر تجنب سر ثابت فاحفظه في مدير للأسرار واجعل كل حمل عمل يقرأ أسراره وحدها، ثم بدله آليا ولا تكتبه أبدا في الشيفرة أو صور الحاويات أو السجلات."
     },
     {
       "en": "Encrypt data with keys held in a key management service or hardware security module, using envelope encryption so that data keys are wrapped by master keys that never leave the service. Separate the roles that administer keys from the roles that use them, log every use of a key, and plan how you would rotate or revoke each key, including those of your certificate authority.",
-      "ar": "شفر البيانات بمفاتيح محفوظة في خدمة لإدارة المفاتيح أو في وحدة أمن الأجهزة، مستخدما التشفير المغلف بحيث تغلف مفاتيح البيانات بمفاتيح رئيسية لا تغادر الخدمة أبدا، وافصل الأدوار التي تدير المفاتيح عن الأدوار التي تستخدمها، وسجل كل استخدام لأي مفتاح، ثم خطط لكيفية تدوير كل مفتاح أو إبطاله بما في ذلك مفاتيح جهة إصدار الشهادات لديك."
+      "ar": "شفر البيانات بمفاتيح محفوظة في خدمة لإدارة المفاتيح أو في وحدة أمن العتاد، مستخدما التشفير المغلف بحيث تغلف مفاتيح البيانات بمفاتيح رئيسية لا تغادر الخدمة أبدا، وافصل الأدوار التي تدير المفاتيح عن الأدوار التي تستخدمها، وسجل كل استخدام لأي مفتاح، ثم خطط لكيفية تدوير كل مفتاح أو إبطاله بما في ذلك مفاتيح جهة إصدار الشهادات لديك."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Scan repositories, pipelines, and images for secrets, block commits that contain them, and rotate any secret that was ever exposed.",
-        "ar": "افحص المستودعات ومسارات النشر وصور الحاويات بحثا عن الأسرار، وامنع الإيداعات التي تحتوي عليها، وغير أي سر انكشف ولو مرة واحدة."
+        "ar": "افحص المستودعات ومسارات النشر وصور الحاويات بحثا عن الأسرار، وامنع الإيداعات التي تحتوي عليها، واستبدل كل سر انكشف ولو مرة واحدة."
       },
       "nist": [
         "IA-5"
@@ -68,7 +68,7 @@
       },
       "detail": {
         "en": "Store application secrets in a secrets manager with access per workload, audit logging, and automatic rotation where the target system supports it.",
-        "ar": "احفظ أسرار التطبيقات في مدير للأسرار يمنح الوصول لكل حمل عمل على حدة ويسجل عمليات الوصول ويدور الأسرار آليا حيث يدعم النظام المستهدف ذلك."
+        "ar": "احفظ أسرار التطبيقات في مدير للأسرار يمنح الوصول لكل حمل عمل على حدة ويسجل عمليات الوصول ويغير الأسرار آليا إن دعم النظام المستهدف ذلك."
       },
       "nist": [
         "IA-5",
@@ -88,7 +88,7 @@
       },
       "detail": {
         "en": "Generate and hold encryption keys in a key management service or hardware security module, not in files or application configuration.",
-        "ar": "أنشئ مفاتيح التشفير واحفظها في خدمة لإدارة المفاتيح أو في وحدة أمن الأجهزة، لا في الملفات أو إعدادات التطبيقات."
+        "ar": "أنشئ مفاتيح التشفير واحفظها في خدمة لإدارة المفاتيح أو في وحدة أمن العتاد، لا في الملفات أو إعدادات التطبيقات."
       },
       "nist": [
         "SC-12",
@@ -109,7 +109,7 @@
       },
       "detail": {
         "en": "Authenticate workloads to cloud services and to each other with platform-issued identities and short-lived credentials.",
-        "ar": "تحقق من هوية أحمال العمل أمام الخدمات السحابية وفيما بينها بهويات تصدرها المنصة وبيانات دخول قصيرة الأمد."
+        "ar": "اجعل أحمال العمل تثبت هويتها للخدمات السحابية وبعضها لبعض، بهويات تصدرها المنصة وبيانات دخول قصيرة الأمد."
       },
       "nist": [
         "IA-9",
@@ -148,7 +148,7 @@
       },
       "detail": {
         "en": "Issue and renew certificates automatically, keep an inventory with expiry dates, and alert well before expiry.",
-        "ar": "أصدر الشهادات وجددها آليا، واحتفظ بسجل حصر لها مع تواريخ انتهائها، وأطلق تنبيها قبل انتهائها بوقت كاف."
+        "ar": "أصدر الشهادات وجددها آليا، واحتفظ بسجل جرد لها مع تواريخ انتهائها، وأطلق تنبيها قبل انتهائها بوقت كاف."
       },
       "nist": [
         "SC-12",
@@ -167,7 +167,7 @@
       },
       "detail": {
         "en": "Protect regulated data with keys you control in a hardware security module, with an exit plan if the provider relationship ends.",
-        "ar": "احم البيانات الخاضعة للتنظيم بمفاتيح تتحكم فيها داخل وحدة أمن الأجهزة، مع خطة خروج إذا انتهت العلاقة مع المزود."
+        "ar": "احم البيانات الخاضعة للتنظيم بمفاتيح تتحكم فيها داخل وحدة أمن العتاد، مع خطة خروج إذا انتهت العلاقة مع المزود."
       },
       "nist": [
         "SC-12",
@@ -189,7 +189,7 @@
       },
       "detail": {
         "en": "Keep an inventory of algorithms, key sizes, and where each is used, so that you can move to post-quantum algorithms without a redesign.",
-        "ar": "احتفظ بسجل حصر للخوارزميات وأطوال المفاتيح ومواضع استخدام كل منها، حتى تستطيع الانتقال إلى خوارزميات ما بعد الحوسبة الكمية دون إعادة تصميم."
+        "ar": "احتفظ بسجل جرد للخوارزميات وأطوال المفاتيح ومواضع استخدام كل منها، حتى تستطيع الانتقال إلى خوارزميات ما بعد الحوسبة الكمية دون إعادة تصميم."
       },
       "nist": [
         "SC-13",
@@ -208,7 +208,7 @@
     },
     {
       "en": "Which data needs keys you control, or a hardware security module?",
-      "ar": "ما البيانات التي تحتاج إلى مفاتيح تتحكم فيها أو إلى وحدة أمن الأجهزة؟"
+      "ar": "ما البيانات التي تحتاج إلى مفاتيح تتحكم فيها أو إلى وحدة أمن العتاد؟"
     },
     {
       "en": "What is the rotation period for each type of secret and key, and how is rotation tested?",
@@ -222,11 +222,11 @@
     },
     {
       "en": "Hardware security modules add cost and demand operational skill, and a lost key means lost data.",
-      "ar": "تضيف وحدات أمن الأجهزة تكلفة وتتطلب مهارة تشغيلية، وفقدان المفتاح يعني فقدان البيانات."
+      "ar": "تضيف وحدات أمن العتاد تكلفة وتتطلب مهارة تشغيلية، وفقدان المفتاح يعني فقدان البيانات."
     },
     {
       "en": "Aggressive rotation breaks systems that cache credentials, so rotate with an overlap.",
-      "ar": "يعطل التدوير المتسارع الأنظمة التي تخزن بيانات الدخول مؤقتا، لذا دورها مع فترة تداخل."
+      "ar": "يعطل التدوير المتسارع الأنظمة التي تخزن بيانات الدخول مؤقتا، لذا بدلها مع فترة تداخل."
     }
   ],
   "antipatterns": [
@@ -246,15 +246,15 @@
   "verify": [
     {
       "en": "Run a secret scanner across all repositories, including their history, and confirm that findings are zero or already rotated.",
-      "ar": "شغل أداة لفحص الأسرار على جميع المستودعات بما فيها تاريخها، وتأكد أن النتائج صفر أو أنها دورت بالفعل."
+      "ar": "شغل أداة لفحص الأسرار على جميع المستودعات بما فيها تاريخها، وتأكد من أنها لا تجد شيئا، أو من أن كل سر وجدته استبدل بالفعل."
     },
     {
       "en": "Pick a workload and list every credential it can obtain, and confirm that each one is necessary and short-lived.",
-      "ar": "اختر حمل عمل واعرض كل بيانات الدخول التي يستطيع الحصول عليها، وتأكد أن كلا منها ضروري وقصير الأمد."
+      "ar": "اختر حمل عمل واعرض كل بيانات الدخول التي يستطيع الحصول عليها، وتأكد من أن كلا منها ضروري وقصير الأمد."
     },
     {
       "en": "Confirm that a key administrator cannot decrypt data and a key user cannot delete keys.",
-      "ar": "تأكد أن مسؤول المفاتيح لا يستطيع فك تشفير البيانات وأن مستخدم المفاتيح لا يستطيع حذفها."
+      "ar": "تأكد من أن مسؤول المفاتيح لا يستطيع فك تشفير البيانات وأن مستخدم المفاتيح لا يستطيع حذفها."
     }
   ],
   "attack": [
@@ -295,7 +295,7 @@
     {
       "title": {
         "en": "Miftah, cryptographic inventory and post-quantum readiness",
-        "ar": "أداة مفتاح لحصر التشفير والجاهزية لما بعد الحوسبة الكمية"
+        "ar": "أداة مفتاح لجرد التشفير والجاهزية لما بعد الحوسبة الكمية"
       },
       "url": "https://github.com/SiteQ8/miftah"
     }

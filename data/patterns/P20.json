@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Users no longer sit behind the office firewall. Their laptops reach the internet and SaaS directly from home and hotels, so web filtering, data loss prevention, and malware inspection built into the data centre see less and less of the traffic. Staff paste data into personal cloud storage and new AI tools, and attackers host malware and command servers on the same popular cloud services that everyone uses.",
-    "ar": "لم يعد المستخدمون خلف جدار الحماية في المكتب، إذ تصل حواسيبهم إلى الإنترنت والخدمات السحابية مباشرة من المنازل والفنادق، فلا يرى الترشيح ومنع تسرب البيانات وفحص البرمجيات الضارة في مركز البيانات إلا جزءا يتناقص من الحركة، بينما يلصق الموظفون البيانات في خدمات تخزين شخصية وأدوات ذكاء اصطناعي جديدة، ويستضيف المهاجمون برمجياتهم الضارة وخوادم التحكم على الخدمات السحابية الشائعة نفسها التي يستخدمها الجميع."
+    "ar": "لم يعد المستخدمون خلف جدار الحماية في المكتب، إذ تصل حواسيبهم إلى الإنترنت والخدمات السحابية مباشرة من المنازل والفنادق، فلا يرى الترشيح ومنع تسرب البيانات وفحص البرمجيات الضارة في مركز البيانات إلا جزءا يتناقص من الحركة، بينما يلصق الموظفون البيانات في خدمات تخزين شخصية وأدوات ذكاء اصطناعي جديدة، ويستضيف المهاجمون برمجياتهم الضارة وخوادم القيادة والتحكم على الخدمات السحابية الشائعة نفسها التي يستخدمها الجميع."
   },
   "useWhen": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "en": "Sensitive data could leave through the web, personal storage, or AI tools.",
-      "ar": "قد تتسرب البيانات الحساسة عبر الويب أو التخزين الشخصي أو أدوات الذكاء الاصطناعي."
+      "ar": "قد تتسرب البيانات الحساسة من الويب أو التخزين الشخصي أو أدوات الذكاء الاصطناعي."
     }
   ],
   "design": [
     {
       "en": "Install one agent on managed devices that sends web and SaaS traffic to a cloud security edge, with a secure web gateway that blocks malicious and uncategorised sites, inspects downloads, and decrypts traffic where the law and your policy allow. Use the same edge to broker access to private applications, so that remote access and web security share one policy and one set of logs.",
-      "ar": "ثبت وكيلا واحدا على الأجهزة المدارة يرسل حركة الويب والخدمات السحابية الجاهزة إلى حافة أمنية سحابية، مع بوابة ويب آمنة تحجب المواقع الضارة وغير المصنفة وتفحص التنزيلات وتفك تشفير الحركة حيث يسمح القانون وسياستك، ثم استخدم الحافة نفسها للتوسط في الوصول إلى التطبيقات الخاصة، حتى يتشارك الوصول البعيد وأمن الويب سياسة واحدة ومجموعة واحدة من السجلات."
+      "ar": "ثبت وكيلا واحدا على الأجهزة المدارة يرسل حركة الويب والخدمات السحابية الجاهزة إلى حافة أمنية سحابية، مع بوابة ويب آمنة تحجب المواقع الضارة وغير المصنفة وتفحص التنزيلات وتفك تشفير الحركة في حدود ما يسمح به القانون وسياستك، ثم استخدم الحافة نفسها للتوسط في الوصول إلى التطبيقات الخاصة، حتى يتشارك الوصول عن بعد وأمن الويب سياسة واحدة ومجموعة واحدة من السجلات."
     },
     {
       "en": "Govern SaaS with a cloud access security broker: discover which services people use, sanction the approved ones, block or restrict the rest, and connect to the APIs of the approved services to find oversharing and risky integrations. Apply one set of data loss rules to uploads, web forms, AI prompts, and sharing in SaaS, and start in monitoring mode to learn before you block.",
@@ -69,7 +69,7 @@
       },
       "detail": {
         "en": "Find out which SaaS services people use and with which data, and decide which ones are sanctioned.",
-        "ar": "اعرف الخدمات السحابية الجاهزة التي يستخدمها الناس ومع أي بيانات، وقرر ما الخدمات المعتمدة."
+        "ar": "اعرف الخدمات السحابية الجاهزة التي يستخدمها الناس ومع أي بيانات، وقرر أيها يعتمد."
       },
       "nist": [
         "CM-8",
@@ -153,7 +153,7 @@
       },
       "detail": {
         "en": "Give remote users access to private applications through the edge instead of a network VPN, per application and per user.",
-        "ar": "امنح المستخدمين البعيدين الوصول إلى التطبيقات الخاصة عبر الحافة بدلا من شبكة افتراضية خاصة، لكل تطبيق ولكل مستخدم."
+        "ar": "امنح المستخدمين عن بعد الوصول إلى التطبيقات الخاصة عبر الحافة بدلا من شبكة افتراضية خاصة، لكل تطبيق ولكل مستخدم."
       },
       "nist": [
         "AC-17",
@@ -235,7 +235,7 @@
     },
     {
       "en": "Blocking unsanctioned services without offering good ones pushes people to personal devices.",
-      "ar": "يدفع حجب الخدمات غير المعتمدة دون تقديم بدائل جيدة الناس إلى أجهزتهم الشخصية."
+      "ar": "إذا حجبت الخدمات غير المعتمدة دون أن تقدم بدائل جيدة، انتقل الناس إلى أجهزتهم الشخصية."
     }
   ],
   "antipatterns": [
@@ -249,7 +249,7 @@
     },
     {
       "en": "A full tunnel VPN as the only control for remote users.",
-      "ar": "الاكتفاء بشبكة افتراضية خاصة بنفق كامل ضابطا للمستخدمين البعيدين."
+      "ar": "الاكتفاء بشبكة افتراضية خاصة بنفق كامل ضابطا وحيدا للمستخدمين عن بعد."
     }
   ],
   "verify": [

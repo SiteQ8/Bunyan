@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| Data | [P15 Regulated enclave](P15-regulated-enclave.md), [P09 Data-centric protection](P09-data-centric-protection.md), [P07 API gateway and object level authorization](P07-api-security.md) |
+| Data | [P15 Regulated enclave](P15-regulated-enclave.md), [P09 Data-centric protection](P09-data-centric-protection.md), [P07 API gateway and object-level authorisation](P07-api-security.md) |
 
 ## The problem
 
@@ -102,5 +102,5 @@ flowchart LR
 ## References
 
 - [NIST SP 800-47 Rev 1, Managing the Security of Information Exchanges](https://csrc.nist.gov/pubs/sp/800/47/r1/final)
-- [NCSC, Pattern: Safely importing data](https://www.ncsc.gov.uk/guidance/pattern-safely-importing-data)
+- [UK NCSC, Pattern: Safely importing data](https://www.ncsc.gov.uk/guidance/pattern-safely-importing-data)
 - [RFC 4130, Secure business data interchange over HTTP (AS2)](https://datatracker.ietf.org/doc/html/rfc4130)

@@ -8,7 +8,7 @@
   },
   "summary": {
     "en": "Classify data, then let the classification decide how it is stored, encrypted, masked, shared, kept, and monitored, so that protection follows the data wherever it goes.",
-    "ar": "صنف البيانات، ثم اجعل التصنيف يحدد طريقة حفظها وتشفيرها وإخفائها ومشاركتها والاحتفاظ بها ومراقبتها، حتى تتبع الحماية البيانات أينما ذهبت."
+    "ar": "صنف البيانات، ثم اجعل التصنيف يحدد طريقة حفظها وتشفيرها وتعتيمها ومشاركتها والاحتفاظ بها ومراقبتها، حتى تتبع الحماية البيانات أينما ذهبت."
   },
   "problem": {
     "en": "Controls built around systems miss the fact that data moves. Copies land in test environments, analytics platforms, spreadsheets, and SaaS tools that were never meant to hold them, and you cannot protect what you have not found or set priorities without knowing what matters most.",
@@ -30,12 +30,12 @@
   ],
   "design": [
     {
-      "en": "Start with a short classification scheme, typically four levels such as public, internal, confidential, and restricted, and a data inventory that records where each class lives and flows. Then attach handling rules to each level: encryption in transit everywhere, encryption at rest with keys scoped by sensitivity, masking or tokenization before data leaves production, and limits on how long it is kept.",
-      "ar": "ابدأ بنظام تصنيف قصير يضم عادة أربعة مستويات مثل عام وداخلي وسري ومقيد، وبسجل حصر للبيانات يوثق أماكن وجود كل فئة ومسارات تدفقها، ثم اربط بكل مستوى قواعد تعامل، أي التشفير أثناء النقل في كل مكان، والتشفير أثناء التخزين بمفاتيح تتناسب مع الحساسية، وتعتيم البيانات أو استبدالها برموز قبل خروجها من بيئة الإنتاج، وحدودا لمدة الاحتفاظ بها."
+      "en": "Start with a short classification scheme, typically four levels such as public, internal, confidential, and restricted, and a data inventory that records where each class lives and flows. Then attach handling rules to each level: encryption in transit everywhere, encryption at rest with keys scoped by sensitivity, masking or tokenisation before data leaves production, and limits on how long it is kept.",
+      "ar": "ابدأ بنظام تصنيف قصير يضم عادة أربعة مستويات مثل عام وداخلي وسري ومقيد، وبسجل جرد للبيانات يوثق أماكن وجود كل فئة ومسارات تدفقها، ثم اربط بكل مستوى قواعد تعامل، أي التشفير أثناء النقل في كل مكان، والتشفير أثناء التخزين بمفاتيح تتناسب مع الحساسية، وتعتيم البيانات أو استبدالها برموز قبل خروجها من بيئة الإنتاج، وحدودا لمدة الاحتفاظ بها."
     },
     {
       "en": "Enforce the rules where data moves: monitor database activity on restricted stores, run data loss prevention on the email, web, endpoint, and SaaS channels people use, and have data owners review who has access. Collect and keep as little as you can, because the safest data is data you do not hold.",
-      "ar": "طبق القواعد حيث تتحرك البيانات، فراقب نشاط قواعد البيانات في المخازن المقيدة، وشغل منع تسرب البيانات على قنوات البريد الإلكتروني والويب ونقاط النهاية والخدمات السحابية التي يستخدمها الناس، واطلب من مالكي البيانات مراجعة من يملك حق الوصول إليها، ثم قلل ما تجمعه وما تحتفظ به قدر الإمكان، لأن أكثر البيانات أمانا هي البيانات التي لا تحتفظ بها."
+      "ar": "طبق القواعد حيث تتحرك البيانات، فراقب نشاط قواعد البيانات في المخازن المقيدة، وشغل منع تسرب البيانات على قنوات البريد الإلكتروني والويب ونقاط النهاية والخدمات السحابية التي يستخدمها الناس، واطلب من مالكي البيانات مراجعة من يملك حق الوصول إليها، ثم قلل ما تجمعه وما تحتفظ به قدر الإمكان، لأن أكثر البيانات أمانا هي التي لا تحتفظ بها."
     }
   ],
   "controls": [
@@ -64,7 +64,7 @@
       "level": "foundation",
       "name": {
         "en": "Build a data inventory",
-        "ar": "أنشئ سجل حصر للبيانات"
+        "ar": "أنشئ سجل جرد للبيانات"
       },
       "detail": {
         "en": "Record where each class of data is stored and processed, including SaaS and backups, and document the main data flows.",
@@ -106,11 +106,11 @@
     {
       "level": "enhanced",
       "name": {
-        "en": "Mask or tokenize outside production",
+        "en": "Mask or tokenise outside production",
         "ar": "عتم البيانات أو استبدلها برموز خارج بيئة الإنتاج"
       },
       "detail": {
-        "en": "Replace sensitive fields with masked or tokenized values before data reaches test, analytics, or partners.",
+        "en": "Replace sensitive fields with masked or tokenised values before data reaches test, analytics, or partners.",
         "ar": "استبدل الحقول الحساسة بقيم معتمة أو برموز قبل وصول البيانات إلى بيئات الاختبار أو التحليل أو إلى الشركاء."
       },
       "nist": [
@@ -130,7 +130,7 @@
       },
       "detail": {
         "en": "Monitor, and where clear enough block, restricted data leaving through email, web uploads, external storage media, and sanctioned SaaS.",
-        "ar": "راقب خروج البيانات المقيدة عبر البريد الإلكتروني والرفع إلى مواقع الويب ووسائط التخزين الخارجية والخدمات السحابية المعتمدة، وامنعه حين تكون الحالة واضحة بما يكفي."
+        "ar": "راقب خروج البيانات المقيدة بالبريد الإلكتروني والرفع إلى مواقع الويب ووسائط التخزين الخارجية والخدمات السحابية المعتمدة، وامنعه حين تكون الحالة واضحة بما يكفي."
       },
       "nist": [
         "AC-4",
@@ -172,7 +172,7 @@
       },
       "detail": {
         "en": "Use separate keys per data class and per tenant or business unit, so that one compromised key exposes as little data as possible.",
-        "ar": "استخدم مفاتيح منفصلة لكل فئة بيانات ولكل مستأجر أو وحدة أعمال، حتى يكشف اختراق مفتاح واحد أقل قدر ممكن من البيانات."
+        "ar": "استخدم مفاتيح منفصلة لكل فئة بيانات ولكل عميل أو وحدة أعمال، حتى يكشف اختراق مفتاح واحد أقل قدر ممكن من البيانات."
       },
       "nist": [
         "SC-12"
@@ -192,7 +192,7 @@
       },
       "detail": {
         "en": "Delete data automatically at the end of its retention period, including from analytics and backups where the law allows.",
-        "ar": "احذف البيانات آليا عند انتهاء مدة الاحتفاظ بها، بما في ذلك من منصات التحليل والنسخ الاحتياطية حيث يسمح القانون."
+        "ar": "احذف البيانات آليا عند انتهاء مدة الاحتفاظ بها، ويشمل ذلك منصات التحليل والنسخ الاحتياطية في حدود ما يسمح به القانون."
       },
       "nist": [
         "SI-12"
@@ -227,12 +227,12 @@
       "ar": "ينتج منع تسرب البيانات إنذارات خاطئة تزعج الناس، لذا ابدأ بالمراقبة ولا تمنع إلا أوضح الحالات."
     },
     {
-      "en": "Tokenization reduces exposure, but adds a critical service that must be available and protected.",
+      "en": "Tokenisation reduces exposure, but adds a critical service that must be available and protected.",
       "ar": "يقلل الاستبدال بالرموز انكشاف البيانات، لكنه يضيف خدمة حرجة يجب أن تكون متاحة ومحمية."
     },
     {
       "en": "Too many classification levels confuse people, and confused people misclassify.",
-      "ar": "تربك كثرة مستويات التصنيف الناس، والمرتبكون يخطئون في التصنيف."
+      "ar": "تربك كثرة مستويات التصنيف الناس فيخطئون في تصنيف بياناتهم."
     }
   ],
   "antipatterns": [
@@ -256,11 +256,11 @@
     },
     {
       "en": "Send a test document marked restricted through email and through a web upload, and confirm it is blocked or alerted.",
-      "ar": "أرسل مستندا تجريبيا مصنفا مقيدا عبر البريد الإلكتروني وعبر الرفع إلى موقع ويب، وتأكد أنه يمنع أو يطلق تنبيها."
+      "ar": "أرسل مستندا تجريبيا مصنفا مقيدا بالبريد الإلكتروني ثم بالرفع إلى موقع ويب، وتأكد من أنه يمنع أو يطلق تنبيها."
     },
     {
       "en": "Pick a restricted data set and confirm you can list everyone who accessed it last month.",
-      "ar": "اختر مجموعة بيانات مقيدة وتأكد أنك تستطيع عرض كل من وصل إليها في الشهر الماضي."
+      "ar": "اختر مجموعة بيانات مقيدة وتأكد من أنك تستطيع عرض كل من وصل إليها في الشهر الماضي."
     }
   ],
   "attack": [

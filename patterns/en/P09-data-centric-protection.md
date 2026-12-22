@@ -22,7 +22,7 @@ Controls built around systems miss the fact that data moves. Copies land in test
 
 ## The design
 
-Start with a short classification scheme, typically four levels such as public, internal, confidential, and restricted, and a data inventory that records where each class lives and flows. Then attach handling rules to each level: encryption in transit everywhere, encryption at rest with keys scoped by sensitivity, masking or tokenization before data leaves production, and limits on how long it is kept.
+Start with a short classification scheme, typically four levels such as public, internal, confidential, and restricted, and a data inventory that records where each class lives and flows. Then attach handling rules to each level: encryption in transit everywhere, encryption at rest with keys scoped by sensitivity, masking or tokenisation before data leaves production, and limits on how long it is kept.
 
 Enforce the rules where data moves: monitor database activity on restricted stores, run data loss prevention on the email, web, endpoint, and SaaS channels people use, and have data owners review who has access. Collect and keep as little as you can, because the safest data is data you do not hold.
 
@@ -30,9 +30,9 @@ Enforce the rules where data moves: monitor database activity on restricted stor
 flowchart LR
   CLS["Classification scheme<br/>four levels"] --> INV["Data inventory<br/>where each class lives"]
   INV --> RULES["Handling rules for each level"]
-  RULES --> ENC["Encryption in transit and at rest"]
-  RULES --> MASK["Masking and tokenization<br/>before data leaves production"]
-  RULES --> DLP["Data loss prevention<br/>email, web, endpoint, cloud services"]
+  RULES --> ENC["Encryption in transit<br/>and at rest"]
+  RULES --> MASK["Masking and tokenisation<br/>before data<br/>leaves production"]
+  RULES --> DLP["Data loss prevention<br/>email, web, endpoint,<br/>cloud services"]
   RULES --> RET["Retention and deletion"]
   RULES --> MON["Access monitoring<br/>on restricted stores"]
 ```
@@ -50,7 +50,7 @@ flowchart LR
 
 ### Enhanced
 
-- **Mask or tokenize outside production:** Replace sensitive fields with masked or tokenized values before data reaches test, analytics, or partners.
+- **Mask or tokenise outside production:** Replace sensitive fields with masked or tokenised values before data reaches test, analytics, or partners.
   `NIST SI-19` `ISO A.8.11` `ISO A.8.33`
 - **Run data loss prevention on the main channels:** Monitor, and where clear enough block, restricted data leaving through email, web uploads, external storage media, and sanctioned SaaS.
   `NIST AC-4` `NIST SC-7` `CIS 3.13` `ISO A.8.12`
@@ -73,7 +73,7 @@ flowchart LR
 ## Trade-offs
 
 - Data loss prevention produces false positives that frustrate people, so start by monitoring and block only the clearest cases.
-- Tokenization reduces exposure, but adds a critical service that must be available and protected.
+- Tokenisation reduces exposure, but adds a critical service that must be available and protected.
 - Too many classification levels confuse people, and confused people misclassify.
 
 ## Anti-patterns to avoid

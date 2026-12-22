@@ -75,7 +75,7 @@
   "priorities": {
     "essential": {
       "en": "Essential",
-      "ar": "أساسي"
+      "ar": "ضروري"
     },
     "recommended": {
       "en": "Recommended",
@@ -105,7 +105,7 @@
       "slug": "01-what-security-architecture-is",
       "title": {
         "en": "What security architecture is",
-        "ar": "ما معمارية الأمن السيبراني"
+        "ar": "ما المقصود بمعمارية الأمن السيبراني"
       },
       "summary": {
         "en": "What the discipline covers, what an architect produces, and where the work sits in a project.",
@@ -137,7 +137,7 @@
     {
       "slug": "04-threat-modeling",
       "title": {
-        "en": "Threat modeling for architects",
+        "en": "Threat modelling for architects",
         "ar": "نمذجة التهديدات للمعماريين"
       },
       "summary": {
@@ -248,7 +248,7 @@
       },
       "summary": {
         "en": "Payment files, partner banks, and SWIFT messages flow through one hub that must never change or duplicate a payment.",
-        "ar": "تمر ملفات المدفوعات ورسائل SWIFT ومعاملات البنوك الشريكة عبر مركز واحد يجب ألا يغير أي دفعة أو يكررها."
+        "ar": "تمر ملفات المدفوعات ورسائل سويفت ومعاملات البنوك الشريكة عبر مركز واحد يجب ألا يغير أي دفعة أو يكررها."
       },
       "advisor": "s=api&h=hybrid&x=partners&d=regulated&o=pci.swift.bank.national&a=critical&m=large&b=inhouse.containers&l=advanced"
     }
@@ -422,7 +422,7 @@
     },
     "legendEssential": {
       "en": "Solid: essential",
-      "ar": "مصمت: أساسي"
+      "ar": "مصمت: ضروري"
     },
     "legendRecommended": {
       "en": "Outlined: recommended",
@@ -597,7 +597,7 @@
       "ar": "لا يوجد مصطلح يطابق بحثك، فجرب كلمة أقصر."
     },
     "footerLicense": {
-      "en": "Released under the MIT license.",
+      "en": "Released under the MIT licence.",
       "ar": "ينشر برخصة MIT."
     },
     "footerMaintainer": {
@@ -801,7 +801,7 @@
       "ar": "كيف تشارك"
     },
     "aboutJoin": {
-      "en": "Suggest a pattern, correct a control or improve a translation on GitHub. The MIT license lets you use all of it at work.",
+      "en": "Suggest a pattern, correct a control or improve a translation on GitHub. The MIT licence lets you use all of it at work.",
       "ar": "اقترح نمطا أو صحح ضابطا أو حسن ترجمة على GitHub، ورخصة MIT تتيح لك استخدامه كله في عملك."
     }
   },

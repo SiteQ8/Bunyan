@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Accounts spread across many directories, local accounts, shared logins, and legacy protocols give attackers too many doors, and one password that is phished or sprayed is often enough. When joiners, movers, and leavers are handled by email, access stays behind long after it should have gone.",
-    "ar": "تتوزع الحسابات على أدلة كثيرة وحسابات محلية وحسابات مشتركة وبروتوكولات قديمة، فتفتح للمهاجمين أبوابا كثيرة يكفي معها غالبا اصطياد كلمة مرور واحدة أو تخمينها بالرش، كما تبقى الصلاحيات قائمة بعد زوال الحاجة إليها بوقت طويل حين تدار حالات الانضمام والتنقل والمغادرة عبر البريد الإلكتروني."
+    "ar": "تتوزع الحسابات على أدلة كثيرة وحسابات محلية وحسابات مشتركة وبروتوكولات قديمة، فتفتح للمهاجمين أبوابا كثيرة تكفي معها غالبا سرقة كلمة مرور واحدة بالتصيد أو تخمينها، كما تبقى الصلاحيات قائمة بعد زوال الحاجة إليها بوقت طويل حين تدار حالات الانضمام والتنقل والمغادرة بالبريد الإلكتروني."
   },
   "useWhen": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "Passwords, SMS codes, or push approvals are still the main authentication methods.",
-      "ar": "ما زالت كلمات المرور أو الرموز النصية أو الموافقة عبر الإشعارات هي طرق التحقق الرئيسية."
+      "ar": "ما زالت كلمات المرور أو الرموز النصية أو الموافقة على الإشعارات هي طرق التحقق الرئيسية."
     },
     {
       "en": "Access is granted and removed by hand, without a link to HR records.",
@@ -35,7 +35,7 @@
     },
     {
       "en": "Make phishing-resistant authenticators the default, such as FIDO2 security keys, passkeys, or smart cards, and use conditional access to require them for administrators, remote access, and sensitive applications. Treat service accounts as identities too, each with an owner, a record in the inventory, and no shared password.",
-      "ar": "اجعل وسائل المصادقة المقاومة للتصيد هي الخيار الافتراضي، مثل مفاتيح الأمان بمعيار FIDO2 ومفاتيح المرور والبطاقات الذكية، واستخدم الوصول المشروط لفرضها على المسؤولين وعلى الوصول البعيد والتطبيقات الحساسة، وعامل حسابات الخدمة كهويات أيضا لكل منها مالك وقيد في سجل الحصر دون كلمة مرور مشتركة."
+      "ar": "اجعل وسائل المصادقة المقاومة للتصيد هي الخيار الافتراضي، مثل مفاتيح الأمان بمعيار FIDO2 ومفاتيح المرور والبطاقات الذكية، واستخدم الوصول المشروط لفرضها على المسؤولين وعلى الوصول عن بعد والتطبيقات الحساسة، وعامل حسابات الخدمة معاملة الهويات أيضا، فلكل منها مالك وقيد في سجل الجرد دون كلمة مرور مشتركة."
     }
   ],
   "controls": [
@@ -161,7 +161,7 @@
       },
       "detail": {
         "en": "Keep an inventory of service accounts with an owner and a purpose for each, block interactive sign-in for them, and rotate or replace their credentials.",
-        "ar": "احتفظ بسجل حصر لحسابات الخدمة مع مالك وغرض لكل منها، وامنع الدخول التفاعلي بها، ودور بيانات دخولها أو استبدلها."
+        "ar": "احتفظ بسجل جرد لحسابات الخدمة مع مالك وغرض لكل منها، وامنع الدخول التفاعلي بها، وبدل بيانات دخولها دوريا أو استغن عنها."
       },
       "nist": [
         "AC-2",
@@ -270,7 +270,7 @@
   "antipatterns": [
     {
       "en": "SMS codes or simple push approvals as the only second factor for administrators.",
-      "ar": "الاعتماد على الرموز النصية أو الموافقة البسيطة عبر الإشعارات عاملا ثانيا وحيدا للمسؤولين."
+      "ar": "الاعتماد على الرموز النصية أو الموافقة البسيطة على الإشعارات عاملا ثانيا وحيدا للمسؤولين."
     },
     {
       "en": "Shared accounts for teams, vendors, or the service desk.",
@@ -284,11 +284,11 @@
   "verify": [
     {
       "en": "List all applications and confirm each one uses single sign-on or has a documented exception.",
-      "ar": "اعرض قائمة جميع التطبيقات وتأكد أن كلا منها يستخدم الدخول الموحد أو له استثناء موثق."
+      "ar": "اعرض قائمة جميع التطبيقات وتأكد من أن كلا منها يستخدم الدخول الموحد أو له استثناء موثق."
     },
     {
       "en": "Attempt a sign-in over a legacy protocol and confirm it is blocked and alerted.",
-      "ar": "جرب الدخول عبر بروتوكول قديم وتأكد أنه يمنع ويطلق تنبيها."
+      "ar": "جرب الدخول عبر بروتوكول قديم وتأكد من أنه يمنع ويطلق تنبيها."
     },
     {
       "en": "Mark a test employee as leaving in HR and measure how long it takes until every account is disabled.",
@@ -296,7 +296,7 @@
     },
     {
       "en": "Run a phishing exercise against administrators and confirm that their authenticators cannot be relayed.",
-      "ar": "نفذ تمرين تصيد يستهدف المسؤولين وتأكد أن وسائل تحققهم لا يمكن تمريرها عبر وسيط."
+      "ar": "نفذ تمرين تصيد يستهدف المسؤولين وتأكد من أن وسائل تحققهم لا يمكن تمريرها عبر وسيط."
     }
   ],
   "attack": [

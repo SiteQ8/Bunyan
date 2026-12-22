@@ -8,16 +8,16 @@
   },
   "summary": {
     "en": "Know where and how you use cryptography, keep it behind a few well-managed services instead of inside every application, automate certificates and keys, and plan the move to the post-quantum algorithms that NIST has standardised, starting with data that must stay secret for years.",
-    "ar": "اعرف أين تستخدم التشفير وكيف، واجعله خلف خدمات قليلة محكمة الإدارة بدلا من داخل كل تطبيق، وأتمت الشهادات والمفاتيح، وخطط للانتقال إلى خوارزميات ما بعد الحوسبة الكمية التي اعتمدها NIST معيارا، بدءا بالبيانات التي يجب أن تبقى سرية لسنوات."
+    "ar": "اعرف أين تستخدم التشفير وكيف، واجعله خلف خدمات قليلة محكمة الإدارة بدلا من داخل كل تطبيق، وأتمت الشهادات والمفاتيح، وخطط للانتقال إلى خوارزميات ما بعد الحوسبة الكمية التي اعتمدها NIST معيارا، بدءا بالبيانات التي يجب أن تبقى سرية سنوات طويلة."
   },
   "problem": {
     "en": "Cryptography is spread through applications, devices, libraries, and supplier products, usually without an inventory, so weak algorithms and expiring certificates are found by outages rather than by plans. A future quantum computer will break the public key algorithms in use today, and attackers can record encrypted traffic now to decrypt it later, which already puts long-lived secrets at risk. Changing algorithms is slow when each application implements cryptography its own way.",
-    "ar": "ينتشر التشفير في التطبيقات والأجهزة والمكتبات ومنتجات الموردين دون حصر في العادة، فتكتشف الخوارزميات الضعيفة والشهادات التي توشك على الانتهاء بالأعطال لا بالخطط، كما سيكسر حاسوب كمي في المستقبل خوارزميات المفتاح العام المستخدمة اليوم، ويستطيع المهاجمون تسجيل الحركة المشفرة الآن لفك تشفيرها لاحقا، مما يعرض الأسرار طويلة الأمد للخطر منذ الآن، بينما يصبح تغيير الخوارزميات بطيئا حين يطبق كل تطبيق التشفير بطريقته الخاصة."
+    "ar": "ينتشر التشفير في التطبيقات والأجهزة والمكتبات ومنتجات الموردين دون جرد في العادة، فتكتشف الخوارزميات الضعيفة والشهادات التي توشك على الانتهاء بالأعطال لا بالخطط، كما سيكسر حاسوب كمي في المستقبل خوارزميات المفتاح العام المستخدمة اليوم، ويستطيع المهاجمون تسجيل الحركة المشفرة الآن لفك تشفيرها لاحقا، مما يعرض الأسرار طويلة الأمد للخطر منذ الآن، بينما يصبح تغيير الخوارزميات بطيئا حين يطبق كل تطبيق التشفير بطريقته الخاصة."
   },
   "useWhen": [
     {
       "en": "Data must stay confidential for many years, such as customer, health, or government records.",
-      "ar": "يجب أن تبقى البيانات سرية لسنوات طويلة، مثل سجلات العملاء أو الصحة أو الجهات الحكومية."
+      "ar": "يجب أن تبقى البيانات سرية سنوات طويلة، مثل سجلات العملاء أو الصحة أو الجهات الحكومية."
     },
     {
       "en": "Certificates, keys, and algorithms are managed by hand, application by application.",
@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Build a cryptographic inventory from code, configuration, certificates, and network scans, recorded as a cryptography bill of materials that lists algorithms, key sizes, protocols, and owners. Set a policy for approved algorithms and protocols, such as TLS 1.3 with TLS 1.2 as the minimum, and enforce it at the edge, in the service mesh, and in build pipelines, so that weak choices are caught before they ship.",
-      "ar": "ابن حصرا للتشفير من الشيفرة والإعدادات والشهادات وفحص الشبكة، ووثقه في قائمة مكونات للتشفير تذكر الخوارزميات وأطوال المفاتيح والبروتوكولات والمالكين، ثم ضع سياسة للخوارزميات والبروتوكولات المعتمدة مثل TLS 1.3 على أن يكون TLS 1.2 الحد الأدنى، وافرضها عند الحافة وفي شبكة الخدمات ومسارات البناء، حتى تكتشف الخيارات الضعيفة قبل إطلاقها."
+      "ar": "ابن جردا للتشفير من الشيفرة والإعدادات والشهادات وفحص الشبكة، ووثقه في قائمة مكونات للتشفير تذكر الخوارزميات وأطوال المفاتيح والبروتوكولات والمالكين، ثم ضع سياسة للخوارزميات والبروتوكولات المعتمدة مثل TLS 1.3 على أن يكون TLS 1.2 الحد الأدنى، وافرضها عند الحافة وفي شبكة الخدمات ومسارات البناء، حتى تكتشف الخيارات الضعيفة قبل إطلاقها."
     },
     {
       "en": "Move cryptography behind shared services: a key management service, a certificate service with automated issuance and renewal, and standard libraries, so that changing an algorithm is a change of configuration, not a rewrite. Plan the migration to the NIST post-quantum standards, ML-KEM in FIPS 203 and ML-DSA in FIPS 204, starting with hybrid key exchange for traffic that protects long-lived data, and ask suppliers for their own plans.",
@@ -43,7 +43,7 @@
       "level": "foundation",
       "name": {
         "en": "Inventory your cryptography",
-        "ar": "احصر استخدامات التشفير"
+        "ar": "اجرد استخدامات التشفير"
       },
       "detail": {
         "en": "Record where cryptography is used, with algorithms, key sizes, certificates, and owners, as a cryptography bill of materials.",
@@ -106,7 +106,7 @@
       },
       "detail": {
         "en": "Use a key management service and standard libraries, so that algorithms change through configuration.",
-        "ar": "استخدم خدمة لإدارة المفاتيح ومكتبات قياسية، حتى تتغير الخوارزميات عبر الإعدادات."
+        "ar": "استخدم خدمة لإدارة المفاتيح ومكتبات قياسية، حتى تتغير الخوارزميات بالإعدادات وحدها."
       },
       "nist": [
         "SC-12",
@@ -144,11 +144,11 @@
       "level": "enhanced",
       "name": {
         "en": "Rank data by how long it must stay secret",
-        "ar": "رتب البيانات حسب مدة بقائها سرية"
+        "ar": "رتب البيانات بحسب مدة بقائها سرية"
       },
       "detail": {
         "en": "Identify data that must stay confidential beyond the next decade, and put its traffic first in the post-quantum plan.",
-        "ar": "حدد البيانات التي يجب أن تبقى سرية بعد العقد القادم، وضع حركتها في مقدمة خطة ما بعد الحوسبة الكمية."
+        "ar": "حدد البيانات التي يجب أن تبقى سرية إلى ما بعد العقد القادم، وضع حركتها في مقدمة خطة ما بعد الحوسبة الكمية."
       },
       "nist": [
         "RA-3",
@@ -210,21 +210,21 @@
     },
     {
       "en": "Which algorithms and protocols are approved, and by what date must the weak ones be gone?",
-      "ar": "ما الخوارزميات والبروتوكولات المعتمدة، ومتى يجب أن يختفي الضعيف منها؟"
+      "ar": "ما الخوارزميات والبروتوكولات المعتمدة، ومتى يوقف الضعيف منها؟"
     },
     {
       "en": "Will you move to post-quantum algorithms through hybrid modes first, and where will you start?",
-      "ar": "هل ستنتقل إلى خوارزميات ما بعد الحوسبة الكمية عبر الأنماط الهجينة أولا، ومن أين ستبدأ؟"
+      "ar": "هل ستنتقل إلى خوارزميات ما بعد الحوسبة الكمية بالأنماط الهجينة أولا، ومن أين ستبدأ؟"
     }
   ],
   "tradeoffs": [
     {
       "en": "Post-quantum keys and signatures are larger, which affects bandwidth, storage, and some older devices.",
-      "ar": "مفاتيح ما بعد الحوسبة الكمية وتواقيعها أكبر حجما، مما يؤثر في عرض النطاق والتخزين وبعض الأجهزة القديمة."
+      "ar": "مفاتيح ما بعد الحوسبة الكمية وتوقيعاتها أكبر حجما، مما يؤثر في عرض النطاق والتخزين وبعض الأجهزة القديمة."
     },
     {
       "en": "Hybrid modes add complexity for a period, in exchange for safety if either algorithm fails.",
-      "ar": "تضيف الأنماط الهجينة تعقيدا لفترة، لكنها تحميك إذا أخفقت إحدى الخوارزميتين."
+      "ar": "تضيف الأنماط الهجينة تعقيدا مؤقتا، لكنها تحميك إذا أخفقت إحدى الخوارزميتين."
     },
     {
       "en": "Central cryptographic services make change easy but become critical dependencies that need high availability.",
@@ -242,7 +242,7 @@
     },
     {
       "en": "Waiting for quantum computers to arrive before building an inventory.",
-      "ar": "انتظار وصول الحواسيب الكمية قبل بناء الحصر."
+      "ar": "انتظار وصول الحواسيب الكمية قبل بناء الجرد."
     }
   ],
   "verify": [
@@ -256,7 +256,7 @@
     },
     {
       "en": "Pick an application and change its key exchange algorithm through configuration alone, in a test environment.",
-      "ar": "اختر تطبيقا وغير خوارزمية تبادل المفاتيح فيه عبر الإعدادات وحدها في بيئة اختبار."
+      "ar": "اختر تطبيقا وبدل خوارزمية تبادل المفاتيح فيه بالإعدادات وحدها في بيئة اختبار."
     }
   ],
   "attack": [
@@ -287,8 +287,8 @@
     },
     {
       "title": {
-        "en": "Miftah, a cryptographic inventory tool with CBOM output",
-        "ar": "أداة مفتاح لحصر التشفير وإخراج قائمة مكوناته"
+        "en": "Miftah, cryptographic inventory and post-quantum readiness",
+        "ar": "أداة مفتاح لجرد التشفير والجاهزية لما بعد الحوسبة الكمية"
       },
       "url": "https://github.com/SiteQ8/miftah"
     }

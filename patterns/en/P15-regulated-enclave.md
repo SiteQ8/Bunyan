@@ -22,7 +22,7 @@ When regulated data is spread across the network, every system that touches it o
 
 ## The design
 
-Reduce first. Remove regulated data you do not need, and replace stored card numbers with tokens from a tokenization service or payment provider, so that fewer systems ever see the real data. Then build the enclave: a segmented network with its own firewalls and deny-by-default rules, administration only through jump hosts inside the enclave, separate identities or at least separate privileged groups, and its own logging and file integrity monitoring.
+Reduce first. Remove regulated data you do not need, and replace stored card numbers with tokens from a tokenisation service or payment provider, so that fewer systems ever see the real data. Then build the enclave: a segmented network with its own firewalls and deny-by-default rules, administration only through jump hosts inside the enclave, separate identities or at least separate privileged groups, and its own logging and file integrity monitoring.
 
 Document every connection into and out of the enclave with its business reason, and test segmentation regularly to prove that out-of-scope systems really cannot reach it. For SWIFT the same idea appears as the secure zone of the Customer Security Controls Framework, and for payment cards as the cardholder data environment of PCI DSS.
 
@@ -34,7 +34,7 @@ flowchart LR
   end
   subgraph ENC["Regulated enclave"]
     FW["Enclave firewall<br/>deny by default"]
-    TOK["Tokenization or<br/>payment processing"]
+    TOK["Tokenisation or<br/>payment processing"]
     JH["Enclave jump host<br/>dedicated administration"]
     FIM["Logging and file<br/>integrity monitoring"]
   end
@@ -74,7 +74,7 @@ flowchart LR
 
 ## Decisions to record
 
-- Which systems are in scope, and which were taken out of scope by tokenization or outsourcing?
+- Which systems are in scope, and which were taken out of scope by tokenisation or outsourcing?
 - Which connections cross the enclave boundary, and what is the business reason for each?
 - Who administers the enclave, and from where?
 

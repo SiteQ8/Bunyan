@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "A VPN or an office network puts a user on the inside, and the inside is usually wide open. Once connected, a stolen account or an infected laptop can reach far more than the one application the user needed, which is why valid accounts and external remote services are among the most common ways attackers get in.",
-    "ar": "تضع الشبكة الافتراضية الخاصة أو شبكة المكتب المستخدم في الداخل، والداخل عادة بلا حواجز، فإذا اتصل حساب مسروق أو حاسوب مصاب وصل إلى أكثر بكثير من التطبيق الوحيد الذي يحتاج إليه المستخدم، ولذلك تعد الحسابات الصالحة وخدمات الوصول البعيد الخارجية من أكثر مداخل المهاجمين شيوعا."
+    "ar": "تضع الشبكة الافتراضية الخاصة أو شبكة المكتب المستخدم في الداخل، والداخل عادة بلا حواجز، فإذا اتصل حساب مسروق أو حاسوب مصاب وصل إلى ما هو أبعد بكثير من التطبيق الوحيد الذي يحتاج إليه المستخدم، ولذلك تعد الحسابات الصالحة وخدمات الوصول عن بعد المكشوفة للخارج من أكثر مداخل المهاجمين شيوعا."
   },
   "useWhen": [
     {
@@ -71,7 +71,7 @@
       },
       "detail": {
         "en": "Require multi-factor authentication for every application behind the broker, with phishing-resistant methods for administrators and remote access.",
-        "ar": "اشترط المصادقة متعددة العوامل في كل تطبيق خلف الوسيط، مع وسائل مقاومة للتصيد للمسؤولين وللوصول البعيد."
+        "ar": "اشترط المصادقة متعددة العوامل في كل تطبيق خلف الوسيط، مع وسائل مقاومة للتصيد للمسؤولين وللوصول عن بعد."
       },
       "nist": [
         "IA-2(1)",
@@ -155,11 +155,11 @@
       "level": "enhanced",
       "name": {
         "en": "Give vendors brokered, recorded sessions",
-        "ar": "امنح الموردين جلسات عبر الوسيط ومسجلة"
+        "ar": "امنح الموردين جلسات مسجلة تمر عبر الوسيط"
       },
       "detail": {
         "en": "Give third parties access to named systems only, through the broker, with approval per session, a time limit, and session recording.",
-        "ar": "امنح الجهات الخارجية الوصول إلى أنظمة محددة بالاسم فقط عبر الوسيط، مع موافقة على كل جلسة وحد زمني وتسجيل للجلسة."
+        "ar": "امنح الأطراف الخارجية الوصول إلى أنظمة محددة بالاسم فقط عبر الوسيط، مع موافقة على كل جلسة وحد زمني وتسجيل للجلسة."
       },
       "nist": [
         "MA-4",
@@ -201,8 +201,8 @@
         "ar": "انقل الهوية إلى داخل التطبيق"
       },
       "detail": {
-        "en": "Pass verified identity and context to the application so it can authorize each action, and keep authorization data in one place rather than copied into every application.",
-        "ar": "مرر الهوية الموثقة وسياق الطلب إلى التطبيق ليتحقق من تفويض كل إجراء، واحفظ بيانات التفويض في مكان واحد بدلا من نسخها في كل تطبيق."
+        "en": "Pass verified identity and context to the application so it can authorise each action, and keep authorisation data in one place rather than copied into every application.",
+        "ar": "مرر الهوية الموثقة وسياق الطلب إلى التطبيق ليتحقق من صلاحية كل إجراء، واحفظ بيانات الصلاحيات في مكان واحد بدلا من نسخها في كل تطبيق."
       },
       "nist": [
         "AC-3",
@@ -225,7 +225,7 @@
     },
     {
       "en": "What happens when the policy decision point is unavailable: which applications fail closed, and is there a controlled emergency path?",
-      "ar": "ماذا يحدث إذا تعذر الوصول إلى نقطة قرار السياسة، فأي التطبيقات تغلق بأمان، وهل يوجد مسار طوارئ مضبوط؟"
+      "ar": "ماذا يحدث إذا تعذر الوصول إلى نقطة قرار السياسة، وأي التطبيقات تغلق بأمان، وهل يوجد مسار طوارئ مضبوط؟"
     },
     {
       "en": "Which device states are allowed, and what can an unmanaged device reach?",
@@ -253,7 +253,7 @@
     },
     {
       "en": "Checking identity once at sign-in and trusting the session for days.",
-      "ar": "التحقق من الهوية مرة واحدة عند الدخول ثم الوثوق بالجلسة لأيام."
+      "ar": "التحقق من الهوية مرة واحدة عند الدخول ثم الوثوق بالجلسة أياما."
     },
     {
       "en": "Exempting executives, vendors, or the service desk from the policy because it is inconvenient.",
@@ -263,19 +263,19 @@
   "verify": [
     {
       "en": "From an unmanaged device and from the old VPN pool, try to reach an application directly, and confirm the attempt fails.",
-      "ar": "حاول الوصول إلى تطبيق مباشرة من جهاز غير مدار ومن نطاق عناوين الشبكة الافتراضية القديمة، وتأكد أن المحاولة تفشل."
+      "ar": "حاول الوصول إلى تطبيق مباشرة من جهاز غير مدار ومن نطاق عناوين الشبكة الافتراضية القديمة، وتأكد من أن المحاولة تفشل."
     },
     {
       "en": "Disable a user in the identity provider and confirm that open sessions end within the target time.",
-      "ar": "عطل مستخدما في مزود الهوية وتأكد أن جلساته القائمة تنتهي خلال الوقت المستهدف."
+      "ar": "عطل مستخدما في مزود الهوية وتأكد من أن جلساته القائمة تنتهي خلال الوقت المستهدف."
     },
     {
       "en": "Scan your external address space and confirm that no internal application answers on the internet.",
-      "ar": "افحص نطاق عناوينك الخارجية وتأكد أنه لا يستجيب أي تطبيق داخلي على الإنترنت."
+      "ar": "افحص نطاق عناوينك الخارجية وتأكد من أنه لا يستجيب أي تطبيق داخلي على الإنترنت."
     },
     {
       "en": "Sample the decision log and check that each entry names the user, device, application, decision, and reason.",
-      "ar": "خذ عينة من سجل القرارات وتحقق أن كل سجل يذكر المستخدم والجهاز والتطبيق والقرار وسببه."
+      "ar": "خذ عينة من سجل القرارات وتحقق من أن كل سجل فيها يذكر المستخدم والجهاز والتطبيق والقرار وسببه."
     }
   ],
   "attack": [

@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Build security into how software is made: agree requirements and threats at design time, check every change automatically for vulnerable code, dependencies, secrets, and misconfigured infrastructure, test running applications before release, and fix what is found within agreed times, following the NIST Secure Software Development Framework.",
-    "ar": "ادمج الأمن في طريقة صنع البرمجيات، فاتفق على المتطلبات والتهديدات عند التصميم، وافحص كل تغيير آليا بحثا عن الشيفرة الضعيفة والاعتماديات والأسرار والبنية التحتية المضبوطة بطريقة خاطئة، واختبر التطبيقات أثناء تشغيلها قبل الإطلاق، وأصلح ما يكتشف خلال مدد متفق عليها، وفق إطار NIST لتطوير البرمجيات الآمنة."
+    "ar": "ادمج الأمن في طريقة صنع البرمجيات، فاتفق على المتطلبات والتهديدات عند التصميم، وافحص كل تغيير آليا بحثا عن ثغرات الشيفرة والاعتماديات والأسرار المكشوفة وأخطاء إعداد البنية التحتية، واختبر التطبيقات أثناء تشغيلها قبل الإطلاق، وأصلح ما يكتشف خلال مدد متفق عليها، وفق إطار NIST لتطوير البرمجيات الآمنة."
   },
   "problem": {
     "en": "Security testing that happens once, just before go-live, finds problems when they are most expensive to fix, and teams learn to treat it as an obstacle. Meanwhile developers commit secrets, pull in vulnerable libraries, and write infrastructure code with open storage and broad permissions every day, and findings pile up in reports that nobody owns.",
-    "ar": "يكتشف اختبار الأمن الذي يجرى مرة واحدة قبيل الإطلاق المشكلات حين يكون إصلاحها في أعلى كلفة، فتعتاد الفرق أن تعامله كعقبة، بينما يضيف المطورون كل يوم أسرارا إلى الشيفرة، ويستخدمون مكتبات ضعيفة، ويكتبون شيفرة البنية التحتية بتخزين مكشوف وصلاحيات واسعة، فتتراكم الملاحظات في تقارير لا يملكها أحد."
+    "ar": "يكتشف اختبار الأمن الذي يجرى مرة واحدة قبيل الإطلاق المشكلات حين يكون إصلاحها في أعلى كلفة، فتعتاد الفرق أن تراه عقبة، بينما يضيف المطورون كل يوم أسرارا إلى الشيفرة، ويستخدمون مكتبات فيها ثغرات، ويكتبون شيفرة البنية التحتية بتخزين مكشوف وصلاحيات واسعة، فتتراكم الملاحظات في تقارير لا يملكها أحد."
   },
   "useWhen": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "en": "Block merges only on findings that matter, such as leaked secrets, critical vulnerabilities, and exploitable dependencies, and send the rest to the backlog with fix times by severity. Test running applications with dynamic scans and targeted penetration tests before major releases, train developers on the weaknesses you actually find, and give each team a security champion who knows when to ask for help.",
-      "ar": "امنع الدمج فقط عند الملاحظات المهمة مثل الأسرار المسربة والثغرات الحرجة والاعتماديات القابلة للاستغلال، وأرسل البقية إلى قائمة العمل مع مدد إصلاح حسب الخطورة، ثم اختبر التطبيقات أثناء تشغيلها بالفحص الديناميكي واختبارات الاختراق الموجهة قبل الإصدارات الرئيسية، ودرب المطورين على أنواع الضعف التي تكتشفها فعلا، وامنح كل فريق ممثلا للأمن يعرف متى يطلب المساعدة."
+      "ar": "امنع الدمج فقط عند الملاحظات المهمة مثل الأسرار المسربة والثغرات الحرجة والاعتماديات القابلة للاستغلال، وأرسل البقية إلى قائمة العمل مع مدد إصلاح بحسب الخطورة، ثم اختبر التطبيقات أثناء تشغيلها بالفحص الديناميكي واختبارات الاختراق الموجهة قبل الإصدارات الرئيسية، ودرب المطورين على أنواع الضعف التي تكتشفها فعلا، وامنح كل فريق ممثلا للأمن يعرف متى يطلب المساعدة."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Block commits that contain secrets, scan existing repositories, and rotate any secret that was ever exposed.",
-        "ar": "امنع الإيداعات التي تحوي أسرارا، وافحص المستودعات الحالية، وغير كل سر سبق أن انكشف."
+        "ar": "امنع الإيداعات التي تحوي أسرارا، وافحص المستودعات الحالية، واستبدل كل سر سبق أن انكشف."
       },
       "nist": [
         "IA-5",
@@ -157,7 +157,7 @@
       },
       "detail": {
         "en": "Rate application vulnerabilities by severity, set fix times for each level, and track them to closure.",
-        "ar": "صنف ثغرات التطبيقات حسب الخطورة، وحدد مدد الإصلاح لكل مستوى، وتابعها حتى إغلاقها."
+        "ar": "صنف ثغرات التطبيقات بحسب الخطورة، وحدد مدد الإصلاح لكل مستوى، وتابعها حتى إغلاقها."
       },
       "nist": [
         "SI-2",
@@ -252,7 +252,7 @@
     },
     {
       "en": "Secrets removed from the code but never rotated.",
-      "ar": "أسرار تحذف من الشيفرة لكنها لا تغير أبدا."
+      "ar": "أسرار تحذف من الشيفرة لكنها لا تستبدل أبدا."
     }
   ],
   "verify": [
@@ -262,7 +262,7 @@
     },
     {
       "en": "Add a dependency with a known critical vulnerability, and confirm that the pull request is blocked.",
-      "ar": "أضف اعتمادية بها ثغرة حرجة معروفة، وتأكد من منع طلب الدمج."
+      "ar": "أضف اعتمادية فيها ثغرة حرجة معروفة، وتأكد من منع طلب الدمج."
     },
     {
       "en": "Compare the findings of the last penetration test with the pipeline results, and add checks for what the pipeline missed.",

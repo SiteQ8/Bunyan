@@ -25,17 +25,17 @@
     },
     {
       "en": "Your services must stay available during denial of service attacks.",
-      "ar": "يجب أن تبقى خدماتك متاحة أثناء هجمات تعطيل الخدمة."
+      "ar": "يجب أن تبقى خدماتك متاحة أثناء هجمات حجب الخدمة."
     }
   ],
   "design": [
     {
       "en": "Inbound, place a content delivery and DDoS protection layer in front, then a web application firewall and reverse proxy that terminate TLS and normalise requests, and only then the application, which accepts traffic from the edge alone. Keep the origin's addresses private so that the edge cannot be bypassed.",
-      "ar": "ضع في الاتجاه الوارد طبقة لتوزيع المحتوى والحماية من هجمات تعطيل الخدمة في المقدمة، يليها جدار الحماية لتطبيقات الويب ووكيل عكسي ينهيان اتصال TLS ويوحدان صيغة الطلبات، ثم يأتي التطبيق الذي لا يقبل الحركة إلا من الحافة، واحرص على إخفاء عناوين الخادم الأصلي حتى لا يمكن تجاوز الحافة."
+      "ar": "ضع في الاتجاه الوارد طبقة لتوزيع المحتوى والحماية من هجمات حجب الخدمة في المقدمة، يليها جدار الحماية لتطبيقات الويب وخادم وسيط عكسي ينهيان اتصال TLS ويوحدان صيغة الطلبات، ثم يأتي التطبيق الذي لا يقبل الحركة إلا من الحافة، واحرص على إخفاء عناوين الخادم الأصلي حتى لا يمكن تجاوز الحافة."
     },
     {
       "en": "Outbound, deny direct internet access from servers, and send what is needed through an egress proxy or firewall with an allow list of destinations, DNS filtering, and logging. User traffic goes through a secure web gateway, whether users are in the office or remote.",
-      "ar": "امنع في الاتجاه الصادر الوصول المباشر من الخوادم إلى الإنترنت، ومرر ما تحتاج إليه عبر وكيل أو جدار حماية للحركة الصادرة يعمل بقائمة وجهات مسموح بها مع ترشيح أسماء النطاقات والتسجيل، بينما تمر حركة المستخدمين عبر بوابة ويب آمنة سواء كانوا في المكتب أو خارجه."
+      "ar": "امنع في الاتجاه الصادر الوصول المباشر من الخوادم إلى الإنترنت، ومرر ما تحتاج إليه عبر خادم وسيط أو جدار حماية للحركة الصادرة يعمل بقائمة وجهات مسموح بها مع ترشيح أسماء النطاقات والتسجيل، بينما تمر حركة المستخدمين عبر بوابة ويب آمنة سواء كانوا في المكتب أم خارجه."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Publish internet-facing applications only through the web application firewall and reverse proxy, and restrict origins to accept traffic from the edge alone.",
-        "ar": "لا تنشر التطبيقات المكشوفة على الإنترنت إلا عبر جدار الحماية لتطبيقات الويب والوكيل العكسي، واقصر الخوادم الأصلية على قبول الحركة من الحافة وحدها."
+        "ar": "لا تنشر التطبيقات المكشوفة على الإنترنت إلا عبر جدار الحماية لتطبيقات الويب والخادم الوسيط العكسي، واقصر الخوادم الأصلية على قبول الحركة من الحافة وحدها."
       },
       "nist": [
         "SC-7"
@@ -69,7 +69,7 @@
       },
       "detail": {
         "en": "Block servers from reaching the internet directly, and allow required destinations through an egress proxy with an allow list.",
-        "ar": "امنع الخوادم من الوصول إلى الإنترنت مباشرة، واسمح بالوجهات المطلوبة عبر وكيل للحركة الصادرة يعمل بقائمة سماح."
+        "ar": "امنع الخوادم من الوصول إلى الإنترنت مباشرة، واسمح بالوجهات المطلوبة عبر خادم وسيط للحركة الصادرة يعمل بقائمة سماح."
       },
       "nist": [
         "SC-7",
@@ -112,11 +112,11 @@
       "level": "enhanced",
       "name": {
         "en": "Absorb denial of service",
-        "ar": "امتص هجمات تعطيل الخدمة"
+        "ar": "امتص هجمات حجب الخدمة"
       },
       "detail": {
         "en": "Use a provider-grade DDoS protection service sized for your peak traffic, with per-client rate limits at the edge.",
-        "ar": "استخدم خدمة حماية من هجمات تعطيل الخدمة الموزعة بمستوى مزودي الخدمة تتسع لذروة حركتك، مع حدود للمعدل لكل عميل عند الحافة."
+        "ar": "استخدم حماية من هجمات حجب الخدمة الموزعة لدى مزود كبير السعة تكفي لذروة حركتك، مع حد لمعدل الطلبات لكل عميل عند الحافة."
       },
       "nist": [
         "SC-5"
@@ -199,7 +199,7 @@
       },
       "detail": {
         "en": "Inspect encrypted outbound traffic from servers and high-risk users where law and policy allow, and exempt categories such as banking and health for privacy.",
-        "ar": "افحص الحركة الصادرة المشفرة من الخوادم ومن المستخدمين عاليي المخاطر حيث يسمح القانون والسياسة، واستثن فئات مثل المصارف والصحة حفاظا على الخصوصية."
+        "ar": "افحص الحركة الصادرة المشفرة من الخوادم ومن المستخدمين ذوي المخاطر العالية حيث يسمح القانون والسياسة، واستثن فئات مثل المصارف والصحة حفاظا على الخصوصية."
       },
       "nist": [
         "SI-4(4)",
@@ -228,15 +228,15 @@
   "tradeoffs": [
     {
       "en": "A cloud edge sees decrypted traffic, which raises data residency and privacy questions for regulated data.",
-      "ar": "ترى الحافة السحابية الحركة بعد فك تشفيرها، فتثير أسئلة حول توطين البيانات وخصوصيتها في حالة البيانات الخاضعة للتنظيم."
+      "ar": "ترى الحافة السحابية الحركة بعد فك تشفيرها، فتثير أسئلة حول توطين البيانات وخصوصيتها إذا كانت البيانات خاضعة للتنظيم."
     },
     {
       "en": "Egress allow lists break software updates and integrations until they are complete, so start in monitoring mode.",
-      "ar": "تعطل قوائم الوجهات المسموح بها تحديثات البرامج والتكاملات حتى تكتمل، لذلك ابدأ بوضع المراقبة."
+      "ar": "قد تعطل قوائم الوجهات المسموح بها تحديثات البرامج والتكاملات إلى أن تكتمل القوائم، لذلك ابدأ بوضع المراقبة."
     },
     {
       "en": "A web application firewall reduces risk but does not fix vulnerable code, and aggressive rules block real customers.",
-      "ar": "يقلل جدار الحماية لتطبيقات الويب المخاطر لكنه لا يصلح الشيفرة الضعيفة، كما أن القواعد المتشددة تحجب عملاء حقيقيين."
+      "ar": "يقلل جدار الحماية لتطبيقات الويب المخاطر لكنه لا يصلح ثغرات الشيفرة، كما أن القواعد المتشددة تحجب عملاء حقيقيين."
     }
   ],
   "antipatterns": [
@@ -250,21 +250,21 @@
     },
     {
       "en": "A web application firewall left in monitoring mode for years.",
-      "ar": "ترك جدار الحماية لتطبيقات الويب في وضع المراقبة لسنوات."
+      "ar": "ترك جدار الحماية لتطبيقات الويب في وضع المراقبة سنوات عدة."
     }
   ],
   "verify": [
     {
       "en": "Send requests directly to the origin's address, and confirm they are refused.",
-      "ar": "أرسل طلبات مباشرة إلى عنوان الخادم الأصلي، وتأكد أنها ترفض."
+      "ar": "أرسل طلبات مباشرة إلى عنوان الخادم الأصلي، وتأكد من أنها ترفض."
     },
     {
       "en": "From a server, try to reach an address that is not on the allow list, and confirm it is blocked and logged.",
-      "ar": "حاول من أحد الخوادم الوصول إلى عنوان غير موجود في قائمة السماح، وتأكد أنه يمنع ويسجل."
+      "ar": "حاول من أحد الخوادم الوصول إلى عنوان غير موجود في قائمة السماح، وتأكد من أنه يمنع ويسجل."
     },
     {
       "en": "Resolve a known malicious test domain, and confirm protective DNS blocks it.",
-      "ar": "استعلم عن نطاق اختبار معروف بأنه ضار، وتأكد أن خدمة DNS الوقائية تحجبه."
+      "ar": "استعلم عن نطاق اختبار معروف بأنه ضار، وتأكد من أن خدمة DNS الوقائية تحجبه."
     }
   ],
   "attack": [
@@ -293,7 +293,7 @@
     {
       "title": {
         "en": "UK NCSC, denial of service guidance",
-        "ar": "إرشادات هجمات تعطيل الخدمة من المركز الوطني للأمن السيبراني في المملكة المتحدة"
+        "ar": "إرشادات هجمات حجب الخدمة من المركز الوطني للأمن السيبراني في المملكة المتحدة"
       },
       "url": "https://www.ncsc.gov.uk/collection/denial-service-dos-guidance-collection"
     },

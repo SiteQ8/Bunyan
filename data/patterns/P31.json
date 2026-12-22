@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Most intrusions end in the directory: attackers who get a foothold harvest service account tickets, replicate password hashes from domain controllers, add themselves to privileged groups, or forge tokens that the cloud identity provider accepts. Endpoint and network tools see little of this, because the activity uses valid protocols and valid accounts, and teams discover it only when the ransomware runs. Recovery then means rebuilding trust in every identity at once.",
-    "ar": "ينتهي معظم الاختراقات في الدليل، إذ يجمع المهاجمون الذين يحصلون على موطئ قدم تذاكر حسابات الخدمة، وينسخون قيم تجزئة كلمات المرور من وحدات التحكم بالنطاق، ويضيفون أنفسهم إلى المجموعات ذات الصلاحيات الحساسة، أو يزورون رموزا يقبلها مزود الهوية السحابي، بينما لا ترى أدوات نقاط النهاية والشبكة من ذلك إلا القليل لأنه يستخدم بروتوكولات وحسابات صالحة، فلا تكتشفه الفرق إلا حين تعمل برامج الفدية، ثم يعني التعافي إعادة بناء الثقة في كل هوية دفعة واحدة."
+    "ar": "ينتهي معظم الاختراقات في الدليل، إذ يجمع المهاجمون الذين يحصلون على موطئ قدم تذاكر حسابات الخدمة، وينسخون قيم تجزئة كلمات المرور من وحدات التحكم بالنطاق، ويضيفون أنفسهم إلى المجموعات ذات الصلاحيات الحساسة، أو يزورون رموزا يقبلها مزود الهوية السحابي، بينما لا ترى أدوات نقاط النهاية والشبكة من ذلك إلا القليل لأنه يستخدم بروتوكولات وحسابات صالحة، فلا تكتشفه الفرق إلا حين تعمل برمجيات الفدية، ثم يعني التعافي إعادة بناء الثقة في كل هوية دفعة واحدة."
   },
   "useWhen": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "en": "Ransomware or a compromise of the directory is among your top risks.",
-      "ar": "تقع برامج الفدية أو اختراق الدليل ضمن أعلى المخاطر لديك."
+      "ar": "تقع برمجيات الفدية أو اختراق الدليل ضمن أعلى المخاطر لديك."
     }
   ],
   "design": [
@@ -91,7 +91,7 @@
       },
       "detail": {
         "en": "Collect directory, ticket, replication, group change, and sign-in events, and send them to the SIEM.",
-        "ar": "اجمع أحداث الدليل والتذاكر والنسخ وتغييرات المجموعات وعمليات الدخول، وأرسلها إلى نظام إدارة السجلات."
+        "ar": "اجمع أحداث الدليل والتذاكر والنسخ المتماثل وتغييرات المجموعات وعمليات الدخول، وأرسلها إلى نظام إدارة السجلات."
       },
       "nist": [
         "AU-2",
@@ -241,7 +241,7 @@
   "antipatterns": [
     {
       "en": "Service accounts with old passwords that never expire and rights as domain administrators.",
-      "ar": "حسابات خدمة بكلمات مرور قديمة لا تنتهي وصلاحيات مسؤولي النطاق."
+      "ar": "حسابات خدمة كلمات مرورها قديمة لا تنتهي ولها صلاحيات مسؤولي النطاق."
     },
     {
       "en": "Directory events collected with no detections written for them.",
@@ -288,8 +288,8 @@
     },
     {
       "title": {
-        "en": "MITRE D3FEND",
-        "ar": "إطار MITRE D3FEND لأساليب الدفاع"
+        "en": "MITRE D3FEND, a knowledge graph of defensive techniques",
+        "ar": "إطار MITRE D3FEND للأساليب الدفاعية"
       },
       "url": "https://d3fend.mitre.org/"
     },

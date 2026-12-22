@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Agents do not only answer questions: they read mail and documents, call APIs, run code, and change records. Any text they read, such as an email, a web page, or a document in a shared drive, can carry instructions that the model follows, and agents are often connected with broad service credentials that let one injected instruction move money, leak data, or delete records. Tools and servers added through protocols such as MCP bring their own code and permissions, often without review.",
-    "ar": "لا يكتفي الوكلاء بالإجابة عن الأسئلة، بل يقرؤون البريد والمستندات، ويستدعون الواجهات البرمجية، ويشغلون الشيفرة، ويعدلون السجلات، وقد يحمل أي نص يقرؤونه مثل رسالة بريد أو صفحة ويب أو مستند في مجلد مشترك تعليمات ينفذها النموذج، كما يربط الوكلاء في الغالب ببيانات دخول خدمية واسعة تسمح لتعليمة واحدة مدسوسة بتحويل أموال أو تسريب بيانات أو حذف سجلات، بينما تجلب الأدوات والخوادم المضافة عبر بروتوكولات مثل MCP شيفرتها وصلاحياتها الخاصة، وكثيرا ما يحدث ذلك دون مراجعة."
+    "ar": "لا يكتفي الوكلاء بالإجابة عن الأسئلة، بل يقرؤون البريد والمستندات، ويستدعون الواجهات البرمجية، ويشغلون الشيفرة، ويعدلون السجلات، وقد يحمل أي نص يقرؤونه مثل رسالة بريد أو صفحة ويب أو مستند في مجلد مشترك تعليمات ينفذها النموذج، كما يربط الوكلاء في الغالب ببيانات دخول خدمية واسعة الصلاحيات تسمح لتعليمة واحدة مدسوسة بتحويل أموال أو تسريب بيانات أو حذف سجلات، بينما تجلب الأدوات والخوادم المضافة عبر بروتوكولات مثل MCP شيفرتها وصلاحياتها الخاصة، وكثيرا ما يحدث ذلك دون مراجعة."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Put a tool gateway between agents and everything they can touch. Each call carries the identity of the user the agent serves, with a scoped, short-lived token, never a broad service account, and the gateway checks the call against policy: which tools this agent may use, on which data, and with what limits on amount and rate. Keep tools narrow, such as reading one record or drafting one reply, rather than general ones such as running any query or sending any email.",
-      "ar": "ضع بوابة للأدوات بين الوكلاء وكل ما يمكنهم الوصول إليه، فيحمل كل استدعاء هوية المستخدم الذي يخدمه الوكيل برمز محدود النطاق قصير العمر لا بحساب خدمي واسع، وتعرض البوابة الاستدعاء على السياسة، أي الأدوات المسموحة لهذا الوكيل، وعلى أي بيانات، وبأي حدود للكمية والمعدل، ثم اجعل الأدوات ضيقة مثل قراءة سجل واحد أو صياغة رد واحد، بدلا من أدوات عامة مثل تشغيل أي استعلام أو إرسال أي بريد."
+      "ar": "ضع بوابة للأدوات بين الوكلاء وكل ما يمكنهم الوصول إليه، فيحمل كل استدعاء هوية المستخدم الذي يخدمه الوكيل برمز محدود النطاق قصير العمر لا بحساب خدمي واسع، وتعرض البوابة الاستدعاء على السياسة، أي الأدوات المسموح بها لهذا الوكيل، وعلى أي بيانات، وبأي حدود للكمية وعدد الطلبات، ثم اجعل الأدوات ضيقة مثل قراءة سجل واحد أو صياغة رد واحد، بدلا من أدوات عامة مثل تشغيل أي استعلام أو إرسال أي بريد."
     },
     {
       "en": "Treat everything the agent reads as untrusted input, and never let it grant new authority: text in a document cannot approve a payment. Require a person to approve actions that are irreversible or of high value, showing exactly what will happen, validate tool outputs before they reach other systems, approve and pin every tool and MCP server like any other software dependency, and log each prompt, tool call, and result so that incidents can be traced.",
-      "ar": "عامل كل ما يقرؤه الوكيل كمدخلات غير موثوقة، ولا تسمح له أبدا بمنح صلاحيات جديدة، فالنص الوارد في مستند لا يعتمد دفعة، ثم اشترط موافقة شخص على الإجراءات التي لا يمكن التراجع عنها أو عالية القيمة مع عرض ما سيحدث بالضبط، وتحقق من مخرجات الأدوات قبل وصولها إلى أنظمة أخرى، واعتمد كل أداة وكل خادم MCP وثبت إصداره كأي اعتمادية برمجية أخرى، وسجل كل تعليمة واستدعاء ونتيجة حتى يمكن تتبع الحوادث."
+      "ar": "عامل كل ما يقرؤه الوكيل معاملة المدخلات غير الموثوقة، ولا تسمح له أبدا بمنح صلاحيات جديدة، فالنص الوارد في مستند لا يعتمد دفعة، ثم اشترط موافقة شخص على الإجراءات التي لا يمكن التراجع عنها أو عالية القيمة مع عرض ما سيحدث بالضبط، وتحقق من مخرجات الأدوات قبل وصولها إلى أنظمة أخرى، واعتمد كل أداة وكل خادم MCP وثبت إصداره كأي اعتمادية برمجية أخرى، وسجل كل تعليمة واستدعاء ونتيجة حتى يمكن تتبع الحوادث."
     }
   ],
   "controls": [
@@ -109,7 +109,7 @@
       },
       "detail": {
         "en": "Route tool calls through a gateway that enforces which tools, data, amounts, and rates each agent may use.",
-        "ar": "مرر استدعاءات الأدوات عبر بوابة تفرض الأدوات والبيانات والمبالغ والمعدلات المسموحة لكل وكيل."
+        "ar": "مرر استدعاءات الأدوات عبر بوابة تفرض الأدوات والبيانات والمبالغ وعدد الطلبات المسموح بها لكل وكيل."
       },
       "nist": [
         "AC-24",
@@ -190,7 +190,7 @@
       },
       "detail": {
         "en": "Test agents with indirect prompt injection through documents, mail, and web pages before release and after each change of tools.",
-        "ar": "اختبر الوكلاء بحقن الأوامر غير المباشر عبر المستندات والبريد وصفحات الويب قبل الإطلاق وبعد كل تغيير في الأدوات."
+        "ar": "اختبر الوكلاء بحقن الأوامر غير المباشر في المستندات والبريد وصفحات الويب قبل الإطلاق وبعد كل تغيير في الأدوات."
       },
       "nist": [
         "CA-8",
@@ -229,7 +229,7 @@
     },
     {
       "en": "Full logs of prompts and results hold sensitive data, so the logs need the same protection as the data.",
-      "ar": "تحتفظ السجلات الكاملة للتعليمات والنتائج ببيانات حساسة، لذا تحتاج السجلات إلى الحماية نفسها التي تحتاج إليها البيانات."
+      "ar": "تحتفظ السجلات الكاملة للتعليمات والنتائج ببيانات حساسة، لذا تحتاج إلى الحماية نفسها التي تحتاج إليها تلك البيانات."
     }
   ],
   "antipatterns": [
@@ -276,8 +276,8 @@
   "references": [
     {
       "title": {
-        "en": "OWASP Top 10 for LLM Applications",
-        "ar": "قائمة OWASP Top 10 لتطبيقات النماذج اللغوية الكبيرة"
+        "en": "OWASP Top 10 for LLM Applications 2025",
+        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات النماذج اللغوية الكبيرة لعام 2025"
       },
       "url": "https://genai.owasp.org/llm-top-10/"
     },

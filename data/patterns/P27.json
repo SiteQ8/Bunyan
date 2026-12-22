@@ -25,13 +25,13 @@
     },
     {
       "en": "Fraud through malware or cloned apps already reaches your customers or your sector.",
-      "ar": "يصل الاحتيال عبر البرمجيات الضارة أو التطبيقات المستنسخة إلى عملائك أو قطاعك بالفعل."
+      "ar": "يصل الاحتيال بالبرمجيات الضارة أو التطبيقات المستنسخة إلى عملائك أو قطاعك بالفعل."
     }
   ],
   "design": [
     {
-      "en": "Keep secrets and decisions on the server: the app holds no shared API keys, every request carries a short-lived token bound to the device, and the backend enforces authorization and limits as if the app did not exist. Use platform attestation, such as Play Integrity and App Attest, so that the backend can tell your genuine app on a genuine device from a script or a modified copy, and step up or refuse when it cannot.",
-      "ar": "أبق الأسرار والقرارات في الخوادم، فلا يحمل التطبيق مفاتيح مشتركة للواجهات البرمجية، ويحمل كل طلب رمزا قصير العمر مرتبطا بالجهاز، وتفرض الخوادم التفويض والحدود كأن التطبيق غير موجود، ثم استخدم إثبات سلامة المنصة مثل Play Integrity وApp Attest حتى تميز الخوادم تطبيقك الأصلي على جهاز سليم من نص برمجي أو نسخة معدلة، فتطلب إثباتا أقوى أو ترفض حين يتعذر ذلك."
+      "en": "Keep secrets and decisions on the server: the app holds no shared API keys, every request carries a short-lived token bound to the device, and the backend enforces authorisation and limits as if the app did not exist. Use platform attestation, such as Play Integrity and App Attest, so that the backend can tell your genuine app on a genuine device from a script or a modified copy, and step up or refuse when it cannot.",
+      "ar": "أبق الأسرار والقرارات في الخوادم، فلا يحمل التطبيق مفاتيح مشتركة للواجهات البرمجية، ويحمل كل طلب رمزا قصير العمر مرتبطا بالجهاز، وتتحقق الخوادم من الصلاحيات والحدود كأن التطبيق غير موجود، ثم استخدم إثبات سلامة المنصة مثل Play Integrity وApp Attest حتى تميز الخوادم تطبيقك الأصلي على جهاز سليم من نص برمجي أو نسخة معدلة، فتطلب إثباتا أقوى أو ترفض حين يتعذر ذلك."
     },
     {
       "en": "Protect what the app keeps and sends: store tokens and keys in the platform keystore, keep sensitive data out of shared storage, logs, and screenshots, and use TLS with strict validation. Harden the app itself with obfuscation, tamper and hooking detection, and runtime protection for sensitive flows, test it against the OWASP MASVS before each major release, and watch the stores for clones that impersonate your brand.",
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Ship no shared API keys or credentials in the app, and issue short-lived tokens per user and per device instead.",
-        "ar": "لا تضمن التطبيق مفاتيح أو بيانات دخول مشتركة للواجهات البرمجية، وأصدر بدلا منها رموزا قصيرة العمر لكل مستخدم ولكل جهاز."
+        "ar": "لا تضع في التطبيق مفاتيح أو بيانات دخول مشتركة للواجهات البرمجية، وأصدر بدلا منها رموزا قصيرة العمر لكل مستخدم ولكل جهاز."
       },
       "nist": [
         "IA-5",
@@ -86,8 +86,8 @@
         "ar": "افرض كل القواعد في الخوادم"
       },
       "detail": {
-        "en": "Let the backend enforce authorization, limits, and business rules, whatever the app claims.",
-        "ar": "اجعل الخوادم تفرض التفويض والحدود وقواعد العمل مهما ادعى التطبيق."
+        "en": "Let the backend enforce authorisation, limits, and business rules, whatever the app claims.",
+        "ar": "اجعل الخوادم تتحقق من الصلاحيات والحدود وقواعد العمل مهما ادعى التطبيق."
       },
       "nist": [
         "AC-3",
@@ -282,7 +282,7 @@
     {
       "title": {
         "en": "OWASP Mobile Top 10",
-        "ar": "قائمة OWASP Mobile Top 10 لمخاطر تطبيقات الهاتف"
+        "ar": "قائمة OWASP لأهم 10 مخاطر في تطبيقات الهاتف"
       },
       "url": "https://owasp.org/www-project-mobile-top-10/"
     },

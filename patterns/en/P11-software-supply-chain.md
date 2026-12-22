@@ -4,11 +4,11 @@
 
 # P11 Trusted software supply chain
 
-> Treat the build system as production: protect source code and pipelines, build in isolated and repeatable steps, sign what you build, record what went into it, and deploy only artifacts whose origin you can verify.
+> Treat the build system as production: protect source code and pipelines, build in isolated and repeatable steps, sign what you build, record what went into it, and deploy only artefacts whose origin you can verify.
 
 | Domain | Related patterns |
 | --- | --- |
-| Application | [P08 Secrets, keys, and workload identity](P08-secrets-keys-workload-identity.md), [P16 Container platform guardrails](P16-container-platform-guardrails.md), [P07 API gateway and object level authorization](P07-api-security.md), [P28 Secure development lifecycle](P28-secure-development.md) |
+| Application | [P08 Secrets, keys, and workload identity](P08-secrets-keys-workload-identity.md), [P16 Container platform guardrails](P16-container-platform-guardrails.md), [P07 API gateway and object-level authorisation](P07-api-security.md), [P28 Secure development lifecycle](P28-secure-development.md) |
 
 ## The problem
 
@@ -24,16 +24,16 @@ Attackers increasingly compromise software before it reaches you, through poison
 
 Protect the source by requiring review and branch protection on main branches, signing commits in sensitive repositories, and scanning every change for secrets and vulnerable dependencies. Build on short-lived, isolated runners from pinned dependencies and base images, and give pipelines short-lived, narrowly scoped credentials obtained through workload identity rather than stored secrets.
 
-Sign each artifact, generate a software bill of materials and build provenance for it, and store them together. At deployment, admit only artifacts that your pipeline signed and that meet policy, and keep the bills of materials so that when the next critical library vulnerability is announced you can find every affected system in minutes.
+Sign each artefact, generate a software bill of materials and build provenance for it, and store them together. At deployment, admit only artefacts that your pipeline signed and that meet policy, and keep the bills of materials so that when the next critical library vulnerability is announced you can find every affected system in minutes.
 
 ```mermaid
 flowchart LR
-  DEV["Developer"] -- "reviewed change" --> REPO["Repository<br/>branch protection, secret scanning"]
+  DEV["Developer"] -- "reviewed change" --> REPO["Repository<br/>branch protection,<br/>secret scanning"]
   REPO --> CI["Short-lived build runner<br/>pinned dependencies"]
   DEPS["Package proxy<br/>vetted packages"] --> CI
-  CI --> ART["Signed artifact<br/>bill of materials and provenance"]
-  ART --> REG["Artifact registry"]
-  REG --> ADM["Deployment policy<br/>verify signature and provenance"]
+  CI --> ART["Signed artefact<br/>bill of materials<br/>and provenance"]
+  ART --> REG["Artefact registry"]
+  REG --> ADM["Deployment policy<br/>verify signature<br/>and provenance"]
   ADM --> PROD["Production"]
 ```
 
@@ -45,21 +45,21 @@ flowchart LR
   `NIST CM-3` `NIST SA-10` `CIS 16.1` `ISO A.8.4` `ISO A.8.32`
 - **Scan dependencies and secrets on every change:** Run dependency vulnerability scanning and secret scanning in the pipeline, and block merges on critical findings.
   `NIST RA-5` `NIST SA-11` `CIS 16.4` `CIS 16.5` `CIS 16.12` `ISO A.8.8` `ISO A.8.28`
-- **Keep an inventory of third-party components:** Generate a software bill of materials for every build, and keep it with the artifact.
+- **Keep an inventory of third-party components:** Generate a software bill of materials for every build, and keep it with the artefact.
   `NIST CM-8` `NIST SR-4` `CIS 16.4` `CIS 2.1` `ISO A.5.21`
 
 ### Enhanced
 
 - **Harden the pipeline:** Use short-lived runners, pin actions and base images to digests, give jobs least-privilege tokens, and separate build permissions from deploy permissions.
   `NIST SA-15` `NIST AC-6` `ISO A.8.25`
-- **Sign artifacts and record provenance:** Sign every release artifact and container image, and produce build provenance that describes how it was built and from what.
+- **Sign artefacts and record provenance:** Sign every release artefact and container image, and produce build provenance that describes how it was built and from what.
   `NIST SI-7` `NIST SR-4` `NIST CM-14` `ISO A.5.21`
 - **Use a vetted package source:** Pull dependencies through an internal proxy or registry that blocks known malicious packages and admits newly published versions only after a waiting period.
   `NIST SR-3` `NIST SR-11` `CIS 16.5` `ISO A.5.21`
 
 ### Advanced
 
-- **Verify at deployment:** Admit to production only signed artifacts with valid provenance from your own pipeline, enforced by the deployment platform.
+- **Verify at deployment:** Admit to production only signed artefacts with valid provenance from your own pipeline, enforced by the deployment platform.
   `NIST CM-14` `NIST SI-7` `CIS 2.5` `ISO A.8.19`
 - **Reach a higher SLSA build level:** Move builds to a hosted, isolated build platform that generates provenance a build cannot forge, and track your SLSA level for each product.
   `NIST SA-15` `NIST SR-4` `ISO A.8.25`
@@ -68,7 +68,7 @@ flowchart LR
 
 - Which pipelines can deploy to production, and with what credentials?
 - What is the policy for adding new dependencies and for fixing vulnerable ones?
-- Where are signatures verified, and what happens to unsigned artifacts?
+- Where are signatures verified, and what happens to unsigned artefacts?
 
 ## Trade-offs
 
@@ -99,6 +99,6 @@ flowchart LR
 ## References
 
 - [SLSA, supply-chain levels for software artifacts](https://slsa.dev/)
-- [NIST SP 800-218, Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
+- [NIST SP 800-218, Secure Software Development Framework (SSDF)](https://csrc.nist.gov/pubs/sp/800/218/final)
 - [CycloneDX, bill of materials standard](https://cyclonedx.org/)
 - [OpenSSF Scorecard](https://securityscorecards.dev/)

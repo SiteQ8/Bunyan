@@ -5,11 +5,11 @@
   "title": { "en": "Segmentation and micro-segmentation", "ar": "تجزئة الشبكة والتجزئة الدقيقة" },
   "summary": {
     "en": "Divide the environment into zones by function and trust, allow only the flows each zone needs, and deny everything else between them, so that one compromised system does not open the way to the rest.",
-    "ar": "قسم البيئة إلى مناطق بحسب الوظيفة ومستوى الثقة، واسمح فقط بالتدفقات التي تحتاج إليها كل منطقة، وامنع كل ما عداها بينها، حتى لا يفتح نظام واحد مخترق الطريق إلى بقية الأنظمة."
+    "ar": "قسم البيئة إلى مناطق بحسب الوظيفة ومستوى الثقة، واسمح بينها بالتدفقات التي تحتاج إليها كل منطقة فقط، وامنع كل ما عداها، حتى لا يفتح نظام واحد مخترق الطريق إلى بقية الأنظمة."
   },
   "problem": {
     "en": "In a flat network every system can talk to every other system, so ransomware and intruders move from the first foothold to the most valuable assets with ordinary tools. The blast radius of any compromise is the whole network.",
-    "ar": "يستطيع كل نظام في الشبكة المسطحة أن يتصل بأي نظام آخر، فينتقل برنامج الفدية والمتسللون من موطئ القدم الأول إلى أثمن الأصول بأدوات عادية، ويصبح نطاق الضرر لأي اختراق هو الشبكة كلها."
+    "ar": "يستطيع كل نظام في الشبكة المسطحة أن يتصل بأي نظام آخر، فتنتقل برمجية الفدية والمتسللون من موطئ القدم الأول إلى أثمن الأصول بأدوات عادية، ويصبح نطاق الضرر لأي اختراق هو الشبكة كلها."
   },
   "useWhen": [
     { "en": "Servers, user devices, and management interfaces share networks.", "ar": "تشترك الخوادم وأجهزة المستخدمين وواجهات الإدارة في الشبكات نفسها." },
@@ -23,7 +23,7 @@
     },
     {
       "en": "Micro-segmentation takes the same idea down to the workload. Host firewalls or network policies that follow each workload's identity allow only the connections that workload needs, which contains lateral movement even inside a zone. Start with the most valuable zones, and learn what normal looks like from flow logs before you enforce.",
-      "ar": "تطبق التجزئة الدقيقة الفكرة نفسها على مستوى كل حمل عمل، إذ تسمح جدران الحماية على الخوادم أو سياسات الشبكة المرتبطة بهوية كل حمل عمل بالاتصالات التي يحتاج إليها فقط، فتحتوى الحركة الجانبية حتى داخل المنطقة الواحدة، وابدأ بالمناطق الأعلى قيمة واستعن بسجلات التدفق لمعرفة السلوك الطبيعي قبل تفعيل المنع."
+      "ar": "تطبق التجزئة الدقيقة الفكرة نفسها على كل حمل عمل وحده، إذ تسمح جدران الحماية على الخوادم أو سياسات الشبكة المرتبطة بهوية كل حمل عمل بالاتصالات التي يحتاج إليها فقط، فتحتوى الحركة الجانبية حتى داخل المنطقة الواحدة، وابدأ بالمناطق الأعلى قيمة واستعن بسجلات التدفق لمعرفة السلوك الطبيعي قبل تفعيل المنع."
     }
   ],
   "controls": [
@@ -36,19 +36,19 @@
     {
       "level": "foundation",
       "name": { "en": "Deny by default between zones", "ar": "اجعل المنع هو الأصل بين المناطق" },
-      "detail": { "en": "Filter traffic between zones on an allow list of named flows, and deny and log everything else.", "ar": "صف الحركة بين المناطق وفق قائمة سماح بالتدفقات المسماة، وامنع كل ما عداها وسجله." },
+      "detail": { "en": "Filter traffic between zones on an allow list of named flows, and deny and log everything else.", "ar": "رشح الحركة بين المناطق وفق قائمة سماح بالتدفقات المسماة، وامنع كل ما عداها وسجله." },
       "nist": ["SC-7", "SC-7(5)", "AC-4"], "cis": ["13.4", "12.2"], "iso": ["8.20", "8.22"]
     },
     {
       "level": "foundation",
       "name": { "en": "Isolate management interfaces", "ar": "اعزل واجهات الإدارة" },
-      "detail": { "en": "Put the management interfaces of servers, network devices, and hypervisors in a management zone that only administrative jump hosts can reach.", "ar": "ضع واجهات إدارة الخوادم وأجهزة الشبكة وأنظمة المحاكاة الافتراضية في منطقة إدارة لا يصل إليها إلا خوادم القفز المخصصة للإدارة." },
+      "detail": { "en": "Put the management interfaces of servers, network devices, and hypervisors in a management zone that only administrative jump hosts can reach.", "ar": "ضع واجهات إدارة الخوادم وأجهزة الشبكة ومنصات الأجهزة الافتراضية في منطقة إدارة لا يصل إليها إلا خوادم القفز المخصصة للإدارة." },
       "nist": ["SC-7", "SC-2"], "cis": ["12.3", "12.8"], "iso": ["8.22"]
     },
     {
       "level": "enhanced",
       "name": { "en": "Block traffic between user devices", "ar": "امنع الاتصال بين أجهزة المستخدمين" },
-      "detail": { "en": "Prevent workstations from talking to each other directly, which removes a common path for lateral movement.", "ar": "امنع محطات العمل من الاتصال ببعضها مباشرة، فتغلق بذلك طريقا شائعا للحركة الجانبية." },
+      "detail": { "en": "Prevent workstations from talking to each other directly, which removes a common path for lateral movement.", "ar": "امنع محطات العمل من الاتصال بعضها ببعض مباشرة، فتغلق بذلك طريقا شائعا للحركة الجانبية." },
       "nist": ["SC-7", "AC-4"], "cis": ["4.5", "13.4"], "iso": ["8.22"]
     },
     {
@@ -82,19 +82,19 @@
     { "en": "Who approves a new flow, and how long does an exception last?", "ar": "من يوافق على تدفق جديد، وما مدة صلاحية الاستثناء؟" }
   ],
   "tradeoffs": [
-    { "en": "Every boundary adds rules to maintain, and badly managed rule sets drift back towards allowing everything.", "ar": "تضيف كل حدود قواعد تحتاج إلى صيانة، وتنجرف مجموعات القواعد سيئة الإدارة تدريجيا نحو السماح بكل شيء." },
+    { "en": "Every boundary adds rules to maintain, and badly managed rule sets drift back towards allowing everything.", "ar": "يضيف كل حد جديد قواعد تحتاج إلى صيانة، وتنجرف مجموعات القواعد سيئة الإدارة تدريجيا نحو السماح بكل شيء." },
     { "en": "Enforcing too early breaks applications with undocumented dependencies, so learn from flow logs first.", "ar": "يؤدي تفعيل المنع مبكرا إلى تعطل التطبيقات ذات الاعتماديات غير الموثقة، لذا تعلم من سجلات التدفق أولا." },
     { "en": "Micro-segmentation tools add agents or platform dependencies that must themselves be secured.", "ar": "تضيف أدوات التجزئة الدقيقة وكلاء أو اعتماديات على المنصة يجب تأمينها هي الأخرى." }
   ],
   "antipatterns": [
-    { "en": "VLANs that separate traffic but allow any connection between them.", "ar": "شبكات افتراضية محلية تفصل الحركة لكنها تسمح بأي اتصال بينها." },
-    { "en": "A rule opened for a project and never closed.", "ar": "قاعدة فتحت لمشروع ولم تغلق أبدا." },
+    { "en": "VLANs that separate traffic but allow any connection between them.", "ar": "شبكات محلية افتراضية تفصل الحركة لكنها تسمح بأي اتصال بينها." },
+    { "en": "A rule opened for a project and never closed.", "ar": "قاعدة فتحت لمشروع ولم تغلق قط." },
     { "en": "Management interfaces reachable from the user network.", "ar": "واجهات إدارة يمكن الوصول إليها من شبكة المستخدمين." }
   ],
   "verify": [
-    { "en": "From a user workstation, scan the data and management zones, and confirm nothing answers.", "ar": "افحص مناطق البيانات والإدارة من محطة عمل أحد المستخدمين، وتأكد أنه لا يستجيب أي شيء." },
+    { "en": "From a user workstation, scan the data and management zones, and confirm nothing answers.", "ar": "افحص مناطق البيانات والإدارة من محطة عمل أحد المستخدمين، وتأكد من أنه لا يستجيب أي شيء." },
     { "en": "Compare firewall rules with the documented flows, and list every rule with no owner or purpose.", "ar": "قارن قواعد جدار الحماية بالتدفقات الموثقة، واعرض كل قاعدة ليس لها مالك أو غرض." },
-    { "en": "Simulate lateral movement from one workstation to another, and confirm it is blocked and detected.", "ar": "حاك الحركة الجانبية من محطة عمل إلى أخرى، وتأكد أنها تمنع وتكتشف." }
+    { "en": "Simulate lateral movement from one workstation to another, and confirm it is blocked and detected.", "ar": "حاك الحركة الجانبية من محطة عمل إلى أخرى، وتأكد من أنها تمنع وتكتشف." }
   ],
   "attack": ["T1021", "T1210", "T1046", "T1486"],
   "owasp": [],

@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Keep a live inventory of everything you expose, find vulnerabilities and misconfigurations continuously, fix first what attackers are exploiting now, and prove the fixes with tests, instead of chasing every scanner finding.",
-    "ar": "احتفظ بحصر محدث لكل ما هو مكشوف لديك، واكتشف الثغرات وأخطاء الإعداد باستمرار، وأصلح أولا ما يستغله المهاجمون الآن، وأثبت الإصلاح بالاختبار، بدلا من ملاحقة كل ملاحظة تظهرها أداة الفحص."
+    "ar": "احتفظ بجرد محدث لكل ما هو مكشوف لديك، واكتشف الثغرات وأخطاء الإعداد باستمرار، وأصلح أولا ما يستغله المهاجمون الآن، وأثبت الإصلاح بالاختبار، بدلا من ملاحقة كل ملاحظة تظهرها أداة الفحص."
   },
   "problem": {
     "en": "Vulnerability scanners produce thousands of findings, and teams patch by severity score while attackers exploit a small set of known vulnerabilities, often within days of disclosure. Internet-facing systems that nobody listed, forgotten test environments, and expired certificates are found by attackers before they are found by the organisation.",
-    "ar": "تنتج أدوات فحص الثغرات آلاف الملاحظات، فتعالجها الفرق حسب درجة الخطورة بينما يستغل المهاجمون مجموعة صغيرة من الثغرات المعروفة خلال أيام من الإعلان عنها في الغالب، كما يكتشف المهاجمون الأنظمة المكشوفة على الإنترنت التي لم يحصها أحد وبيئات الاختبار المنسية والشهادات المنتهية قبل أن تكتشفها المؤسسة نفسها."
+    "ar": "تنتج أدوات فحص الثغرات آلاف الملاحظات، فتعالجها الفرق بحسب درجة الخطورة بينما يستغل المهاجمون مجموعة صغيرة من الثغرات المعروفة خلال أيام من الإعلان عنها في الغالب، كما يكتشف المهاجمون الأنظمة المكشوفة على الإنترنت التي لم يحصها أحد وبيئات الاختبار المنسية والشهادات المنتهية قبل أن تكتشفها المؤسسة نفسها."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Build the inventory from the outside in: discover your domains, certificates, IP ranges, and cloud accounts the way an attacker would, and reconcile them with the asset inventory, so that unknown exposure becomes a finding of its own. Scan internal and external assets continuously, including cloud configuration and code dependencies, and attach an owner to every asset.",
-      "ar": "ابن الحصر من الخارج إلى الداخل، فاكتشف نطاقاتك وشهاداتك ونطاقات عناوين IP وحساباتك السحابية كما يفعل المهاجم، وطابقها مع سجل حصر الأصول حتى يصبح الانكشاف غير المعروف ملاحظة قائمة بذاتها، ثم افحص الأصول الداخلية والخارجية باستمرار بما فيها إعدادات السحابة واعتماديات الشيفرة، واربط كل أصل بمالك."
+      "ar": "ابن الجرد من الخارج إلى الداخل، فاكتشف نطاقاتك وشهاداتك ونطاقات عناوين IP وحساباتك السحابية كما يفعل المهاجم، وطابقها مع سجل جرد الأصول حتى يصبح الانكشاف غير المعروف ملاحظة قائمة بذاتها، ثم افحص الأصول الداخلية والخارجية باستمرار بما فيها إعدادات السحابة واعتماديات الشيفرة، واربط كل أصل بمالك."
     },
     {
       "en": "Prioritise by what is exploited and what is exposed: vulnerabilities in the CISA Known Exploited Vulnerabilities catalogue, and those with a high likelihood of exploitation on internet-facing assets, come first, with deadlines measured in days. Track remediation against those deadlines, use mitigations when a fix cannot wait, and confirm closure with a rescan or a targeted test, not with a ticket status.",
-      "ar": "حدد الأولويات بما يستغل فعلا وما هو مكشوف، فتأتي أولا الثغرات الواردة في فهرس CISA للثغرات المستغلة المعروفة والثغرات عالية احتمال الاستغلال على الأصول المكشوفة للإنترنت، بمواعيد نهائية تقاس بالأيام، ثم تابع المعالجة على تلك المواعيد، واستخدم إجراءات مخففة حين لا يحتمل الإصلاح الانتظار، وتأكد من الإغلاق بإعادة الفحص أو باختبار موجه لا بحالة التذكرة."
+      "ar": "حدد الأولويات بما يستغل فعلا وما هو مكشوف، فتأتي أولا الثغرات الواردة في فهرس CISA للثغرات المستغلة المعروفة والثغرات التي يرتفع احتمال استغلالها في الأصول المكشوفة على الإنترنت، بمواعيد نهائية تقاس بالأيام، ثم تابع المعالجة على تلك المواعيد، واستخدم إجراءات مخففة حين لا يحتمل الإصلاح الانتظار، وتأكد من الإغلاق بإعادة الفحص أو باختبار موجه لا بحالة التذكرة."
     }
   ],
   "controls": [
@@ -43,11 +43,11 @@
       "level": "foundation",
       "name": {
         "en": "Inventory what you expose",
-        "ar": "احصر ما هو مكشوف لديك"
+        "ar": "اجرد ما هو مكشوف لديك"
       },
       "detail": {
         "en": "Discover internet-facing domains, addresses, and services continuously, and give each one an owner.",
-        "ar": "اكتشف النطاقات والعناوين والخدمات المكشوفة للإنترنت باستمرار، وامنح كلا منها مالكا."
+        "ar": "اكتشف النطاقات والعناوين والخدمات المكشوفة على الإنترنت باستمرار، وامنح كلا منها مالكا."
       },
       "nist": [
         "CM-8",
@@ -68,7 +68,7 @@
       },
       "detail": {
         "en": "Scan all assets for vulnerabilities at least monthly, and internet-facing assets at least weekly.",
-        "ar": "افحص كل الأصول بحثا عن الثغرات مرة كل شهر على الأقل، والأصول المكشوفة للإنترنت مرة كل أسبوع على الأقل."
+        "ar": "افحص كل الأصول بحثا عن الثغرات مرة كل شهر على الأقل، والأصول المكشوفة على الإنترنت مرة كل أسبوع على الأقل."
       },
       "nist": [
         "RA-5"
@@ -89,7 +89,7 @@
       },
       "detail": {
         "en": "Patch vulnerabilities that are known to be exploited on exposed assets within days, and track every deadline.",
-        "ar": "عالج الثغرات المعروف استغلالها على الأصول المكشوفة خلال أيام، وتابع كل موعد نهائي."
+        "ar": "عالج الثغرات المعروف استغلالها في الأصول المكشوفة خلال أيام، وتابع كل موعد نهائي."
       },
       "nist": [
         "SI-2",
@@ -111,7 +111,7 @@
       },
       "detail": {
         "en": "Rank findings by known exploitation, likelihood of exploitation, exposure, and asset value, not by severity score alone.",
-        "ar": "رتب الملاحظات حسب الاستغلال المعروف واحتمال الاستغلال والانكشاف وقيمة الأصل، لا حسب درجة الخطورة وحدها."
+        "ar": "رتب الملاحظات بحسب الاستغلال المعروف واحتمال الاستغلال والانكشاف وقيمة الأصل، لا بحسب درجة الخطورة وحدها."
       },
       "nist": [
         "RA-3",
@@ -193,7 +193,7 @@
       "level": "advanced",
       "name": {
         "en": "Measure exposure as a trend",
-        "ar": "قس الانكشاف عبر الزمن"
+        "ar": "قس الانكشاف مع مرور الوقت"
       },
       "detail": {
         "en": "Report the time taken to fix exploited vulnerabilities and the count of unknown exposed assets, and review both with leadership.",
@@ -214,7 +214,7 @@
   "decisions": [
     {
       "en": "What deadlines apply to exploited, critical, and other vulnerabilities, on exposed and on internal assets?",
-      "ar": "ما المواعيد النهائية للثغرات المستغلة والحرجة وغيرها، على الأصول المكشوفة والداخلية؟"
+      "ar": "ما المواعيد النهائية للثغرات المستغلة والحرجة وغيرها، في الأصول المكشوفة والداخلية؟"
     },
     {
       "en": "Who owns each asset, and what happens to assets that nobody claims?",
@@ -242,7 +242,7 @@
   "antipatterns": [
     {
       "en": "Patching by severity score alone, while known exploited vulnerabilities wait in the queue.",
-      "ar": "المعالجة حسب درجة الخطورة وحدها بينما تنتظر الثغرات المعروف استغلالها في الطابور."
+      "ar": "المعالجة بحسب درجة الخطورة وحدها بينما تنتظر الثغرات المعروف استغلالها في الطابور."
     },
     {
       "en": "Closing findings because a ticket was closed, with no rescan.",
@@ -250,21 +250,21 @@
     },
     {
       "en": "An inventory built only from what teams remember to register.",
-      "ar": "حصر لا يضم إلا ما تتذكر الفرق تسجيله."
+      "ar": "جرد لا يضم إلا ما تتذكر الفرق تسجيله."
     }
   ],
   "verify": [
     {
       "en": "Pick a vulnerability recently added to the known exploited catalogue, and check how long it stayed open on your exposed assets.",
-      "ar": "اختر ثغرة أضيفت حديثا إلى فهرس الثغرات المستغلة المعروفة، وتحقق من المدة التي بقيت فيها دون إصلاح على أصولك المكشوفة."
+      "ar": "اختر ثغرة أضيفت حديثا إلى فهرس الثغرات المستغلة المعروفة، وتحقق من المدة التي بقيت فيها دون إصلاح في أصولك المكشوفة."
     },
     {
       "en": "Rescan a sample of findings marked as fixed, and confirm that they are really closed.",
-      "ar": "أعد فحص عينة من الملاحظات المصنفة مصلحة، وتأكد من أنها مغلقة فعلا."
+      "ar": "أعد فحص عينة من الملاحظات المسجلة على أنها أصلحت، وتأكد من أنها مغلقة فعلا."
     },
     {
       "en": "Run external discovery and compare the results with the inventory, and give every unknown asset an owner or a shutdown date.",
-      "ar": "نفذ اكتشافا خارجيا وقارن نتائجه بسجل الحصر، وامنح كل أصل غير معروف مالكا أو موعدا لإيقافه."
+      "ar": "نفذ اكتشافا خارجيا وقارن نتائجه بسجل الجرد، وامنح كل أصل غير معروف مالكا أو موعدا لإيقافه."
     }
   ],
   "attack": [

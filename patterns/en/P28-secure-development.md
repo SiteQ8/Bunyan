@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| Application | [P11 Trusted software supply chain](P11-software-supply-chain.md), [P07 API gateway and object level authorization](P07-api-security.md), [P21 Continuous exposure management](P21-exposure-management.md) |
+| Application | [P11 Trusted software supply chain](P11-software-supply-chain.md), [P07 API gateway and object-level authorisation](P07-api-security.md), [P21 Continuous exposure management](P21-exposure-management.md) |
 
 ## The problem
 
@@ -33,7 +33,7 @@ flowchart LR
   SEC --> PR["Pull request"]
   PR --> SAST["Static analysis"]
   PR --> SCA["Dependency analysis"]
-  PR --> IAC["Infrastructure as code checks"]
+  PR --> IAC["Infrastructure<br/>as code checks"]
   SAST --> GATE["Merge gate<br/>blocks what matters"]
   SCA --> GATE
   IAC --> GATE

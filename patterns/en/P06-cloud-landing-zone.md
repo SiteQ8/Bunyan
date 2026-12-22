@@ -31,12 +31,12 @@ flowchart TB
   ORG["Organisation root<br/>preventive guardrails"] --> SEC["Security tooling account"]
   ORG --> LOGA["Log archive account<br/>write once"]
   ORG --> NET["Shared network hub<br/>inspection and egress"]
-  ORG --> WL["Workload accounts<br/>one per workload and environment"]
+  ORG --> WL["Workload accounts<br/>one per workload<br/>and environment"]
   IDP["Central identity provider"] -- "short-lived roles" --> WL
   WL -- "all logs" --> LOGA
   WL -- "all traffic" --> NET
   SEC -- "posture checks" --> WL
-  IAC["Infrastructure as code pipeline"] --> ORG
+  IAC["Infrastructure<br/>as code pipeline"] --> ORG
 ```
 
 ## Controls
@@ -103,4 +103,4 @@ flowchart TB
 
 - [Cloud Security Alliance, Cloud Controls Matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix)
 - [CIS Benchmarks for cloud providers](https://www.cisecurity.org/cis-benchmarks)
-- [NIST SP 800-210, access control guidance for cloud systems](https://csrc.nist.gov/pubs/sp/800/210/final)
+- [NIST SP 800-210, General Access Control Guidance for Cloud Systems](https://csrc.nist.gov/pubs/sp/800/210/final)

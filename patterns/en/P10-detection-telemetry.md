@@ -28,9 +28,9 @@ Write detections as code, test them against simulated attacks, and give each one
 
 ```mermaid
 flowchart LR
-  SRC["Sources<br/>identity, endpoint, cloud,<br/>name resolution, proxy, applications"] --> PIPE["Pipeline<br/>parse, enrich, synchronise time"]
+  SRC["Sources<br/>identity, endpoint, cloud,<br/>name resolution, proxy, applications"] --> PIPE["Pipeline<br/>parse, enrich,<br/>synchronise time"]
   PIPE --> SIEM["SIEM or security data lake<br/>separate trust domain"]
-  SIEM --> DET["Detections as code<br/>mapped to attacker techniques"]
+  SIEM --> DET["Detections as code<br/>mapped to<br/>attacker techniques"]
   DET --> SOAR["Response automation<br/>and playbooks"]
   SOAR --> ACT["Contain, disable, block"]
   SIM["Attack simulation"] -. "tests" .-> DET
@@ -102,5 +102,5 @@ flowchart LR
 
 - [MITRE ATT&CK](https://attack.mitre.org/)
 - [MITRE D3FEND, a knowledge graph of defensive techniques](https://d3fend.mitre.org/)
-- [NIST SP 800-61 Rev 3, incident response recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+- [NIST SP 800-61 Rev 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 - [CISA and partners, best practices for event logging and threat detection](https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection)

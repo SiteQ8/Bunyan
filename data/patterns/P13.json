@@ -9,7 +9,7 @@
   },
   "problem": {
     "en": "Control systems were built for reliability and a long life, not for hostile networks, and many of them cannot be patched or run security agents. When the plant network is reachable from the office network or from vendor remote access tools, ransomware and intruders reach the systems that move valves and motors, where the consequences are physical.",
-    "ar": "بنيت أنظمة التحكم لتعمل بموثوقية ولعمر طويل لا لتواجه شبكات معادية، ولا يمكن تحديث كثير منها أو تشغيل برامج أمنية عليها، فإذا أمكن الوصول إلى شبكة الموقع من شبكة المكاتب أو من أدوات الوصول البعيد لدى الموردين وصل برنامج الفدية والمتسللون إلى الأنظمة التي تحرك الصمامات والمحركات، حيث تكون العواقب مادية."
+    "ar": "بنيت أنظمة التحكم لتعمل بموثوقية ولعمر طويل لا لتواجه شبكات معادية، ولا يمكن تحديث كثير منها أو تشغيل برامج أمنية عليها، فإذا أمكن الوصول إلى شبكة الموقع من شبكة المكاتب أو من أدوات الوصول عن بعد لدى الموردين وصلت برمجية الفدية والمتسللون إلى الأنظمة التي تحرك الصمامات والمحركات، وهناك تكون العواقب مادية."
   },
   "useWhen": [
     { "en": "You operate industrial, building management, or utility control systems.", "ar": "تشغل أنظمة تحكم صناعية أو أنظمة لإدارة المباني أو المرافق." },
@@ -19,18 +19,18 @@
   "design": [
     {
       "en": "Use the Purdue reference model as a first map, and IEC 62443 to define zones and conduits. Group assets that share security requirements into zones, give each zone a target security level from a risk assessment, and define every conduit with its protocols, direction, and controls. Place an industrial DMZ between enterprise IT and the plant and end every connection there: historians replicate outwards, files and patches are staged and scanned, and remote users land on a jump host rather than on control systems.",
-      "ar": "استخدم نموذج Purdue المرجعي خريطة أولى، ومعيار IEC 62443 لتحديد المناطق والقنوات، فاجمع الأصول التي تتشارك المتطلبات الأمنية نفسها في مناطق، وحدد لكل منطقة مستوى أمن مستهدفا انطلاقا من تقييم للمخاطر، ثم عرف كل قناة ببروتوكولاتها واتجاهها وضوابطها، وضع منطقة محايدة صناعية بين تقنية المعلومات في المؤسسة والموقع التشغيلي تنتهي فيها كل الاتصالات، إذ تنسخ خوادم البيانات التاريخية بياناتها إلى الخارج، وتجهز الملفات والتحديثات وتفحص فيها، ويصل المستخدمون البعيدون إلى خادم قفز لا إلى أنظمة التحكم."
+      "ar": "استخدم نموذج Purdue المرجعي خريطة أولى، ومعيار IEC 62443 لتحديد المناطق والقنوات، فاجمع الأصول التي تتشارك المتطلبات الأمنية نفسها في مناطق، وحدد لكل منطقة مستوى أمن مستهدفا انطلاقا من تقييم للمخاطر، ثم عرف كل قناة ببروتوكولاتها واتجاهها وضوابطها، وضع منطقة محايدة صناعية بين تقنية المعلومات في المؤسسة والموقع التشغيلي تنتهي فيها كل الاتصالات، إذ تنسخ خوادم البيانات التاريخية بياناتها إلى الخارج، وتجهز الملفات والتحديثات وتفحص فيها، ويصل المستخدمون عن بعد إلى خادم قفز لا إلى أنظمة التحكم."
     },
     {
       "en": "Where data only needs to leave the plant, use a unidirectional gateway. Monitor OT traffic passively with sensors that understand industrial protocols, keep an accurate asset inventory, and give vendors approved, recorded sessions with a time limit through the DMZ. Safety instrumented systems stay isolated from everything else.",
-      "ar": "استخدم بوابة أحادية الاتجاه حيث لا تحتاج البيانات إلا إلى الخروج من الموقع، وراقب حركة التقنيات التشغيلية مراقبة سلبية بأجهزة استشعار تفهم البروتوكولات الصناعية، واحتفظ بسجل حصر دقيق للأصول، وامنح الموردين جلسات معتمدة ومسجلة ومحددة المدة عبر المنطقة المحايدة، أما أنظمة السلامة الآلية فتبقى معزولة عن كل ما سواها."
+      "ar": "استخدم بوابة أحادية الاتجاه إذا كانت البيانات لا تحتاج إلا إلى الخروج من الموقع، وراقب حركة التقنيات التشغيلية مراقبة سلبية بأجهزة استشعار تفهم البروتوكولات الصناعية، واحتفظ بسجل جرد دقيق للأصول، وامنح الموردين جلسات معتمدة ومسجلة ومحددة المدة عبر المنطقة المحايدة، أما أنظمة السلامة الآلية فتبقى معزولة عن كل ما سواها."
     }
   ],
   "controls": [
     {
       "level": "foundation",
-      "name": { "en": "Inventory OT assets", "ar": "احصر أصول التقنيات التشغيلية" },
-      "detail": { "en": "Keep an inventory of controllers, workstations, and network devices with their firmware, owners, and zones, built with passive discovery where active scanning is unsafe.", "ar": "احتفظ بسجل حصر لوحدات التحكم ومحطات العمل وأجهزة الشبكة مع برامجها الثابتة ومالكيها ومناطقها، وابنه بالاكتشاف السلبي حيث يكون الفحص النشط غير آمن." },
+      "name": { "en": "Inventory OT assets", "ar": "اجرد أصول التقنيات التشغيلية" },
+      "detail": { "en": "Keep an inventory of controllers, workstations, and network devices with their firmware, owners, and zones, built with passive discovery where active scanning is unsafe.", "ar": "احتفظ بسجل جرد لوحدات التحكم ومحطات العمل وأجهزة الشبكة مع برامجها الثابتة ومالكيها ومناطقها، وابنه بالاكتشاف السلبي إذا كان الفحص النشط غير آمن." },
       "nist": ["CM-8"], "cis": ["1.1", "2.1"], "iso": ["5.9"]
     },
     {
@@ -41,8 +41,8 @@
     },
     {
       "level": "foundation",
-      "name": { "en": "Control vendor remote access", "ar": "اضبط الوصول البعيد للموردين" },
-      "detail": { "en": "Give vendors access only through the DMZ jump host, with MFA, approval per session, a time limit, and recording, and switch it off when it is not in use.", "ar": "لا تمنح الموردين الوصول إلا عبر خادم القفز في المنطقة المحايدة، مع مصادقة متعددة العوامل وموافقة على كل جلسة وحد زمني وتسجيل، وأوقف هذا الوصول حين لا يكون قيد الاستخدام." },
+      "name": { "en": "Control vendor remote access", "ar": "اضبط وصول الموردين عن بعد" },
+      "detail": { "en": "Give vendors access only through the DMZ jump host, with MFA, approval per session, a time limit, and recording, and switch it off when it is not in use.", "ar": "لا تمنح الموردين الوصول إلا عبر خادم القفز في المنطقة المحايدة، مع مصادقة متعددة العوامل وموافقة على كل جلسة وحد زمني وتسجيل، وأوقف هذا الوصول حين لا يستخدم." },
       "nist": ["AC-17", "MA-4", "IA-2(1)"], "cis": ["6.4", "13.5"], "iso": ["5.19", "5.20"]
     },
     {
@@ -88,12 +88,12 @@
   ],
   "antipatterns": [
     { "en": "An engineering workstation connected to both the office network and the control network.", "ar": "محطة هندسية متصلة بشبكة المكتب وشبكة التحكم في آن واحد." },
-    { "en": "Vendor remote access tools left installed and always on.", "ar": "أدوات وصول بعيد للموردين تبقى مثبتة وتعمل دائما." },
+    { "en": "Vendor remote access tools left installed and always on.", "ar": "أدوات وصول عن بعد للموردين تبقى مثبتة وتعمل دائما." },
     { "en": "Active vulnerability scans run against live controllers.", "ar": "تشغيل فحوص ثغرات نشطة على وحدات تحكم تعمل فعليا." }
   ],
   "verify": [
-    { "en": "From the enterprise network, try to reach control level addresses, and confirm that nothing answers.", "ar": "حاول من شبكة المؤسسة الوصول إلى عناوين مستوى التحكم، وتأكد أنه لا يستجيب شيء." },
-    { "en": "Review last month's vendor sessions, and confirm each was approved, time-limited, and recorded.", "ar": "راجع جلسات الموردين خلال الشهر الماضي، وتأكد أن كلا منها كان معتمدا ومحدد المدة ومسجلا." },
+    { "en": "From the enterprise network, try to reach control level addresses, and confirm that nothing answers.", "ar": "حاول من شبكة المؤسسة الوصول إلى عناوين مستوى التحكم، وتأكد من أنه لا يستجيب شيء." },
+    { "en": "Review last month's vendor sessions, and confirm each was approved, time-limited, and recorded.", "ar": "راجع جلسات الموردين خلال الشهر الماضي، وتأكد من أن كلا منها كان معتمدا ومحدد المدة ومسجلا." },
     { "en": "Compare the asset list seen by passive monitoring with the asset register, and resolve the differences.", "ar": "قارن قائمة الأصول التي ترصدها أداة المراقبة السلبية بسجل الأصول المعتمد، وعالج الفروقات." }
   ],
   "attack": ["T0822", "T0886", "T0883", "T0859"],

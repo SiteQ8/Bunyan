@@ -30,7 +30,7 @@ Make phishing-resistant authenticators the default, such as FIDO2 security keys,
 flowchart LR
   HR["HR system<br/>authoritative record"] -- "joiner, mover, leaver" --> IGA["Identity governance<br/>and provisioning"]
   IGA --> DIR["Directory"]
-  DIR --> IDP["Identity provider<br/>SSO, MFA, conditional access"]
+  DIR --> IDP["Identity provider<br/>SSO, MFA,<br/>conditional access"]
   U["Person with a passkey<br/>or security key"] --> IDP
   IDP -- "federation" --> APP1["SaaS application"]
   IDP -- "federation" --> APP2["Internal application"]

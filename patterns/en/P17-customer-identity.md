@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| Identity | [P02 Identity as the control plane](P02-identity-control-plane.md), [P07 API gateway and object level authorization](P07-api-security.md), [P10 Security telemetry and detection pipeline](P10-detection-telemetry.md), [P27 Mobile application protection](P27-mobile-app-protection.md), [P32 Transaction signing for payments](P32-transaction-signing.md) |
+| Identity | [P02 Identity as the control plane](P02-identity-control-plane.md), [P07 API gateway and object-level authorisation](P07-api-security.md), [P10 Security telemetry and detection pipeline](P10-detection-telemetry.md), [P27 Mobile application protection](P27-mobile-app-protection.md), [P32 Transaction signing for payments](P32-transaction-signing.md) |
 
 ## The problem
 
@@ -30,10 +30,10 @@ Treat account recovery and changes to contact details as the riskiest sign-ins o
 flowchart LR
   C["Customer and device"] --> APP["Web or mobile app"]
   APP --> CIAM["Customer identity service<br/>passkeys first"]
-  CIAM -- "sign-in and action signals" --> RISK["Risk engine"]
-  RISK -- "allow, step up, or block" --> CIAM
+  CIAM -- "signals" --> RISK["Risk engine<br/>allow, step up, or block"]
+  RISK --> CIAM
   BP["Breached password checks"] --> CIAM
-  REC["Recovery and contact changes<br/>strongest factor and a hold"] --> CIAM
+  REC["Recovery and<br/>contact changes<br/>strongest factor and a hold"] --> CIAM
   CIAM --> TOK["Short sessions<br/>bound to the device"]
   TOK --> API["Account and payment APIs"]
   CIAM -- "identity events" --> FRAUD["Fraud monitoring<br/>and the SIEM"]

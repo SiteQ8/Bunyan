@@ -8,7 +8,7 @@
   },
   "summary": {
     "en": "Build every cloud workload on a prepared foundation of separate accounts, central identity, organisation-wide guardrails, shared networking, and logging that workload teams cannot switch off.",
-    "ar": "ابن كل حمل عمل سحابي على أساس معد مسبقا من حسابات منفصلة وهوية مركزية وحواجز حماية على مستوى المؤسسة وشبكات مشتركة وسجلات لا تستطيع فرق أحمال العمل إيقافها."
+    "ar": "ابن كل حمل عمل سحابي على أساس معد مسبقا من حسابات منفصلة وهوية مركزية وحواجز حماية تشمل المؤسسة كلها وشبكات مشتركة وسجلات لا تستطيع فرق أحمال العمل إيقافها."
   },
   "problem": {
     "en": "Cloud makes it easy to create resources and just as easy to expose them. Without a foundation, teams share accounts, grant wide permissions, open storage to the internet by mistake, and switch off the logs that would have shown it.",
@@ -21,7 +21,7 @@
     },
     {
       "en": "Several teams deploy to the cloud independently.",
-      "ar": "تنشر فرق عدة إلى السحابة كل على حدة."
+      "ar": "تنشر فرق عدة إلى السحابة، كل منها على حدة."
     },
     {
       "en": "Production and non-production share accounts or subscriptions.",
@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Use the provider's organisation structure to separate accounts, subscriptions, or projects by workload and environment, with dedicated accounts for security tooling, the log archive, shared networking, and identity. Apply guardrails at the organisation level: preventive policies that forbid what must never happen, such as public storage, disabled logging, or unapproved regions, and detective rules that flag drift from the baseline.",
-      "ar": "استخدم البنية التنظيمية لدى مزود الخدمة لفصل الحسابات أو الاشتراكات أو المشاريع بحسب حمل العمل والبيئة، مع تخصيص حسابات لأدوات الأمن وأرشيف السجلات والشبكات المشتركة والهوية، ثم طبق حواجز الحماية على مستوى المؤسسة، أي سياسات مانعة تحظر ما يجب ألا يحدث أبدا مثل التخزين المكشوف للعموم وإيقاف السجلات والمناطق السحابية غير المعتمدة، وقواعد كاشفة تنبه إلى أي انحراف عن الإعدادات الأساسية الآمنة."
+      "ar": "استخدم البنية التنظيمية لدى مزود الخدمة لفصل الحسابات أو الاشتراكات أو المشاريع بحسب حمل العمل والبيئة، مع تخصيص حسابات لأدوات الأمن وأرشيف السجلات والشبكات المشتركة والهوية، ثم طبق حواجز الحماية على المؤسسة كلها، أي سياسات مانعة تحظر ما يجب ألا يحدث أبدا مثل التخزين المكشوف للعموم وإيقاف السجلات والمناطق السحابية غير المعتمدة، وقواعد كاشفة تنبه إلى أي انحراف عن الإعدادات الأساسية الآمنة."
     },
     {
       "en": "People sign in through the central identity provider with short-lived role sessions, never with long-lived user keys. Traffic between workloads and to the internet passes through a shared hub where it can be inspected, and the whole foundation is defined as code, reviewed, and deployed through a pipeline, so that it can be rebuilt and audited.",
@@ -89,7 +89,7 @@
       "level": "foundation",
       "name": {
         "en": "Turn on organisation-wide logging",
-        "ar": "فعل السجلات على مستوى المؤسسة"
+        "ar": "فعل السجلات في المؤسسة كلها"
       },
       "detail": {
         "en": "Enable control plane logs in every account and region, send them to a separate log archive account that workload teams cannot modify, and keep them for the retention your obligations require.",
@@ -118,7 +118,7 @@
       },
       "detail": {
         "en": "Apply organisation policies that block public storage, the disabling of logs or security services, unapproved regions, and unencrypted resources.",
-        "ar": "طبق سياسات على مستوى المؤسسة تمنع التخزين المكشوف للعموم وإيقاف السجلات أو خدمات الأمن والمناطق السحابية غير المعتمدة والموارد غير المشفرة."
+        "ar": "طبق على المؤسسة كلها سياسات تمنع التخزين المكشوف للعموم وإيقاف السجلات أو خدمات الأمن والمناطق السحابية غير المعتمدة والموارد غير المشفرة."
       },
       "nist": [
         "CM-6",
@@ -264,13 +264,13 @@
     },
     {
       "en": "Logs kept in the same account as the workload, where an attacker with admin rights can delete them.",
-      "ar": "حفظ السجلات في حساب حمل العمل نفسه، حيث يستطيع مهاجم يملك صلاحيات إدارية حذفها."
+      "ar": "حفظ السجلات في حساب حمل العمل نفسه، فيستطيع مهاجم يملك صلاحيات إدارية حذفها."
     }
   ],
   "verify": [
     {
       "en": "Try to create a public storage bucket in a workload account, and confirm the guardrail blocks it.",
-      "ar": "حاول إنشاء وحدة تخزين مكشوفة للعموم في أحد حسابات أحمال العمل، وتأكد أن حاجز الحماية يمنعها."
+      "ar": "حاول إنشاء وحدة تخزين مكشوفة للعموم في أحد حسابات أحمال العمل، وتأكد من أن حاجز الحماية يمنعها."
     },
     {
       "en": "List every long-lived access key and the person or system behind it.",
@@ -278,7 +278,7 @@
     },
     {
       "en": "As a workload administrator, try to stop logging, and confirm it is denied and alerted.",
-      "ar": "حاول إيقاف السجلات بصفتك مسؤولا عن حمل عمل، وتأكد أن المحاولة ترفض وتطلق تنبيها."
+      "ar": "حاول إيقاف السجلات بصفتك مسؤولا عن حمل عمل، وتأكد من أن المحاولة ترفض وتطلق تنبيها."
     }
   ],
   "attack": [
@@ -313,8 +313,8 @@
     },
     {
       "title": {
-        "en": "NIST SP 800-210, access control guidance for cloud systems",
-        "ar": "إرشادات التحكم في الوصول للأنظمة السحابية NIST SP 800-210"
+        "en": "NIST SP 800-210, General Access Control Guidance for Cloud Systems",
+        "ar": "إرشادات NIST SP 800-210 للتحكم في الوصول إلى الأنظمة السحابية"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/210/final"
     }

@@ -33,7 +33,7 @@ flowchart LR
   FIX --> DIR
   DEC["Decoy accounts<br/>and credentials"] --> SIEM
   SIEM -- "identity attack" --> PB["Containment playbooks"]
-  PB --> ACT["Disable accounts, revoke tokens,<br/>reset the ticket key twice"]
+  PB --> ACT["Disable accounts,<br/>revoke tokens,<br/>reset the ticket key twice"]
   ACT --> DIR
   BK["Offline directory backups<br/>tested rebuild"] --> DIR
 ```
@@ -101,5 +101,5 @@ flowchart LR
 ## References
 
 - [MITRE ATT&CK, Credential Access](https://attack.mitre.org/tactics/TA0006/)
-- [MITRE D3FEND](https://d3fend.mitre.org/)
+- [MITRE D3FEND, a knowledge graph of defensive techniques](https://d3fend.mitre.org/)
 - [CISA AA21-008A, Detecting Post-Compromise Threat Activity in Microsoft Cloud Environments](https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-008a)

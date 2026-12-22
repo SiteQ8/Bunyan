@@ -12,12 +12,12 @@
   },
   "problem": {
     "en": "Many organisations collect huge volumes of logs and still miss attacks, because the sources that matter are absent, clocks disagree, nobody wrote detections for the attacks they fear, and alerts arrive with no playbook. Attackers also go after logging itself, and switch it off to hide.",
-    "ar": "تجمع مؤسسات كثيرة كميات هائلة من السجلات ومع ذلك تفوتها الهجمات، لأن المصادر المهمة غائبة والساعات غير متزامنة ولم يكتب أحد قواعد كشف للهجمات التي تخشاها، بينما تصل التنبيهات دون دليل استجابة، كما يستهدف المهاجمون السجلات نفسها فيعطلونها ليختفوا."
+    "ar": "تجمع مؤسسات كثيرة كميات هائلة من السجلات ومع ذلك تفوتها الهجمات، لأن المصادر المهمة غائبة والساعات غير متزامنة ولم يكتب أحد قواعد كشف للهجمات التي تخشاها، بينما تصل التنبيهات دون دليل استجابة، كما يستهدف المهاجمون السجلات نفسها فيعطلونها للتخفي."
   },
   "useWhen": [
     {
       "en": "Today you would not know if an administrator account was used at night from a new country.",
-      "ar": "لن تعرف اليوم إذا استخدم حساب مسؤول ليلا من دولة جديدة."
+      "ar": "لن تعرف اليوم لو استخدم حساب مسؤول ليلا من دولة جديدة."
     },
     {
       "en": "Logs stay in each system and are read only after an incident.",
@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Start from detection questions, not from data sources. List the attacks you most need to catch, map them to ATT&CK techniques, and collect the telemetry that reveals them, which usually means identity and sign-in logs, endpoint detection and response, cloud control plane logs, DNS and proxy logs, and the logs of critical applications. Synchronise time everywhere, and send everything through a pipeline that parses and enriches it before it reaches a SIEM or security data lake held in a separate trust domain.",
-      "ar": "انطلق من أسئلة الكشف لا من مصادر البيانات، فاكتب قائمة بالهجمات التي تحتاج أكثر من غيرها إلى كشفها، واربطها بأساليب ATT&CK، ثم اجمع بيانات الرصد التي تكشفها، وهي عادة سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات DNS والوكيل وسجلات التطبيقات الحرجة، ثم وحد التوقيت في كل مكان، وأرسل كل ذلك عبر مسار يحلل البيانات ويثريها قبل وصولها إلى نظام إدارة المعلومات والأحداث الأمنية أو إلى بحيرة بيانات أمنية ضمن نطاق ثقة منفصل."
+      "ar": "انطلق من أسئلة الكشف لا من مصادر البيانات، فاكتب قائمة بالهجمات التي تحتاج أكثر من غيرها إلى كشفها، واربطها بأساليب ATT&CK، ثم اجمع بيانات الرصد التي تكشفها، وهي عادة سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات DNS والخادم الوسيط وسجلات التطبيقات الحرجة، ثم وحد التوقيت في كل مكان، وأرسل كل ذلك عبر مسار يحلل البيانات ويثريها قبل وصولها إلى نظام إدارة المعلومات والأحداث الأمنية أو إلى بحيرة بيانات أمنية ضمن نطاق ثقة منفصل."
     },
     {
       "en": "Write detections as code, test them against simulated attacks, and give each one a playbook, an owner, and a severity. Automate the repetitive parts of response, such as enriching an alert, isolating a device, or disabling an account, and measure how long it takes to detect and to respond.",
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Centralise identity and sign-in logs, endpoint detection and response telemetry, cloud control plane logs, firewall and proxy logs, and DNS query logs.",
-        "ar": "اجمع مركزيا سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات جدران الحماية والوكيل وسجلات استعلامات DNS."
+        "ar": "اجمع مركزيا سجلات الهوية والدخول وبيانات كشف نقاط النهاية والاستجابة وسجلات مستوى التحكم السحابي وسجلات جدران الحماية والخادم الوسيط وسجلات استعلامات DNS."
       },
       "nist": [
         "AU-2",
@@ -116,7 +116,7 @@
       },
       "detail": {
         "en": "Run endpoint detection and response on servers and user devices, with alerts reaching a security team around the clock, in house or through a managed service.",
-        "ar": "شغل الكشف والاستجابة على الخوادم وأجهزة المستخدمين، مع وصول التنبيهات إلى فريق أمني على مدار الساعة، داخليا كان أو عبر خدمة مدارة."
+        "ar": "شغل الكشف والاستجابة على الخوادم وأجهزة المستخدمين، مع وصول التنبيهات إلى فريق أمني على مدار الساعة، داخليا كان أم في خدمة مدارة."
       },
       "nist": [
         "SI-4",
@@ -183,7 +183,7 @@
       },
       "detail": {
         "en": "Detect when a source stops sending, a log setting changes, or an audit service is disabled, and treat it as a security event.",
-        "ar": "اكشف توقف أي مصدر عن الإرسال أو تغيير إعدادات السجلات أو تعطيل خدمة التدقيق، وتعامل مع ذلك كحدث أمني."
+        "ar": "اكشف توقف أي مصدر عن الإرسال أو تغيير إعدادات السجلات أو تعطيل خدمة التدقيق، وتعامل مع ذلك على أنه حدث أمني."
       },
       "nist": [
         "AU-5",
@@ -239,7 +239,7 @@
     },
     {
       "en": "Is detection run in house, by a managed service, or by both, and who is on call?",
-      "ar": "هل يدار الكشف داخليا أم عبر خدمة مدارة أم بالاثنين معا، ومن المناوب؟"
+      "ar": "هل يدار الكشف داخليا أم في خدمة مدارة أم بالاثنين معا، ومن المناوب؟"
     },
     {
       "en": "How long are logs kept ready for search, and how long are they archived for investigations?",
@@ -285,7 +285,7 @@
     },
     {
       "en": "Pick five alerts at random from last month, and confirm each had a playbook and a documented outcome.",
-      "ar": "اختر خمسة تنبيهات عشوائيا من الشهر الماضي، وتأكد أن لكل منها دليل استجابة ونتيجة موثقة."
+      "ar": "اختر خمسة تنبيهات عشوائيا من الشهر الماضي، وتأكد من أن لكل منها دليل استجابة ونتيجة موثقة."
     }
   ],
   "attack": [
@@ -319,8 +319,8 @@
     },
     {
       "title": {
-        "en": "NIST SP 800-61 Rev 3, incident response recommendations",
-        "ar": "توصيات الاستجابة للحوادث NIST SP 800-61 Rev 3"
+        "en": "NIST SP 800-61 Rev 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
+        "ar": "توصيات NIST SP 800-61 Rev 3 للاستجابة للحوادث ضمن إدارة مخاطر الأمن السيبراني"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
     },

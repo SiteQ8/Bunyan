@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| AI | [P09 Data-centric protection](P09-data-centric-protection.md), [P07 API gateway and object level authorization](P07-api-security.md), [P02 Identity as the control plane](P02-identity-control-plane.md), [P10 Security telemetry and detection pipeline](P10-detection-telemetry.md), [P29 AI agents that use tools](P29-ai-agents.md) |
+| AI | [P09 Data-centric protection](P09-data-centric-protection.md), [P07 API gateway and object-level authorisation](P07-api-security.md), [P02 Identity as the control plane](P02-identity-control-plane.md), [P10 Security telemetry and detection pipeline](P10-detection-telemetry.md), [P29 AI agents that use tools](P29-ai-agents.md) |
 
 ## The problem
 
@@ -22,7 +22,7 @@ Large language models follow instructions found anywhere in their context, inclu
 
 ## The design
 
-Place the model behind an orchestration layer that you control. Retrieval runs with the end user's identity and permissions, so the model sees only documents that user could open, and sensitive data is filtered before it enters the context. Each tool the model can call is a narrow, typed function with its own authorization, rate limits, and allowed parameters, never a general shell or an open database connection.
+Place the model behind an orchestration layer that you control. Retrieval runs with the end user's identity and permissions, so the model sees only documents that user could open, and sensitive data is filtered before it enters the context. Each tool the model can call is a narrow, typed function with its own authorisation, rate limits, and allowed parameters, never a general shell or an open database connection.
 
 Screen inputs and outputs with guardrails, encode or validate model output before it reaches a browser, a query, or a shell, and require a person to confirm actions that move money, delete data, or contact people outside the organisation. Log prompts, retrieved sources, tool calls, and decisions, set limits on cost and usage, and test the system against prompt injection before and after release.
 
@@ -47,7 +47,7 @@ flowchart LR
   `NIST AC-3` `NIST AC-6` `CIS 3.3` `ISO A.5.15` `ISO A.8.3`
 - **Treat model output as untrusted input:** Validate and encode model output before it is rendered, stored, or passed to another system, exactly as you would user input.
   `NIST SI-10` `NIST SI-15` `CIS 16.10` `ISO A.8.26` `ISO A.8.28`
-- **Keep tools narrow and authorised:** Expose only specific, typed functions to the model, check authorization on every call, and never give it general shell, file, or database access.
+- **Keep tools narrow and authorised:** Expose only specific, typed functions to the model, check authorisation on every call, and never give it general shell, file, or database access.
   `NIST AC-6` `NIST CM-7` `ISO A.8.3` `ISO A.8.26`
 - **Log the whole interaction:** Record prompts, retrieved sources, tool calls, and outputs with the user identity, subject to privacy rules.
   `NIST AU-2` `NIST AU-12` `CIS 8.5` `ISO A.8.15`

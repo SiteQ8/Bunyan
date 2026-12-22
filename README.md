@@ -30,7 +30,7 @@ It runs in your browser and sends nothing you type. On a phone the plan is drawn
 
 | A pattern and its drawing | A threat marked on the plan |
 | --- | --- |
-| ![The zero trust access pattern with its drawing](media/pattern-en.png) | ![The threat to API authorization marked in red on the plan](media/markup-en.png) |
+| ![The zero trust access pattern with its drawing](media/pattern-en.png) | ![The threat to API authorisation marked in red on the plan](media/markup-en.png) |
 
 ## What is inside
 
@@ -62,7 +62,7 @@ It runs in your browser and sends nothing you type. On a phone the plan is drawn
 | P04 | [Segmentation and micro-segmentation](patterns/en/P04-segmentation.md) | Network |
 | P05 | [Protected internet edge and controlled egress](patterns/en/P05-internet-edge-and-egress.md) | Network |
 | P06 | [Cloud landing zone with guardrails](patterns/en/P06-cloud-landing-zone.md) | Platform |
-| P07 | [API gateway and object level authorization](patterns/en/P07-api-security.md) | Application |
+| P07 | [API gateway and object-level authorisation](patterns/en/P07-api-security.md) | Application |
 | P08 | [Secrets, keys, and workload identity](patterns/en/P08-secrets-keys-workload-identity.md) | Platform |
 | P09 | [Data-centric protection](patterns/en/P09-data-centric-protection.md) | Data |
 | P10 | [Security telemetry and detection pipeline](patterns/en/P10-detection-telemetry.md) | Operations |
@@ -132,7 +132,7 @@ The project needs Node.js 22 or later and has no dependencies. The website is pl
 
 Bunyan is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a new kind of system appears, such as agents that use tools, its pattern is written and tested here, and the chapter then takes from it the drawing and the decisions to record. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). Every new kind of system, such as agents that use tools, gets a pattern in Bunyan that is written and tested. The chapter takes its drawing from there, and the decisions to record. It adds:
 
 - The threats to start from for each kind of system, and a worksheet to model them (chapter 5, Principles of Security Engineering and Risk)
 - Whole patterns for the architecture chapter, each with its problem, its drawing and controls at three levels (chapter 11, Security Architecture in Practice)
@@ -149,15 +149,15 @@ The [About page](https://bunyan.3li.info/about/) shows where each of these lands
 
 <a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-بنيان دليل وفهرس يضم 32 نمطا ومستشار للتصميم في معمارية الأمن السيبراني، يستخدمه من يصمم الأنظمة أو يراجعها أو يتعلم ذلك.
+بنيان دليل في معمارية الأمن السيبراني، فيه فهرس من 32 نمطا ومستشار يعينك على التصميم، وهو لمن يصمم الأنظمة أو يراجعها أو يتعلم ذلك.
 
-أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين يظهر نوع جديد من الأنظمة، مثل الوكلاء الذين يستخدمون الأدوات، يكتب نمطه هنا وتجربه الاختبارات، ثم يأخذ منه الفصل مخططه والقرارات التي توثق.
+كل نوع جديد من الأنظمة، كالوكلاء البرمجيين الذين يستخدمون الأدوات، يكتب له نمط في بنيان ويختبر، فيأخذ منه الفصل المخطط والقرارات التي ينبغي توثيقها.
 
-- رسم وسيط الوصول وفق انعدام الثقة، ومعه ما تختبره لتتأكد من أنه يعمل (الفصل 6، الهوية والمصادقة وإدارة الصلاحيات)
+- رسم وسيط الوصول وفق انعدام الثقة، مع الاختبارات التي تؤكد أنه يعمل (الفصل 6، الهوية والمصادقة وإدارة الصلاحيات)
 - قائمة التهديدات التي تبدأ بها لكل نوع من الأنظمة، وورقة عمل لنمذجتها (الفصل 9، أمن التطبيقات والتطوير الآمن)
 - تمرين عن مرفق مياه يصل إليه الموردون عن بعد، وإجابته النموذجية (الفصل 12، أمن الأنظمة الصناعية وإنترنت الأشياء)
 - أنماط كاملة لفصل المعمارية، في كل منها المشكلة والمخطط والضوابط على ثلاثة مستويات (الفصل 13، المعمارية الأمنية)

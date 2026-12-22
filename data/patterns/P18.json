@@ -8,7 +8,7 @@
   },
   "summary": {
     "en": "Authenticate your domains with SPF, DKIM, and DMARC at reject, filter every message and link before and after delivery, and control who from outside can join your chats and shared files, because email and collaboration tools are where most intrusions start.",
-    "ar": "وثق نطاقاتك عبر SPF وDKIM وسياسة DMARC بالرفض، وافحص كل رسالة وكل رابط قبل التسليم وبعده، وتحكم في من يستطيع من الخارج الانضمام إلى محادثاتك وملفاتك المشتركة، لأن معظم الاختراقات يبدأ من البريد وأدوات التعاون."
+    "ar": "وثق نطاقاتك ببروتوكولي SPF وDKIM وسياسة DMARC بالرفض، وافحص كل رسالة وكل رابط قبل التسليم وبعده، وتحكم في من يستطيع من الخارج الانضمام إلى محادثاتك وملفاتك المشتركة، لأن معظم الاختراقات يبدأ من البريد وأدوات التعاون."
   },
   "problem": {
     "en": "Phishing and business email compromise remain the most common first step of an intrusion and the most expensive kind of fraud. Attackers spoof your domain to your customers, send links that pass filters and turn malicious hours later, and move from a compromised partner mailbox into real conversations about invoices. Collaboration tools add guests, shared links, and chat messages from outside, which often bypass the controls built for email.",
@@ -21,7 +21,7 @@
     },
     {
       "en": "Payments or sensitive data are ever requested or approved by email.",
-      "ar": "قد تطلب المدفوعات أو البيانات الحساسة أو تعتمد عبر البريد."
+      "ar": "قد تطلب المدفوعات أو البيانات الحساسة أو تعتمد بالبريد."
     },
     {
       "en": "Your domain is a brand that criminals could impersonate to your customers.",
@@ -219,13 +219,13 @@
     },
     {
       "en": "Which outside organisations may chat and share with your people, and who approves new ones?",
-      "ar": "ما الجهات الخارجية التي يجوز لها التحادث والمشاركة مع موظفيك، ومن يعتمد الجهات الجديدة؟"
+      "ar": "ما الأطراف الخارجية التي يجوز لها التحادث والمشاركة مع موظفيك، ومن يعتمد الأطراف الجديدة؟"
     }
   ],
   "tradeoffs": [
     {
       "en": "A strict DMARC policy can drop mail from services that were never set up correctly, so it needs an inventory first.",
-      "ar": "قد تسقط سياسة DMARC الصارمة بريدا من خدمات لم تضبط بطريقة صحيحة أبدا، لذا تحتاج أولا إلى حصر لها."
+      "ar": "قد تسقط سياسة DMARC الصارمة بريدا من خدمات لم تضبط إعداداتها كما ينبغي قط، لذا تحتاج أولا إلى جرد لها."
     },
     {
       "en": "Sandboxing and link checks add seconds of delay that some users notice.",
@@ -239,7 +239,7 @@
   "antipatterns": [
     {
       "en": "DMARC left at monitoring for years.",
-      "ar": "ترك DMARC في وضع المراقبة لسنوات."
+      "ar": "ترك DMARC في وضع المراقبة سنوات عدة."
     },
     {
       "en": "Payment details changed on the strength of an email alone.",
@@ -247,7 +247,7 @@
     },
     {
       "en": "Chat open to any outside organisation, with no one reviewing who joins.",
-      "ar": "محادثات متاحة لأي جهة خارجية دون أن يراجع أحد من ينضم إليها."
+      "ar": "محادثات متاحة لأي طرف خارجي دون أن يراجع أحد من ينضم إليها."
     }
   ],
   "verify": [

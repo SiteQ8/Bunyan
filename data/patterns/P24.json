@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "When an intrusion is found, the evidence that would explain it is often missing: logs were never enabled, were kept for days rather than months, or were deleted by the attacker with the same privileges that ran the systems. Responders lose the first hours arranging access, tools, and contracts, while the intruder may be reading email and chat, and reporting deadlines of a few hours pass without facts.",
-    "ar": "حين يكتشف اختراق تغيب في الغالب الأدلة التي تفسره، فالسجلات لم تفعل أبدا، أو حفظت أياما بدلا من شهور، أو حذفها المهاجم بالصلاحيات نفسها التي تدير الأنظمة، بينما يضيع المستجيبون الساعات الأولى في ترتيب الوصول والأدوات والعقود، وقد يقرأ المتسلل البريد والمحادثات، فتمر مهل الإبلاغ التي لا تتجاوز بضع ساعات دون حقائق."
+    "ar": "حين يكتشف اختراق تغيب في الغالب الأدلة التي تفسره، فالسجلات لم تفعل قط، أو حفظت أياما لا شهورا، أو حذفها المهاجم بالصلاحيات نفسها التي تدير الأنظمة، بينما يضيع المستجيبون الساعات الأولى في ترتيب الوصول والأدوات والعقود، وقد يقرأ المتسلل البريد والمحادثات، فتمر مهل الإبلاغ التي لا تتجاوز بضع ساعات دون حقائق."
   },
   "useWhen": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "en": "An outside firm would lead the response, and nothing is agreed with it yet.",
-      "ar": "ستقود جهة خارجية الاستجابة، ولم يتفق معها على شيء بعد."
+      "ar": "سيقود طرف خارجي الاستجابة، ولم يتفق معه على شيء بعد."
     }
   ],
   "design": [
     {
       "en": "List the questions an investigation will ask, such as who signed in, what ran, and what left, and make sure the logs that answer them exist, carry synchronised timestamps, and are kept for at least a year. Store evidence where the people who run the systems cannot change it, in a separate account or tenant with write-once retention, and prepare a way to capture memory and disk images from endpoints and cloud workloads.",
-      "ar": "اكتب الأسئلة التي سيطرحها التحقيق مثل من دخل وما الذي عمل وما الذي خرج، وتأكد من وجود السجلات التي تجيب عنها، ومن أنها تحمل طوابع زمنية متزامنة وتحفظ سنة على الأقل، ثم احفظ الأدلة حيث لا يستطيع من يديرون الأنظمة تعديلها، أي في حساب أو مستأجر منفصل بحفظ يكتب مرة واحدة، وجهز طريقة لالتقاط صور الذاكرة والأقراص من نقاط النهاية وأحمال العمل السحابية."
+      "ar": "اكتب الأسئلة التي سيطرحها التحقيق مثل من دخل وما الذي عمل وما الذي خرج، وتأكد من وجود السجلات التي تجيب عنها، ومن أنها تحمل طوابع زمنية متزامنة وتحفظ سنة على الأقل، ثم احفظ الأدلة حيث لا يستطيع من يديرون الأنظمة تعديلها، أي في حساب أو بيئة منفصلة بتخزين يكتب فيه مرة واحدة، وجهز طريقة لالتقاط صور الذاكرة والأقراص من نقاط النهاية وأحمال العمل السحابية."
     },
     {
       "en": "Prepare the response itself: a plan with roles and decision rights, retainers with forensic and legal firms, pre-approved access for responders, and an out-of-band channel for when email and chat cannot be trusted. Rehearse with tabletop and technical exercises, keep reporting templates ready for each regulator, and feed the lessons back into the design after every incident.",
@@ -70,7 +70,7 @@
       },
       "detail": {
         "en": "Keep security logs for at least a year, and longer where regulation requires it.",
-        "ar": "احفظ السجلات الأمنية سنة على الأقل، وأطول من ذلك حيث تشترط التشريعات."
+        "ar": "احفظ السجلات الأمنية سنة على الأقل، وأطول من ذلك إن اشترطته التشريعات."
       },
       "nist": [
         "AU-11"
@@ -112,7 +112,7 @@
       },
       "detail": {
         "en": "Store logs and evidence in a separate account or tenant with write-once retention that system administrators cannot change.",
-        "ar": "احفظ السجلات والأدلة في حساب أو مستأجر منفصل بحفظ يكتب مرة واحدة لا يستطيع مسؤولو الأنظمة تغييره."
+        "ar": "احفظ السجلات والأدلة في حساب أو بيئة منفصلة بتخزين يكتب فيه مرة واحدة ولا يستطيع مسؤولو الأنظمة تغييره."
       },
       "nist": [
         "AU-9",
@@ -238,13 +238,13 @@
     },
     {
       "en": "Retainers cost money in the years without incidents.",
-      "ar": "تكلف العقود المسبقة مالا في السنوات التي تخلو من الحوادث."
+      "ar": "تكلف العقود المسبقة مالا حتى في السنوات التي تخلو من الحوادث."
     }
   ],
   "antipatterns": [
     {
       "en": "Logs kept on the systems they describe, where an attacker can delete them.",
-      "ar": "سجلات محفوظة على الأنظمة التي تصفها، حيث يستطيع المهاجم حذفها."
+      "ar": "سجلات محفوظة على الأنظمة التي تصفها، فيستطيع المهاجم حذفها."
     },
     {
       "en": "An incident plan that nobody has rehearsed.",
@@ -252,7 +252,7 @@
     },
     {
       "en": "Coordinating the response over the email system that the attacker is reading.",
-      "ar": "تنسيق الاستجابة عبر نظام البريد الذي يقرؤه المهاجم."
+      "ar": "تنسيق الاستجابة بنظام البريد الذي يقرؤه المهاجم."
     }
   ],
   "verify": [
@@ -291,7 +291,7 @@
     {
       "title": {
         "en": "NIST SP 800-86, Guide to Integrating Forensic Techniques into Incident Response",
-        "ar": "دليل NIST SP 800-86 لدمج أساليب التحليل الجنائي الرقمي في الاستجابة للحوادث"
+        "ar": "دليل NIST SP 800-86 لدمج أساليب التحقيق الرقمي في الاستجابة للحوادث"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
     },

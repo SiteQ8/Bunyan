@@ -5,7 +5,7 @@
     "T0822": {
       "name": {
         "en": "External Remote Services",
-        "ar": "خدمات الوصول البعيد الخارجية في أنظمة التحكم الصناعي"
+        "ar": "خدمات الوصول عن بعد الخارجية في أنظمة التحكم الصناعي"
       },
       "matrix": "ics",
       "url": "https://attack.mitre.org/techniques/T0822/"
@@ -173,7 +173,7 @@
     "T1133": {
       "name": {
         "en": "External Remote Services",
-        "ar": "خدمات الوصول البعيد الخارجية"
+        "ar": "خدمات الوصول عن بعد الخارجية"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1133/"
@@ -277,7 +277,7 @@
     "T1498": {
       "name": {
         "en": "Network Denial of Service",
-        "ar": "تعطيل الخدمة على مستوى الشبكة"
+        "ar": "حجب الخدمة في الشبكة"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1498/"
@@ -285,7 +285,7 @@
     "T1499": {
       "name": {
         "en": "Endpoint Denial of Service",
-        "ar": "تعطيل خدمة نقاط النهاية"
+        "ar": "حجب الخدمة في نقاط النهاية"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1499/"
@@ -469,7 +469,7 @@
     "T1621": {
       "name": {
         "en": "Multi-Factor Authentication Request Generation",
-        "ar": "إغراق طلبات المصادقة متعددة العوامل"
+        "ar": "الإغراق بطلبات المصادقة متعددة العوامل"
       },
       "matrix": "enterprise",
       "url": "https://attack.mitre.org/techniques/T1621/"

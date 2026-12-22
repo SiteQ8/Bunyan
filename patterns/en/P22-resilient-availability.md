@@ -30,8 +30,8 @@ Protect replication from the failures it would spread: add delayed or point-in-t
 flowchart LR
   USERS["Customers"] --> GTM["Global traffic management<br/>and DDoS protection"]
   GTM --> A["Site A<br/>active"]
-  GTM --> B["Site B<br/>active or warm standby"]
-  A -- "replication" --> B
+  A -- "replication" --> B["Site B<br/>active or warm standby"]
+  GTM --> B
   A --> PIT["Point-in-time copies<br/>outside the replica set"]
   B --> PIT
   SHARED["Identity, DNS, and keys<br/>redundant in both sites"] --> A

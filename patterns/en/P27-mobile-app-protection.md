@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| Application | [P17 Customer identity and account protection](P17-customer-identity.md), [P07 API gateway and object level authorization](P07-api-security.md), [P11 Trusted software supply chain](P11-software-supply-chain.md) |
+| Application | [P17 Customer identity and account protection](P17-customer-identity.md), [P07 API gateway and object-level authorisation](P07-api-security.md), [P11 Trusted software supply chain](P11-software-supply-chain.md) |
 
 ## The problem
 
@@ -22,7 +22,7 @@ A mobile app is software you hand to the attacker. It can be decompiled to find 
 
 ## The design
 
-Keep secrets and decisions on the server: the app holds no shared API keys, every request carries a short-lived token bound to the device, and the backend enforces authorization and limits as if the app did not exist. Use platform attestation, such as Play Integrity and App Attest, so that the backend can tell your genuine app on a genuine device from a script or a modified copy, and step up or refuse when it cannot.
+Keep secrets and decisions on the server: the app holds no shared API keys, every request carries a short-lived token bound to the device, and the backend enforces authorisation and limits as if the app did not exist. Use platform attestation, such as Play Integrity and App Attest, so that the backend can tell your genuine app on a genuine device from a script or a modified copy, and step up or refuse when it cannot.
 
 Protect what the app keeps and sends: store tokens and keys in the platform keystore, keep sensitive data out of shared storage, logs, and screenshots, and use TLS with strict validation. Harden the app itself with obfuscation, tamper and hooking detection, and runtime protection for sensitive flows, test it against the OWASP MASVS before each major release, and watch the stores for clones that impersonate your brand.
 
@@ -46,7 +46,7 @@ flowchart LR
   `NIST IA-5` `NIST SC-12` `ISO A.8.28`
 - **Store data in the platform keystore:** Keep tokens and keys in the platform keystore, and keep sensitive data out of shared storage, logs, and backups.
   `NIST SC-28` `NIST SC-12` `CIS 3.11` `ISO A.8.24`
-- **Enforce every rule on the server:** Let the backend enforce authorization, limits, and business rules, whatever the app claims.
+- **Enforce every rule on the server:** Let the backend enforce authorisation, limits, and business rules, whatever the app claims.
   `NIST AC-3` `NIST SI-10` `CIS 16.10` `ISO A.8.26`
 
 ### Enhanced

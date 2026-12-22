@@ -28,8 +28,8 @@ Prepare the response itself: a plan with roles and decision rights, retainers wi
 
 ```mermaid
 flowchart LR
-  SYS["Systems, endpoints,<br/>cloud workloads"] -- "logs with synchronised clocks" --> PIPE["Log pipeline"]
-  PIPE --> EVI["Evidence store<br/>separate account, write once"]
+  SYS["Systems, endpoints,<br/>cloud workloads"] -- "logs with<br/>synchronised clocks" --> PIPE["Log pipeline"]
+  PIPE --> EVI["Evidence store<br/>separate account,<br/>write once"]
   PIPE --> SIEM["SIEM and detection"]
   SIEM -- "incident" --> IR["Incident response team"]
   IR --> CAP["Memory, disk,<br/>and cloud snapshots"]

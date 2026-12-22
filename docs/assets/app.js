@@ -51,6 +51,8 @@ const ui = (key) => {
 const num = (n) => String(n);
 const sep = () => (S.lang === 'ar' ? '، ' : ', ');
 const ltr = (s) => `<span dir="ltr">${esc(s)}</span>`;
+// A title breaks between its words, not after a hyphen inside one.
+const heading = (v) => esc(t(v)).replace(/\S+-\S+/g, '<span class="whole">$&</span>');
 const meta = () => S.data.meta;
 const other = () => (S.lang === 'ar' ? 'en' : 'ar');
 const gh = (folder, slug) => `${meta().project.repo}/blob/main/${folder}/${S.lang}/${slug}.md`;
@@ -701,7 +703,7 @@ function recommendationHtml(rec) {
   const next = rec.nextControls.length
     ? `<h3>${esc(ui('nextLevel'))}</h3><ul>${rec.nextControls.map((c) => `<li>${esc(t(c.name))}</li>`).join('')}</ul>`
     : '';
-  return `<li data-id="${p.id}"${S.fresh.has(p.id) ? ' class="fresh"' : ''}><details name="plist"><summary><span class="ptitle">${esc(t(p.title))}</span><span class="pdomain">${esc(t(meta().domains[p.domain]))}</span><span class="pid">${ltr(p.id)}</span><span class="pstatus pst-${rec.priority}">${esc(t(meta().priorities[rec.priority]))}</span></summary>
+  return `<li data-id="${p.id}"${S.fresh.has(p.id) ? ' class="fresh"' : ''}><details name="plist"><summary><span class="ptitle">${heading(p.title)}</span><span class="pdomain">${esc(t(meta().domains[p.domain]))}</span><span class="pid">${ltr(p.id)}</span><span class="pstatus pst-${rec.priority}">${esc(t(meta().priorities[rec.priority]))}</span></summary>
 <div class="pbody">
   <div class="pcol">
     <h3>${esc(ui('why'))}</h3>${listOf(rec.reasons)}
@@ -719,7 +721,7 @@ function recommendationHtml(rec) {
 function threatHtml(threat) {
   const refs = threat.refs.map(refLink).join(sep());
   const by = threat.addressedBy.map((id) => `<a href="#patterns/${id}">${ltr(id)}</a>`).join(sep());
-  return `<li><p class="ttitle" id="th-${threat.id}">${esc(t(threat.title))}</p><p class="tby">${esc(ui('threatsMitigated'))} ${by}</p><p class="tline">${refs}</p><p class="tline"><button type="button" class="mark-btn" data-threat="${threat.id}" aria-pressed="false" aria-describedby="th-${threat.id}">${esc(ui('showOnPlan'))}</button></p></li>`;
+  return `<li><p class="ttitle" id="th-${threat.id}">${heading(threat.title)}</p><p class="tby">${esc(ui('threatsMitigated'))} ${by}</p><p class="tline">${refs}</p><p class="tline"><button type="button" class="mark-btn" data-threat="${threat.id}" aria-pressed="false" aria-describedby="th-${threat.id}">${esc(ui('showOnPlan'))}</button></p></li>`;
 }
 
 function writeUrl() {
@@ -825,7 +827,7 @@ function viewIndex() {
       const list = S.data.patterns.filter((p) => p.domain === d);
       if (!list.length) return '';
       const rows = list
-        .map((p) => `<li><a href="#patterns/${p.id}">${esc(t(p.title))}</a><span class="inum">${ltr(p.id)}</span><p class="isum">${esc(t(p.summary))}</p></li>`)
+        .map((p) => `<li><a href="#patterns/${p.id}">${heading(p.title)}</a><span class="inum">${ltr(p.id)}</span><p class="isum">${esc(t(p.summary))}</p></li>`)
         .join('');
       return `<section class="igroup" aria-labelledby="d-${d}"><h2 id="d-${d}">${esc(t(m.domains[d]))}</h2><ul class="irows">${rows}</ul></section>`;
     })
@@ -859,7 +861,7 @@ function viewPattern(id) {
     .join('');
   main.innerHTML = `<article class="page pattern">
   <nav class="crumbs" aria-label="${esc(ui('crumbs'))}"><a href="#patterns">${esc(ui('navPatterns'))}</a><span aria-hidden="true">/</span><span aria-current="page">${ltr(p.id)}</span></nav>
-  <h1>${esc(t(p.title))}</h1>
+  <h1>${heading(p.title)}</h1>
   <div class="phead-body">
   <p class="lede">${esc(t(p.summary))}</p>
   <dl class="facts" aria-label="${esc(ui('atAGlance'))}">
@@ -912,6 +914,16 @@ function diagramChoice(p, width) {
   return { name, box: boxes[name], w: Math.round(w * scale), h: Math.round(h * scale), pan: w * scale > width + 1 };
 }
 
+// A drawing wider than its frame opens on its first box, not on an empty corner.
+function openAtStart(canvas) {
+  const boxes = [...canvas.querySelectorAll('.node')].map((node) => node.getBoundingClientRect());
+  const top = Math.min(...boxes.map((b) => b.top));
+  const first = boxes.find((b) => b.top - top < 30);
+  if (!first) return;
+  const frame = canvas.getBoundingClientRect();
+  canvas.scrollLeft += first.left + first.width / 2 - (frame.left + frame.width / 2);
+}
+
 function drawDiagram(p) {
   const figure = document.getElementById('diagram');
   const canvas = document.getElementById('diagram-canvas');
@@ -934,6 +946,7 @@ function drawDiagram(p) {
       if (!drawing) return;
       sized(drawing);
       drawing.setAttribute('aria-label', `${p.id} ${t(p.title)}`);
+      if (choice.pan) openAtStart(canvas);
     })
     .catch(() => {
       if (document.getElementById('diagram')) figure.hidden = true;

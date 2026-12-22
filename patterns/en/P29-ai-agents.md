@@ -31,7 +31,7 @@ flowchart LR
   U["User"] --> AG["AI agent"]
   SRC["Mail, documents, web pages<br/>untrusted input"] --> AG
   AG -- "tool call with the user's token" --> GW["Tool gateway<br/>policy, limits, rates"]
-  GW -- "allowed" --> TL["Narrow tools<br/>read one record, draft one reply"]
+  GW -- "allowed" --> TL["Narrow tools<br/>read one record,<br/>draft one reply"]
   GW -- "irreversible or high value" --> HUM["A person approves<br/>the exact action"]
   HUM --> TL
   TL -- "results checked" --> AG
@@ -102,6 +102,6 @@ flowchart LR
 
 ## References
 
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
+- [OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/)
 - [OWASP, Agentic AI: Threats and Mitigations](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/)
 - [Model Context Protocol, Security Best Practices](https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices)

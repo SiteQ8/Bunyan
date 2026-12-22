@@ -30,7 +30,7 @@
   ],
   "design": [
     {
-      "en": "Reduce first. Remove regulated data you do not need, and replace stored card numbers with tokens from a tokenization service or payment provider, so that fewer systems ever see the real data. Then build the enclave: a segmented network with its own firewalls and deny-by-default rules, administration only through jump hosts inside the enclave, separate identities or at least separate privileged groups, and its own logging and file integrity monitoring.",
+      "en": "Reduce first. Remove regulated data you do not need, and replace stored card numbers with tokens from a tokenisation service or payment provider, so that fewer systems ever see the real data. Then build the enclave: a segmented network with its own firewalls and deny-by-default rules, administration only through jump hosts inside the enclave, separate identities or at least separate privileged groups, and its own logging and file integrity monitoring.",
       "ar": "ابدأ بالتقليص، فاحذف البيانات الخاضعة للتنظيم التي لا تحتاج إليها، واستبدل أرقام البطاقات المخزنة برموز من خدمة استبدال بالرموز أو من مزود المدفوعات حتى يقل عدد الأنظمة التي ترى البيانات الحقيقية، ثم ابن النطاق المعزول بشبكة مقسمة لها جدران حمايتها وقواعد المنع الافتراضي، وبإدارة لا تجري إلا عبر خوادم قفز داخل النطاق، وبهويات منفصلة أو على الأقل بمجموعات صلاحيات حساسة منفصلة، مع سجلات خاصة به ومراقبة لسلامة الملفات."
     },
     {
@@ -158,7 +158,7 @@
       },
       "detail": {
         "en": "Apply a hardening baseline, remove unnecessary services, and restrict software on enclave systems to an allow list.",
-        "ar": "طبق إعدادات أساسية محصنة، وأزل الخدمات غير الضرورية، واقصر البرمجيات على أنظمة النطاق على قائمة سماح."
+        "ar": "طبق إعدادات أساسية محصنة، وأزل الخدمات غير الضرورية، ولا تسمح على أنظمة النطاق إلا بالبرمجيات المدرجة في قائمة سماح."
       },
       "nist": [
         "CM-6",
@@ -182,7 +182,7 @@
       },
       "detail": {
         "en": "Use a separate directory or tenant for the enclave, so that a compromise of the corporate directory does not grant access to it.",
-        "ar": "استخدم دليلا أو مستأجرا منفصلا للنطاق، حتى لا يمنح اختراق دليل المؤسسة وصولا إليه."
+        "ar": "استخدم دليلا أو بيئة سحابية منفصلة للنطاق، حتى لا يمنح اختراق دليل المؤسسة وصولا إليه."
       },
       "nist": [
         "AC-2",
@@ -197,11 +197,11 @@
       "level": "advanced",
       "name": {
         "en": "Use hardware-backed keys for regulated data",
-        "ar": "استخدم مفاتيح محمية بالأجهزة للبيانات الخاضعة للتنظيم"
+        "ar": "استخدم مفاتيح محمية بالعتاد للبيانات الخاضعة للتنظيم"
       },
       "detail": {
         "en": "Protect the keys for regulated data in hardware security modules, with dual control for key management.",
-        "ar": "احم مفاتيح البيانات الخاضعة للتنظيم في وحدات أمن الأجهزة، مع رقابة ثنائية على إدارة المفاتيح."
+        "ar": "احم مفاتيح البيانات الخاضعة للتنظيم في وحدات أمن العتاد، مع رقابة ثنائية على إدارة المفاتيح."
       },
       "nist": [
         "SC-12",
@@ -217,7 +217,7 @@
   ],
   "decisions": [
     {
-      "en": "Which systems are in scope, and which were taken out of scope by tokenization or outsourcing?",
+      "en": "Which systems are in scope, and which were taken out of scope by tokenisation or outsourcing?",
       "ar": "ما الأنظمة الداخلة في النطاق، وما الأنظمة التي خرجت منه بفضل الاستبدال بالرموز أو الإسناد الخارجي؟"
     },
     {
@@ -236,11 +236,11 @@
     },
     {
       "en": "Outsourcing card processing shrinks scope but moves trust to the provider, which must itself be assessed.",
-      "ar": "يقلص إسناد معالجة البطاقات إلى جهة خارجية النطاق، لكنه ينقل الثقة إلى المزود الذي يجب تقييمه هو أيضا."
+      "ar": "يقلص النطاق إسناد معالجة البطاقات إلى طرف خارجي، لكنه ينقل الثقة إلى المزود الذي يجب تقييمه هو أيضا."
     },
     {
       "en": "Every new connection a project asks for weakens the boundary, so review each one.",
-      "ar": "يضعف كل اتصال جديد يطلبه مشروع ما الحدود، لذا راجع كل طلب على حدة."
+      "ar": "يضعف الحدود كل اتصال جديد يطلبه مشروع ما، لذا راجع كل طلب على حدة."
     }
   ],
   "antipatterns": [

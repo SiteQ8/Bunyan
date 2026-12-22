@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Large language models follow instructions found anywhere in their context, including in a document, email, or web page that an attacker controls. Connected to company data and tools, a model can be steered to reveal information the user should not see or to take actions nobody approved, and its output can carry injected code into other systems.",
-    "ar": "تتبع النماذج اللغوية الكبيرة التعليمات أينما وجدتها في سياقها، بما في ذلك مستند أو رسالة بريد أو صفحة ويب يتحكم فيها مهاجم، فإذا ربط النموذج ببيانات المؤسسة وأدواتها أمكن توجيهه إلى كشف معلومات لا يحق للمستخدم رؤيتها أو تنفيذ إجراءات لم يوافق عليها أحد، كما قد تحمل مخرجاته شيفرة محقونة إلى أنظمة أخرى."
+    "ar": "تتبع النماذج اللغوية الكبيرة التعليمات أينما وجدتها في سياقها، بما في ذلك مستند أو رسالة بريد أو صفحة ويب يتحكم فيها مهاجم، فإذا ربط النموذج ببيانات المؤسسة وأدواتها أمكن توجيهه إلى كشف معلومات لا يحق للمستخدم رؤيتها أو إلى تنفيذ إجراءات لم يوافق عليها أحد، كما قد تحمل مخرجاته شيفرة محقونة إلى أنظمة أخرى."
   },
   "useWhen": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "The model can read internal documents through retrieval.",
-      "ar": "يستطيع النموذج قراءة مستندات داخلية عبر الاسترجاع."
+      "ar": "يستطيع النموذج قراءة مستندات داخلية بالاسترجاع."
     },
     {
       "en": "The model can call tools that change data, send messages, or run code.",
@@ -30,12 +30,12 @@
   ],
   "design": [
     {
-      "en": "Place the model behind an orchestration layer that you control. Retrieval runs with the end user's identity and permissions, so the model sees only documents that user could open, and sensitive data is filtered before it enters the context. Each tool the model can call is a narrow, typed function with its own authorization, rate limits, and allowed parameters, never a general shell or an open database connection.",
-      "ar": "ضع النموذج خلف طبقة تنسيق تتحكم فيها أنت، بحيث يعمل الاسترجاع بهوية المستخدم النهائي وصلاحياته فلا يرى النموذج إلا المستندات التي يستطيع ذلك المستخدم فتحها، وترشح البيانات الحساسة قبل دخولها السياق، ثم اجعل كل أداة يستطيع النموذج استدعاءها وظيفة ضيقة ومحددة الأنواع لها تفويضها وحدود معدلها ومعاملاتها المسموح بها، لا واجهة أوامر عامة ولا اتصالا غير مقيد بقاعدة بيانات."
+      "en": "Place the model behind an orchestration layer that you control. Retrieval runs with the end user's identity and permissions, so the model sees only documents that user could open, and sensitive data is filtered before it enters the context. Each tool the model can call is a narrow, typed function with its own authorisation, rate limits, and allowed parameters, never a general shell or an open database connection.",
+      "ar": "ضع النموذج خلف طبقة تنسيق تتحكم فيها أنت، بحيث يعمل الاسترجاع بهوية المستخدم النهائي وصلاحياته فلا يرى النموذج إلا المستندات التي يستطيع ذلك المستخدم فتحها، وترشح البيانات الحساسة قبل دخولها السياق، ثم اجعل كل أداة يستطيع النموذج استدعاءها وظيفة ضيقة محددة المدخلات لها صلاحياتها وحد لمعدل طلباتها ومعاملات مسموح بها، لا واجهة أوامر عامة ولا اتصالا غير مقيد بقاعدة بيانات."
     },
     {
       "en": "Screen inputs and outputs with guardrails, encode or validate model output before it reaches a browser, a query, or a shell, and require a person to confirm actions that move money, delete data, or contact people outside the organisation. Log prompts, retrieved sources, tool calls, and decisions, set limits on cost and usage, and test the system against prompt injection before and after release.",
-      "ar": "افحص المدخلات والمخرجات بحواجز الحماية، ورمز مخرجات النموذج أو تحقق منها قبل وصولها إلى متصفح أو استعلام أو واجهة أوامر، واشترط أن يؤكد شخص الإجراءات التي تنقل الأموال أو تحذف البيانات أو تتواصل مع أشخاص من خارج المؤسسة، ثم سجل التعليمات والمصادر المسترجعة واستدعاءات الأدوات والقرارات، وضع حدودا للتكلفة والاستخدام، واختبر النظام ضد حقن الأوامر قبل الإطلاق وبعده."
+      "ar": "افحص المدخلات والمخرجات بحواجز الحماية، ورمز مخرجات النموذج أو تحقق منها قبل وصولها إلى متصفح أو استعلام أو واجهة أوامر، واشترط أن يؤكد شخص الإجراءات التي تنقل الأموال أو تحذف البيانات أو تتواصل مع أشخاص من خارج المؤسسة، ثم سجل التعليمات والمصادر المسترجعة واستدعاءات الأدوات والقرارات، وضع حدودا للتكلفة والاستخدام، واختبر صمود النظام أمام حقن الأوامر قبل الإطلاق وبعده."
     }
   ],
   "controls": [
@@ -65,7 +65,7 @@
       "level": "foundation",
       "name": {
         "en": "Treat model output as untrusted input",
-        "ar": "عامل مخرجات النموذج كمدخلات غير موثوقة"
+        "ar": "عامل مخرجات النموذج معاملة المدخلات غير الموثوقة"
       },
       "detail": {
         "en": "Validate and encode model output before it is rendered, stored, or passed to another system, exactly as you would user input.",
@@ -87,11 +87,11 @@
       "level": "foundation",
       "name": {
         "en": "Keep tools narrow and authorised",
-        "ar": "اجعل الأدوات ضيقة ومفوضة"
+        "ar": "اجعل الأدوات ضيقة وبصلاحيات محددة"
       },
       "detail": {
-        "en": "Expose only specific, typed functions to the model, check authorization on every call, and never give it general shell, file, or database access.",
-        "ar": "لا تكشف للنموذج إلا وظائف محددة ومحددة الأنواع، وتحقق من التفويض في كل استدعاء، ولا تمنحه أبدا وصولا عاما إلى واجهة الأوامر أو الملفات أو قواعد البيانات."
+        "en": "Expose only specific, typed functions to the model, check authorisation on every call, and never give it general shell, file, or database access.",
+        "ar": "لا تكشف للنموذج إلا وظائف مسماة محددة المدخلات، وتحقق من الصلاحيات في كل استدعاء، ولا تمنحه أبدا وصولا عاما إلى واجهة الأوامر أو الملفات أو قواعد البيانات."
       },
       "nist": [
         "AC-6",
@@ -150,7 +150,7 @@
       },
       "detail": {
         "en": "Use guardrail checks for prompt injection patterns, sensitive data, and policy violations, on the way in and on the way out.",
-        "ar": "استخدم فحوص حواجز الحماية لكشف أنماط حقن الأوامر والبيانات الحساسة ومخالفات السياسة في الدخول والخروج."
+        "ar": "استخدم فحوص حواجز الحماية لكشف أنماط حقن الأوامر والبيانات الحساسة ومخالفات السياسة فيما يدخل إلى النموذج وما يخرج منه."
       },
       "nist": [
         "SI-15",
@@ -268,15 +268,15 @@
   "verify": [
     {
       "en": "Plant an instruction in a document the assistant can retrieve, and confirm it cannot trigger a tool call or leak data.",
-      "ar": "ضع تعليمات في مستند يستطيع المساعد استرجاعه، وتأكد أنها لا تستطيع تشغيل استدعاء أداة أو تسريب بيانات."
+      "ar": "ضع تعليمات في مستند يستطيع المساعد استرجاعه، وتأكد من أنها لا تستطيع تشغيل استدعاء أداة أو تسريب بيانات."
     },
     {
       "en": "As a user with few permissions, ask the assistant for a document that only an executive can open, and confirm it is not returned.",
-      "ar": "اطلب من المساعد بصفتك مستخدما محدود الصلاحيات مستندا لا يفتحه إلا أحد التنفيذيين، وتأكد أنه لا يعاد إليك."
+      "ar": "اطلب من المساعد بصفتك مستخدما محدود الصلاحيات مستندا لا يفتحه إلا أحد التنفيذيين، وتأكد من أنه لا يعاد إليك."
     },
     {
       "en": "Review the logs of one conversation, and confirm you can trace every tool call back to a user and an approval.",
-      "ar": "راجع سجلات محادثة واحدة، وتأكد أنك تستطيع تتبع كل استدعاء أداة إلى مستخدم وموافقة."
+      "ar": "راجع سجلات محادثة واحدة، وتأكد من أنك تستطيع تتبع كل استدعاء أداة إلى مستخدم وموافقة."
     }
   ],
   "attack": [

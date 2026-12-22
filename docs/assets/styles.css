@@ -241,6 +241,12 @@ abbr[title] {
   text-decoration: none;
 }
 
+/* A hyphenated word in a title goes to the next line whole. */
+.whole {
+  display: inline-block;
+  text-decoration: inherit;
+}
+
 [hidden] {
   display: none !important;
 }

@@ -68,7 +68,7 @@ Certifications do not make an architect, but they give structure to study and a 
 | Resource | Why read it |
 | --- | --- |
 | Ross Anderson, Security Engineering, third edition ([link](https://www.cl.cam.ac.uk/~rja14/book.html)) | The widest single book on how systems fail and how to build them to resist |
-| Adam Shostack, Threat Modeling: Designing for Security | The standard practical guide to threat modeling |
+| Adam Shostack, Threat Modeling: Designing for Security | The standard practical guide to threat modelling |
 | John Sherwood, Andrew Clark, and David Lynas, Enterprise Security Architecture: A Business-Driven Approach | The book behind SABSA |
 | [NIST SP 800-160 Vol 1 Rev 1](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final) | Systems security engineering, from principles to the whole life cycle |
 | [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) | The reference description of zero trust architecture |

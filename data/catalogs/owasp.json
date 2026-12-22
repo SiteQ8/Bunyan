@@ -4,7 +4,7 @@
     "API1:2023": {
       "name": {
         "en": "Broken Object Level Authorization",
-        "ar": "خلل التفويض على مستوى الكائن"
+        "ar": "خلل التحقق من الصلاحيات على مستوى الكائن"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/"
     },
@@ -18,7 +18,7 @@
     "API3:2023": {
       "name": {
         "en": "Broken Object Property Level Authorization",
-        "ar": "خلل التفويض على مستوى خصائص الكائن"
+        "ar": "خلل التحقق من الصلاحيات على مستوى خصائص الكائن"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa3-broken-object-property-level-authorization/"
     },
@@ -32,7 +32,7 @@
     "API5:2023": {
       "name": {
         "en": "Broken Function Level Authorization",
-        "ar": "خلل التفويض على مستوى الوظيفة"
+        "ar": "خلل التحقق من الصلاحيات على مستوى الوظيفة"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa5-broken-function-level-authorization/"
     },
@@ -46,7 +46,7 @@
     "API9:2023": {
       "name": {
         "en": "Improper Inventory Management",
-        "ar": "قصور حصر الواجهات البرمجية"
+        "ar": "قصور جرد الواجهات البرمجية"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa9-improper-inventory-management/"
     },
@@ -109,7 +109,7 @@
     "M3:2024": {
       "name": {
         "en": "Insecure Authentication/Authorization",
-        "ar": "ضعف المصادقة والتفويض"
+        "ar": "ضعف المصادقة والتحقق من الصلاحيات"
       },
       "url": "https://github.com/OWASP/www-project-mobile-top-10/blob/master/2023-risks/m3-insecure-authentication-authorization.md"
     },

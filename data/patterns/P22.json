@@ -8,11 +8,11 @@
   },
   "summary": {
     "en": "Tier your services by how long the business can live without them, run the critical ones across independent sites or regions with tested failover, and remove the single points of failure in identity, DNS, and connectivity that would take every site down at once.",
-    "ar": "صنف خدماتك حسب المدة التي تحتملها الأعمال دونها، وشغل الحرجة منها عبر مواقع أو مناطق مستقلة مع تحويل تلقائي مختبر، وأزل نقاط الفشل الوحيدة في الهوية وأسماء النطاقات والاتصال التي قد توقف كل المواقع دفعة واحدة."
+    "ar": "صنف خدماتك بحسب المدة التي تحتملها الأعمال دونها، وشغل الحرجة منها في مواقع أو مناطق مستقلة مع تحويل تلقائي مختبر، وأزل نقاط الفشل الوحيدة في الهوية وأسماء النطاقات والاتصال التي قد توقف كل المواقع دفعة واحدة."
   },
   "problem": {
     "en": "A second data centre or cloud region is often in the plan but not in practice: failover has never been run from end to end, the standby depends on the same identity provider, DNS, or network link as the primary, and replication copies corruption and ransomware as faithfully as good data. Regulators now expect critical services to stay within tolerances for disruption, and to show evidence that they can.",
-    "ar": "كثيرا ما يكون مركز البيانات الثاني أو المنطقة السحابية الثانية في الخطة وحدها، إذ لم ينفذ التحويل كاملا من أوله إلى آخره قط، ويعتمد الموقع الاحتياطي على مزود الهوية أو خدمة أسماء النطاقات أو وصلة الشبكة نفسها التي يعتمد عليها الموقع الرئيسي، بينما ينسخ التكرار الفساد وبرامج الفدية بالأمانة نفسها التي ينسخ بها البيانات السليمة، وتتوقع الجهات الرقابية اليوم أن تبقى الخدمات الحرجة ضمن حدود احتمال التعطل وأن تقدم دليلا على قدرتها على ذلك."
+    "ar": "كثيرا ما يكون مركز البيانات الثاني أو المنطقة السحابية الثانية في الخطة وحدها، إذ لم ينفذ التحويل كاملا من أوله إلى آخره قط، ويعتمد الموقع الاحتياطي على مزود الهوية أو خدمة أسماء النطاقات أو وصلة الشبكة نفسها التي يعتمد عليها الموقع الرئيسي، بينما ينقل النسخ المتماثل فساد البيانات وبرمجيات الفدية بالأمانة نفسها التي ينقل بها البيانات السليمة، وتتوقع الجهات الرقابية اليوم أن تبقى الخدمات الحرجة ضمن حدود احتمال التعطل وأن تقدم دليلا على قدرتها على ذلك."
   },
   "useWhen": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "en": "Protect replication from the failures it would spread: add delayed or point-in-time copies so that corruption and ransomware can be rolled back, and keep one copy outside the replicated set. Test failover and failback on a schedule, in production where possible, measure the real recovery times against the objectives, and keep capacity and DDoS protection sized for the whole load arriving at one site.",
-      "ar": "احم التكرار من الإخفاقات التي قد ينشرها، فأضف نسخا مؤخرة أو في نقاط زمنية حتى يمكن التراجع عن الفساد وبرامج الفدية، واحتفظ بنسخة واحدة خارج مجموعة التكرار، ثم اختبر التحويل والعودة وفق جدول وفي بيئة الإنتاج حيثما أمكن، وقارن أزمنة الاستعادة الفعلية بالأهداف، وأبق السعة والحماية من هجمات تعطيل الخدمة كافيتين لوصول الحمل كله إلى موقع واحد."
+      "ar": "احم النسخ المتماثل من الإخفاقات التي قد ينشرها، فأضف نسخا مؤخرة أو في نقاط زمنية حتى يمكن التراجع عن فساد البيانات وبرمجيات الفدية، واحتفظ بنسخة واحدة خارج مجموعة النسخ المتماثل، ثم اختبر التحويل والعودة وفق جدول وفي بيئة الإنتاج حيثما أمكن، وقارن أزمنة الاستعادة الفعلية بالأهداف، وأبق السعة والحماية من هجمات حجب الخدمة كافيتين لوصول الحمل كله إلى موقع واحد."
     }
   ],
   "controls": [
@@ -43,7 +43,7 @@
       "level": "foundation",
       "name": {
         "en": "Tier services by recovery objectives",
-        "ar": "صنف الخدمات حسب أهداف الاستعادة"
+        "ar": "صنف الخدمات بحسب أهداف الاستعادة"
       },
       "detail": {
         "en": "Agree recovery time and point objectives with the business for each service, and record them in the continuity plan.",
@@ -68,7 +68,7 @@
       },
       "detail": {
         "en": "Make identity, DNS, key management, and network links redundant, so that no one of them can stop every site.",
-        "ar": "اجعل الهوية وخدمة أسماء النطاقات وإدارة المفاتيح ووصلات الشبكة مكررة، حتى لا يستطيع أي منها إيقاف كل المواقع."
+        "ar": "اجعل الهوية وخدمة أسماء النطاقات وإدارة المفاتيح ووصلات الشبكة مكررة، حتى لا يوقف تعطل واحد منها كل المواقع."
       },
       "nist": [
         "CP-8",
@@ -83,11 +83,11 @@
       "level": "foundation",
       "name": {
         "en": "Protect against denial of service",
-        "ar": "احم من هجمات تعطيل الخدمة"
+        "ar": "احم الخدمات من هجمات حجب الخدمة"
       },
       "detail": {
         "en": "Use upstream DDoS protection sized for your peak, and rate limits in front of every public service.",
-        "ar": "استخدم حماية من هجمات تعطيل الخدمة لدى المزود تتسع لذروة حركتك، وحدودا للمعدل أمام كل خدمة عامة."
+        "ar": "استخدم حماية من هجمات حجب الخدمة لدى المزود تتسع لذروة حركتك، وحدا لمعدل الطلبات أمام كل خدمة عامة."
       },
       "nist": [
         "SC-5"
@@ -105,7 +105,7 @@
       },
       "detail": {
         "en": "Run the most critical services active-active, or with a warm standby, in an independent site or region.",
-        "ar": "شغل الخدمات الأكثر حرجا تشغيلا نشطا مزدوجا أو مع موقع احتياطي جاهز في موقع أو منطقة مستقلة."
+        "ar": "شغل الخدمات الأكثر حرجا تشغيلا نشطا مزدوجا، أو أبق لها احتياطيا جاهزا في موقع مستقل أو منطقة مستقلة."
       },
       "nist": [
         "CP-7",
@@ -120,11 +120,11 @@
       "level": "enhanced",
       "name": {
         "en": "Protect replication from corruption",
-        "ar": "احم التكرار من الفساد"
+        "ar": "احم النسخ المتماثل من فساد البيانات"
       },
       "detail": {
         "en": "Keep delayed or point-in-time copies alongside replication, so that corruption and ransomware can be rolled back.",
-        "ar": "احتفظ بنسخ مؤخرة أو في نقاط زمنية إلى جانب التكرار، حتى يمكن التراجع عن الفساد وبرامج الفدية."
+        "ar": "احتفظ بنسخ مؤخرة أو في نقاط زمنية إلى جانب النسخ المتماثل، حتى يمكن التراجع عن فساد البيانات وبرمجيات الفدية."
       },
       "nist": [
         "CP-9",
@@ -165,7 +165,7 @@
       },
       "detail": {
         "en": "For services that must not stop, remove the dependency on a single provider for hosting, DNS, or connectivity.",
-        "ar": "أزل للخدمات التي يجب ألا تتوقف الاعتماد على مزود واحد للاستضافة أو أسماء النطاقات أو الاتصال."
+        "ar": "لا تجعل الخدمات التي يجب ألا تتوقف معتمدة على مزود واحد للاستضافة أو أسماء النطاقات أو الاتصال."
       },
       "nist": [
         "SC-36",
@@ -206,7 +206,7 @@
     },
     {
       "en": "How far apart must the sites be, and do they share any provider, link, or dependency?",
-      "ar": "ما المسافة المطلوبة بين المواقع، وهل تتشارك أي مزود أو وصلة أو اعتمادية؟"
+      "ar": "ما المسافة المطلوبة بين المواقع، وهل تشترك في مزود أو وصلة أو اعتمادية؟"
     },
     {
       "en": "How will you fail back after a failover, and who decides to do it?",
@@ -216,11 +216,11 @@
   "tradeoffs": [
     {
       "en": "Active-active costs roughly twice as much and complicates data consistency, so keep it for the services that truly need it.",
-      "ar": "يكلف التشغيل النشط المزدوج ما يقارب الضعف ويعقد اتساق البيانات، لذا احصره في الخدمات التي تحتاج إليه فعلا."
+      "ar": "يكلف التشغيل النشط المزدوج ما يقارب الضعف ويعقد اتساق البيانات، لذا اقصره على الخدمات التي تحتاج إليه فعلا."
     },
     {
       "en": "Synchronous replication protects every transaction but limits distance and adds latency.",
-      "ar": "يحمي التكرار المتزامن كل معاملة، لكنه يحد المسافة ويضيف تأخيرا."
+      "ar": "يحمي النسخ المتماثل المتزامن كل معاملة، لكنه يحد المسافة ويضيف تأخيرا."
     },
     {
       "en": "Testing in production proves the design but carries the risk of the outage it rehearses.",
@@ -230,7 +230,7 @@
   "antipatterns": [
     {
       "en": "A standby site that has never taken real traffic.",
-      "ar": "موقع احتياطي لم يستقبل حركة حقيقية أبدا."
+      "ar": "موقع احتياطي لم يستقبل حركة حقيقية قط."
     },
     {
       "en": "Both sites depending on one identity provider or one DNS provider.",
@@ -238,7 +238,7 @@
     },
     {
       "en": "Replication treated as a backup.",
-      "ar": "معاملة التكرار كنسخة احتياطية."
+      "ar": "معاملة النسخ المتماثل كأنه نسخة احتياطية."
     }
   ],
   "verify": [
@@ -252,7 +252,7 @@
     },
     {
       "en": "Restore a point-in-time copy from before a simulated corruption, and confirm that the data is clean.",
-      "ar": "استعد نسخة من نقطة زمنية تسبق فسادا محاكى، وتأكد من سلامة البيانات."
+      "ar": "استعد نسخة من نقطة زمنية تسبق فسادا مفتعلا في البيانات، وتأكد من سلامتها."
     }
   ],
   "attack": [

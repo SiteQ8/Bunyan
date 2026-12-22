@@ -29,13 +29,13 @@ Access is to one application, never to a network segment. Sessions are short, de
 ```mermaid
 flowchart LR
   U["User and device"] --> PEP["Policy enforcement point<br/>identity-aware proxy"]
+  PEP --> A1["Application A"]
+  PEP --> A2["Application B"]
   PEP -- "request and context" --> PDP["Policy decision point"]
-  PDP -- "allow, deny, or step up" --> PEP
+  PDP -- "allow, deny,<br/>or step up" --> PEP
   IDP["Identity provider<br/>MFA"] --> PDP
   DEV["Device health<br/>and ownership"] --> PDP
   SIG["Risk signals and<br/>threat intelligence"] --> PDP
-  PEP --> A1["Application A"]
-  PEP --> A2["Application B"]
   PDP --> LOG["Decision log<br/>to the SIEM"]
 ```
 
@@ -63,7 +63,7 @@ flowchart LR
 
 - **Evaluate risk continuously:** Re-evaluate sessions when risk signals change, such as impossible travel, a new device, or a threat intelligence hit, and end the session or ask for stronger proof without waiting for it to expire.
   `NIST AC-12` `NIST IA-11` `NIST SI-4` `ISO A.8.16`
-- **Carry identity into the application:** Pass verified identity and context to the application so it can authorize each action, and keep authorization data in one place rather than copied into every application.
+- **Carry identity into the application:** Pass verified identity and context to the application so it can authorise each action, and keep authorisation data in one place rather than copied into every application.
   `NIST AC-3` `NIST AC-6` `NIST AC-24` `CIS 6.8` `ISO A.5.15` `ISO A.8.3`
 
 ## Decisions to record

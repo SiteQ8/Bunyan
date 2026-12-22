@@ -17,10 +17,10 @@ Short definitions of the terms used across Bunyan. Where a term matters most in 
 | **Attack surface** | Every point where an attacker could try to enter or extract data, including interfaces, accounts, and suppliers. |  |
 | **Attack tree** | A diagram that breaks an attacker's goal into the different ways of reaching it, so that defences can be placed where paths meet. |  |
 | **Authentication** | Proving that a person, device, or service is who it claims to be. | [P02](../patterns/en/P02-identity-control-plane.md) |
-| **Authorization** | Deciding whether an authenticated identity may perform a specific action on a specific resource. | [P07](../patterns/en/P07-api-security.md) |
+| **Authorisation** | Deciding whether an authenticated identity may perform a specific action on a specific resource. | [P07](../patterns/en/P07-api-security.md) |
 | **Blast radius** | How much an attacker could reach or damage from a single compromised account, system, or key. |  |
 | **Break-glass account** | An emergency account kept sealed for when normal administration fails, whose every use raises an alert. | [P03](../patterns/en/P03-tiered-privileged-access.md) |
-| **Build provenance** | Signed evidence of how, where, and from what source an artifact was built. | [P11](../patterns/en/P11-software-supply-chain.md) |
+| **Build provenance** | Signed evidence of how, where, and from what source an artefact was built. | [P11](../patterns/en/P11-software-supply-chain.md) |
 | **Business email compromise** | Fraud in which an attacker uses a spoofed or compromised mailbox to trick staff into paying money or sending data. | [P18](../patterns/en/P18-email-and-collaboration.md) |
 | **Certificate authority** | The service that issues and signs digital certificates, whose keys must be among the best protected in the organisation. | [P08](../patterns/en/P08-secrets-keys-workload-identity.md) |
 | **Chain of custody** | The record of who collected, handled, and stored a piece of evidence, and when, which lets it be trusted later. | [P24](../patterns/en/P24-forensic-readiness.md) |
@@ -40,7 +40,7 @@ Short definitions of the terms used across Bunyan. Where a term matters most in 
 | **Data residency** | The requirement that data be stored and processed only in a particular country or region. | [P30](../patterns/en/P30-sovereign-cloud.md) |
 | **DCSync** | An attack that pretends to be a domain controller and asks a real one to replicate password hashes to it. | [P31](../patterns/en/P31-identity-threat-detection.md) |
 | **Default deny** | A rule set in which nothing is allowed unless a rule explicitly permits it. | [P04](../patterns/en/P04-segmentation.md) |
-| **Defense in depth** | Layering independent controls so that the failure of one does not expose the asset. |  |
+| **Defence in depth** | Layering independent controls so that the failure of one does not expose the asset. |  |
 | **Demilitarized zone** | A network zone between an untrusted network and a trusted one, where connections from each side end. | [P13](../patterns/en/P13-ot-zones-and-conduits.md) |
 | **DMARC** | A DNS record that tells receiving mail servers what to do with messages that fail the SPF and DKIM checks for your domain, and where to send reports. | [P18](../patterns/en/P18-email-and-collaboration.md) |
 | **Dynamic application security testing** | Testing a running application from the outside, the way an attacker would, to find weaknesses that can be exploited. | [P28](../patterns/en/P28-secure-development.md) |
@@ -65,11 +65,11 @@ Short definitions of the terms used across Bunyan. Where a term matters most in 
 | **Least privilege** | Giving each identity only the access it needs, for only as long as it needs it. |  |
 | **Man in the browser** | Malware inside the browser that changes what the user sends or sees, while the connection itself stays secure. | [P32](../patterns/en/P32-transaction-signing.md) |
 | **Managed file transfer** | A platform that runs file exchanges with partners centrally, with authentication, encryption, scanning, and a record of every transfer. | [P26](../patterns/en/P26-partner-data-exchange.md) |
-| **Microsegmentation** | Segmentation applied to individual workloads, so that each one can reach only its named dependencies. | [P04](../patterns/en/P04-segmentation.md) |
+| **Micro-segmentation** | Segmentation applied to individual workloads, so that each one can reach only its named dependencies. | [P04](../patterns/en/P04-segmentation.md) |
 | **Model Context Protocol** | An open protocol that connects AI applications to tools and data sources through servers that expose them. | [P29](../patterns/en/P29-ai-agents.md) |
 | **Multi-factor authentication** | Authentication that requires two or more different kinds of evidence, such as something you have and something you know. | [P02](../patterns/en/P02-identity-control-plane.md) |
 | **Mutual TLS** | A TLS connection in which both sides present certificates, so each authenticates the other. | [P07](../patterns/en/P07-api-security.md) |
-| **Object level authorization** | Checking, for every request, that the caller may access the specific record it names. | [P07](../patterns/en/P07-api-security.md) |
+| **Object-level authorisation** | Checking, for every request, that the caller may access the specific record it names. | [P07](../patterns/en/P07-api-security.md) |
 | **Passkey** | A FIDO2 credential bound to a device and a website, which cannot be phished or reused on another site. | [P02](../patterns/en/P02-identity-control-plane.md) |
 | **Phishing-resistant MFA** | MFA that an attacker cannot relay through a fake site, such as passkeys, security keys, or smart cards. | [P02](../patterns/en/P02-identity-control-plane.md) |
 | **Policy decision point** | The component that evaluates a request against policy and signals and returns allow or deny. | [P01](../patterns/en/P01-zero-trust-access.md) |
@@ -97,11 +97,11 @@ Short definitions of the terms used across Bunyan. Where a term matters most in 
 | **Software composition analysis** | Analysis of the third-party components in an application for known vulnerabilities and licence issues. | [P28](../patterns/en/P28-secure-development.md) |
 | **Software supply chain** | Everything that goes into building and delivering software, including code, dependencies, tools, and pipelines. | [P11](../patterns/en/P11-software-supply-chain.md) |
 | **Static application security testing** | Analysis of source code for security weaknesses without running it, usually on every pull request. | [P28](../patterns/en/P28-secure-development.md) |
-| **STRIDE** | A threat modeling mnemonic for spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege. |  |
+| **STRIDE** | A threat modelling mnemonic for spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege. |  |
 | **Threat intelligence** | Information about attackers, their methods, and their targets, used to set priorities for defence. |  |
 | **Threat model** | A structured description of what can go wrong with a system and what is being done about it. |  |
 | **Tiered administration** | Separating administrative accounts and devices by the value of what they manage, so that credentials never flow downward. | [P03](../patterns/en/P03-tiered-privileged-access.md) |
-| **Tokenization** | Replacing a sensitive value, such as a card number, with a token that is useless to an attacker. | [P15](../patterns/en/P15-regulated-enclave.md) |
+| **Tokenisation** | Replacing a sensitive value, such as a card number, with a token that is useless to an attacker. | [P15](../patterns/en/P15-regulated-enclave.md) |
 | **Transaction signing** | Approving a transaction with a key that signs its exact details, such as the amount and the payee, so that the approval cannot be reused for anything else. | [P32](../patterns/en/P32-transaction-signing.md) |
 | **Trust boundary** | A point where data or control passes between parts of a system that trust each other differently. |  |
 | **Unidirectional gateway** | A device that physically allows data to flow in one direction only. | [P13](../patterns/en/P13-ot-zones-and-conduits.md) |

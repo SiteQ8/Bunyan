@@ -44,11 +44,23 @@ export function wrap(text, width, size, factor = FACTOR.en) {
     }
   };
   for (const word of String(text).split(/\s+/)) {
-    // A word too long for the line breaks after its hyphens, as in print.
-    const pieces = word.length > max && word.includes('-') ? word.split(/(?<=-)/) : [word];
+    // A word breaks after its hyphens, as in print, when it is too long for a
+    // line or would leave a very short line before it.
+    const stub = line.length > 0 && line.length <= max / 3 && line.length + 1 + word.length > max;
+    const pieces = word.includes('-') && (word.length > max || stub) ? word.split(/(?<=-)/) : [word];
     pieces.forEach((piece, i) => put(piece, i > 0));
   }
   if (line) lines.push(line);
+  // A last line of one short word takes a word from the line above it, unless
+  // that would leave the line above shorter still.
+  while (lines.length > 1) {
+    const last = lines.at(-1);
+    const cut = lines.at(-2).lastIndexOf(' ');
+    const above = lines.at(-2).slice(0, Math.max(0, cut));
+    const below = `${lines.at(-2).slice(cut + 1)} ${last}`;
+    if (last.length > max / 3 || below.length > max || above.length < below.length * 0.6) break;
+    lines.splice(-2, 2, above, below);
+  }
   return lines;
 }
 

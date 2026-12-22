@@ -84,11 +84,11 @@
       "level": "foundation",
       "name": {
         "en": "Inventory privileged accounts",
-        "ar": "احصر حسابات الصلاحيات الحساسة"
+        "ar": "اجرد حسابات الصلاحيات الحساسة"
       },
       "detail": {
         "en": "Keep an inventory of every privileged account, human and service, with an owner, and remove the ones nobody can justify.",
-        "ar": "احتفظ بسجل حصر لكل حساب ذي صلاحيات حساسة، بشريا كان أو حساب خدمة، مع مالك لكل منها، وأزل الحسابات التي لا يستطيع أحد تبريرها."
+        "ar": "احتفظ بسجل جرد لحسابات الصلاحيات الحساسة كلها، بشرية كانت أم حسابات خدمة، مع مالك لكل منها، وأزل الحسابات التي لا يستطيع أحد تبريرها."
       },
       "nist": [
         "AC-2"
@@ -259,11 +259,11 @@
     },
     {
       "en": "Try to sign in with a tier zero account on an ordinary workstation, and confirm it is blocked and alerted.",
-      "ar": "جرب الدخول بحساب من الطبقة الصفرية على محطة عمل عادية، وتأكد أنه يمنع ويطلق تنبيها."
+      "ar": "جرب الدخول بحساب من الطبقة الصفرية على محطة عمل عادية، وتأكد من أنه يمنع ويطلق تنبيها."
     },
     {
       "en": "Pick a recorded privileged session and confirm you can see who did what, on which system, and when.",
-      "ar": "اختر جلسة مسجلة لصلاحية حساسة وتأكد أنك تستطيع معرفة من فعل ماذا وعلى أي نظام ومتى."
+      "ar": "اختر جلسة مسجلة لصلاحية حساسة وتأكد من أنك تستطيع معرفة من فعل ماذا وعلى أي نظام ومتى."
     }
   ],
   "attack": [

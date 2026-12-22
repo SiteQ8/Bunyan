@@ -432,7 +432,7 @@
       },
       "because": {
         "en": "SaaS products are secured mostly through identity and configuration.",
-        "ar": "تؤمن الخدمات السحابية الجاهزة في معظمها عبر الهوية والإعدادات."
+        "ar": "يقوم تأمين الخدمات السحابية الجاهزة في معظمه على الهوية والإعدادات."
       }
     },
     {
@@ -469,7 +469,7 @@
       },
       "because": {
         "en": "An outside provider administers it, so their access must be brokered, recorded, and granted per task.",
-        "ar": "يديره مزود خارجي، فيجب أن يمر وصوله عبر وسيط وأن يسجل ويمنح لكل مهمة."
+        "ar": "يديره مزود خارجي، فيجب أن يمر وصوله عبر وسيط وأن يسجل وأن يمنح لكل مهمة على حدة."
       }
     },
     {
@@ -551,7 +551,7 @@
       "when": "always",
       "because": {
         "en": "Ransomware does not check how important a system is before it encrypts it.",
-        "ar": "لا يتحقق برنامج الفدية من أهمية النظام قبل أن يشفره."
+        "ar": "لا تتحقق برمجية الفدية من أهمية النظام قبل أن تشفره."
       }
     },
     {
@@ -641,7 +641,7 @@
       "when": "always",
       "because": {
         "en": "Zero trust access is worth planning even before anyone connects from outside.",
-        "ar": "يستحق الوصول وفق انعدام الثقة التخطيط له حتى قبل أن يتصل أحد من الخارج."
+        "ar": "يستحق الوصول وفق انعدام الثقة أن تخطط له حتى قبل أن يتصل أحد من الخارج."
       }
     },
     {
@@ -718,8 +718,8 @@
         ]
       },
       "because": {
-        "en": "Its clients call APIs, and authorization flaws are the most common way data leaks from them.",
-        "ar": "يستدعي عملاؤه واجهات برمجية، وثغرات التفويض أكثر طرق تسرب البيانات منها شيوعا."
+        "en": "Its clients call APIs, and authorisation flaws are the most common way data leaks from them.",
+        "ar": "يستدعي عملاؤه واجهات برمجية، وثغرات التحقق من الصلاحيات أكثر طرق تسرب البيانات منها شيوعا."
       }
     },
     {
@@ -971,7 +971,7 @@
       },
       "because": {
         "en": "Isolating regulated data in an enclave shrinks the scope of the strictest controls.",
-        "ar": "يقلص عزل البيانات الخاضعة للتنظيم في نطاق معزول نطاق أشد الضوابط."
+        "ar": "يحصر عزل البيانات الخاضعة للتنظيم أشد الضوابط في أقل عدد من الأنظمة."
       }
     },
     {
@@ -1070,7 +1070,7 @@
       },
       "because": {
         "en": "Payment fraud through spoofed and compromised email targets financial institutions first.",
-        "ar": "يستهدف الاحتيال في المدفوعات عبر البريد المنتحل والمخترق المؤسسات المالية أولا."
+        "ar": "يستهدف الاحتيال في المدفوعات بالبريد المنتحل أو المخترق المؤسسات المالية أولا."
       }
     },
     {
@@ -1141,7 +1141,7 @@
       "when": "always",
       "because": {
         "en": "Every environment carries known vulnerabilities, and fixing first the ones being exploited is how teams keep up.",
-        "ar": "تحمل كل بيئة ثغرات معروفة، وإصلاح المستغل منها أولا هو ما يمكن الفرق من المواكبة."
+        "ar": "تحمل كل بيئة ثغرات معروفة، وإصلاح المستغل منها أولا هو ما يتيح للفرق أن تواكبها."
       }
     },
     {
@@ -1156,7 +1156,7 @@
       },
       "because": {
         "en": "Attackers scan anything reachable from outside within hours of a new vulnerability, so exposure has to be known and closed fast.",
-        "ar": "يفحص المهاجمون كل ما يمكن الوصول إليه من الخارج خلال ساعات من ظهور أي ثغرة جديدة، لذا يجب أن يكون الانكشاف معروفا ويغلق بسرعة."
+        "ar": "يفحص المهاجمون كل ما يمكن الوصول إليه من الخارج خلال ساعات من ظهور أي ثغرة جديدة، لذا يجب أن يعرف الانكشاف وأن يغلق سريعا."
       }
     },
     {
@@ -1170,7 +1170,7 @@
       },
       "because": {
         "en": "The business cannot tolerate an outage, so a second site must be ready to take over, not built after the failure.",
-        "ar": "لا تحتمل الأعمال أي تعطل، لذا يجب أن يكون موقع ثان جاهزا لتولي العمل، لا أن يبنى بعد الإخفاق."
+        "ar": "لا تحتمل الأعمال أي تعطل، لذا يجب أن يكون موقع ثان جاهزا لتولي العمل، لا أن يبنى بعد وقوع العطل."
       }
     },
     {
@@ -1199,7 +1199,7 @@
       },
       "because": {
         "en": "The data must stay secret for years, and traffic recorded today could be decrypted once quantum computers arrive.",
-        "ar": "يجب أن تبقى البيانات سرية لسنوات، وقد يفك تشفير الحركة المسجلة اليوم حين تصل الحواسيب الكمية."
+        "ar": "يجب أن تبقى البيانات سرية سنوات طويلة، وقد يفك تشفير الحركة المسجلة اليوم حين تصل الحواسيب الكمية."
       }
     },
     {
@@ -1267,7 +1267,7 @@
       },
       "because": {
         "en": "The system relies on SaaS, and its security depends on how each tenant is set up.",
-        "ar": "يعتمد النظام على الخدمات السحابية الجاهزة، ويتوقف أمنه على طريقة إعداد كل مستأجر."
+        "ar": "يعتمد النظام على الخدمات السحابية الجاهزة، ويتوقف أمنه على إعداد بيئتك في كل منها."
       }
     },
     {
@@ -1290,7 +1290,7 @@
       },
       "because": {
         "en": "Sensitive data lives in SaaS tenants, where one wrong sharing setting exposes it to anyone.",
-        "ar": "تقيم البيانات الحساسة في مستأجري الخدمات السحابية، حيث يكفي إعداد مشاركة خاطئ واحد لكشفها لأي شخص."
+        "ar": "توجد البيانات الحساسة في بيئاتك لدى الخدمات السحابية، ويكفي إعداد مشاركة واحد خاطئ ليراها أي شخص."
       }
     },
     {
@@ -1326,7 +1326,7 @@
       },
       "because": {
         "en": "Payment and customer files move between institutions, where a file changed in transit becomes fraud.",
-        "ar": "تنتقل ملفات المدفوعات والعملاء بين المؤسسات، حيث يتحول الملف المعدل أثناء نقله إلى احتيال."
+        "ar": "تنتقل ملفات المدفوعات والعملاء بين المؤسسات، وأي ملف يعدل أثناء نقله يتحول إلى احتيال."
       }
     },
     {
@@ -1389,7 +1389,7 @@
       },
       "because": {
         "en": "Your teams write code, so weaknesses and secrets are best caught where they are introduced.",
-        "ar": "تكتب فرقك الشيفرة، لذا يكتشف الضعف والأسرار على أفضل وجه حيث تضاف."
+        "ar": "تكتب فرقك الشيفرة، وأفضل وقت لاكتشاف نقاط الضعف والأسرار فيها هو وقت إضافتها."
       }
     },
     {
@@ -1412,7 +1412,7 @@
       },
       "because": {
         "en": "Code written in house is exposed to outsiders, so each change must be checked before it ships.",
-        "ar": "تنكشف الشيفرة المكتوبة داخليا لجهات خارجية، لذا يجب فحص كل تغيير قبل إطلاقه."
+        "ar": "تتعرض الشيفرة المكتوبة داخليا لمن هم خارج المؤسسة، لذا يجب فحص كل تغيير قبل إطلاقه."
       }
     },
     {
@@ -1426,7 +1426,7 @@
       },
       "because": {
         "en": "The assistant can act through tools, and any text it reads could steer those actions.",
-        "ar": "يستطيع المساعد التصرف عبر الأدوات، وقد يوجه أي نص يقرؤه تلك التصرفات."
+        "ar": "يستطيع المساعد التصرف بالأدوات، وقد يوجه أي نص يقرؤه تلك التصرفات."
       }
     },
     {
@@ -1620,7 +1620,7 @@
       "id": "account-takeover",
       "title": {
         "en": "Account takeover with phished, sprayed, or reused credentials",
-        "ar": "الاستيلاء على الحسابات ببيانات دخول مصطادة أو مخمنة بالرش أو معاد استخدامها"
+        "ar": "الاستيلاء على الحسابات ببيانات دخول سرقت بالتصيد أو خمنت أو أعيد استخدامها"
       },
       "refs": [
         "T1566",
@@ -1765,7 +1765,7 @@
       "id": "ransomware",
       "title": {
         "en": "Ransomware that destroys the backups first",
-        "ar": "برنامج فدية يدمر النسخ الاحتياطية أولا"
+        "ar": "برمجية فدية تدمر النسخ الاحتياطية أولا"
       },
       "refs": [
         "T1486",
@@ -1826,7 +1826,7 @@
       "id": "unpatched-exposure",
       "title": {
         "en": "Known vulnerabilities left open on exposed systems",
-        "ar": "ثغرات معروفة لم تسد على أنظمة مكشوفة"
+        "ar": "ثغرات معروفة لم تسد في أنظمة مكشوفة"
       },
       "refs": [
         "T1595.002",
@@ -1849,7 +1849,7 @@
       "id": "denial-of-service",
       "title": {
         "en": "Denial of service against customer channels",
-        "ar": "تعطيل الخدمة في قنوات العملاء"
+        "ar": "حجب الخدمة عن قنوات العملاء"
       },
       "refs": [
         "T1498"
@@ -1976,7 +1976,7 @@
       "id": "llm-data-exposure",
       "title": {
         "en": "Sensitive data exposed through retrieval or model output",
-        "ar": "كشف بيانات حساسة عبر الاسترجاع أو مخرجات النموذج"
+        "ar": "انكشاف بيانات حساسة في الاسترجاع أو في مخرجات النموذج"
       },
       "refs": [
         "LLM02:2025",
@@ -1997,7 +1997,7 @@
       "id": "ot-remote-access",
       "title": {
         "en": "Remote access into control systems from IT or from vendors",
-        "ar": "الوصول البعيد إلى أنظمة التحكم من تقنية المعلومات أو من الموردين"
+        "ar": "الوصول عن بعد إلى أنظمة التحكم من شبكة تقنية المعلومات أو من الموردين"
       },
       "refs": [
         "T0822",
@@ -2138,7 +2138,7 @@
       "id": "mfa-fatigue",
       "title": {
         "en": "MFA fatigue and one-time codes relayed by an attacker",
-        "ar": "إغراق طلبات المصادقة متعددة العوامل وتمرير الرموز المؤقتة عبر مهاجم وسيط"
+        "ar": "إغراق المستخدم بطلبات المصادقة، ومهاجم وسيط يمرر الرموز المؤقتة"
       },
       "refs": [
         "T1621",
@@ -2264,7 +2264,7 @@
       "id": "vulnerable-code",
       "title": {
         "en": "Vulnerable code and components shipped to production",
-        "ar": "شيفرة ومكونات ضعيفة تصل إلى بيئة الإنتاج"
+        "ar": "شيفرة ومكونات فيها ثغرات تصل إلى بيئة الإنتاج"
       },
       "refs": [
         "T1190",
@@ -2411,7 +2411,7 @@
       "id": "blinding",
       "title": {
         "en": "Attackers switching off logging to hide",
-        "ar": "تعطيل المهاجمين للسجلات ليختفوا"
+        "ar": "تعطيل المهاجمين للسجلات للتخفي"
       },
       "refs": [
         "T1685.002",
@@ -2501,7 +2501,7 @@
       "egress": {
         "label": {
           "en": "Exit through the egress proxy",
-          "ar": "الخروج عبر وكيل الحركة الصادرة"
+          "ar": "الخروج عبر الخادم الوسيط للحركة الصادرة"
         },
         "pattern": "P05"
       }
@@ -2516,7 +2516,7 @@
             },
             "label": {
               "en": "Front door: CDN, WAF, DDoS protection",
-              "ar": "الباب الأمامي: توزيع المحتوى وجدار الحماية والحماية من تعطيل الخدمة"
+              "ar": "الباب الأمامي: توزيع المحتوى وجدار حماية التطبيقات والحماية من حجب الخدمة"
             },
             "pattern": "P05",
             "when": {
@@ -2561,7 +2561,7 @@
             },
             "label": {
               "en": "Vendor door: brokered, recorded sessions",
-              "ar": "باب الموردين: جلسات عبر وسيط ومسجلة"
+              "ar": "باب الموردين: جلسات مسجلة عبر وسيط"
             },
             "pattern": "P01",
             "when": {
@@ -2611,7 +2611,7 @@
               {
                 "label": {
                   "en": "Reverse proxy and WAF",
-                  "ar": "الوكيل العكسي وجدار الحماية"
+                  "ar": "الوسيط العكسي وجدار حماية التطبيقات"
                 },
                 "pattern": "P05"
               },
@@ -2647,8 +2647,8 @@
               },
               {
                 "label": {
-                  "en": "Object level authorization",
-                  "ar": "التفويض على مستوى الكائن"
+                  "en": "Object-level authorisation",
+                  "ar": "التحقق من الصلاحيات على كل كائن"
                 },
                 "pattern": "P07"
               },
@@ -2678,7 +2678,7 @@
               },
               {
                 "label": {
-                  "en": "Tokenization",
+                  "en": "Tokenisation",
                   "ar": "الاستبدال بالرموز"
                 },
                 "pattern": "P09",
@@ -2766,7 +2766,7 @@
             },
             "label": {
               "en": "Front door: gateway, WAF, rate limits",
-              "ar": "الباب الأمامي: البوابة وجدار الحماية وحدود المعدل"
+              "ar": "الباب الأمامي: البوابة وجدار حماية التطبيقات وحدود الطلبات"
             },
             "pattern": "P05",
             "when": {
@@ -2811,7 +2811,7 @@
             },
             "label": {
               "en": "Vendor door: brokered, recorded sessions",
-              "ar": "باب الموردين: جلسات عبر وسيط ومسجلة"
+              "ar": "باب الموردين: جلسات مسجلة عبر وسيط"
             },
             "pattern": "P01",
             "when": {
@@ -2875,7 +2875,7 @@
               {
                 "label": {
                   "en": "Rate and quota limits",
-                  "ar": "حدود المعدل والحصص"
+                  "ar": "حدود الطلبات والحصص"
                 },
                 "pattern": "P07"
               }
@@ -2891,8 +2891,8 @@
             "fixtures": [
               {
                 "label": {
-                  "en": "Authorization component",
-                  "ar": "مكون التفويض"
+                  "en": "Authorisation component",
+                  "ar": "مكون التحقق من الصلاحيات"
                 },
                 "pattern": "P07"
               },
@@ -2929,7 +2929,7 @@
               },
               {
                 "label": {
-                  "en": "Tokenization",
+                  "en": "Tokenisation",
                   "ar": "الاستبدال بالرموز"
                 },
                 "pattern": "P09",
@@ -3043,7 +3043,7 @@
             },
             "label": {
               "en": "Vendor door: brokered, recorded sessions",
-              "ar": "باب الموردين: جلسات عبر وسيط ومسجلة"
+              "ar": "باب الموردين: جلسات مسجلة عبر وسيط"
             },
             "pattern": "P01",
             "when": {
@@ -3068,7 +3068,7 @@
             },
             "label": {
               "en": "Front door: WAF and DDoS protection",
-              "ar": "الباب الأمامي: جدار الحماية والحماية من تعطيل الخدمة"
+              "ar": "الباب الأمامي: جدار حماية التطبيقات والحماية من حجب الخدمة"
             },
             "pattern": "P05",
             "when": {
@@ -3262,7 +3262,7 @@
             },
             "label": {
               "en": "Vendor door: brokered, recorded sessions",
-              "ar": "باب الموردين: جلسات عبر وسيط ومسجلة"
+              "ar": "باب الموردين: جلسات مسجلة عبر وسيط"
             },
             "pattern": "P01",
             "when": {
@@ -3316,7 +3316,7 @@
             "fixtures": [
               {
                 "label": {
-                  "en": "Masking and tokenization",
+                  "en": "Masking and tokenisation",
                   "ar": "التعتيم والاستبدال بالرموز"
                 },
                 "pattern": "P09"
@@ -3469,7 +3469,7 @@
             },
             "label": {
               "en": "Front door: WAF and DDoS protection",
-              "ar": "الباب الأمامي: جدار الحماية والحماية من تعطيل الخدمة"
+              "ar": "الباب الأمامي: جدار حماية التطبيقات والحماية من حجب الخدمة"
             },
             "pattern": "P05",
             "when": {
@@ -3617,7 +3617,7 @@
             },
             "label": {
               "en": "Front door: WAF and rate limits",
-              "ar": "الباب الأمامي: جدار الحماية وحدود المعدل"
+              "ar": "الباب الأمامي: جدار حماية التطبيقات وحدود الطلبات"
             },
             "pattern": "P05",
             "when": {
@@ -3647,7 +3647,7 @@
             },
             "label": {
               "en": "Vendor door: brokered, recorded sessions",
-              "ar": "باب الموردين: جلسات عبر وسيط ومسجلة"
+              "ar": "باب الموردين: جلسات مسجلة عبر وسيط"
             },
             "pattern": "P01",
             "when": {
@@ -3678,7 +3678,7 @@
               {
                 "label": {
                   "en": "Rate and cost limits",
-                  "ar": "حدود المعدل والتكلفة"
+                  "ar": "حدود الطلبات والتكلفة"
                 },
                 "pattern": "P14"
               }
@@ -3781,7 +3781,7 @@
           {
             "label": {
               "en": "Typed, authorised calls",
-              "ar": "استدعاءات محددة ومفوضة"
+              "ar": "استدعاءات محددة ومصرح بها"
             },
             "pattern": "P14"
           },
@@ -3821,8 +3821,8 @@
         "ar": "حواجز حماية سحابية"
       },
       "P07": {
-        "en": "API gateway and authorization",
-        "ar": "بوابة الواجهات والتفويض"
+        "en": "API gateway and authorisation",
+        "ar": "بوابة الواجهات والتحقق من الصلاحيات"
       },
       "P08": {
         "en": "Keys, secrets, and workload identity",
@@ -3886,7 +3886,7 @@
       },
       "P23": {
         "en": "Crypto inventory and post-quantum plan",
-        "ar": "حصر التشفير وخطة ما بعد الكم"
+        "ar": "جرد التشفير وخطة ما بعد الحوسبة الكمية"
       },
       "P24": {
         "en": "Evidence kept for investigations",
@@ -3894,7 +3894,7 @@
       },
       "P25": {
         "en": "SaaS tenant guardrails",
-        "ar": "ضوابط مستأجري الخدمات السحابية"
+        "ar": "ضوابط بيئات الخدمات السحابية"
       },
       "P26": {
         "en": "Managed exchange with partners",

@@ -1,8 +1,8 @@
 [العربية](../ar/04-threat-modeling.md)
 
-# Threat modeling for architects
+# Threat modelling for architects
 
-Threat modeling is a structured way of asking what can go wrong with a system while acting on the answer is still cheap. For an architect it is not a separate activity. It is how a design gets its requirements, and how you show that the design meets them.
+Threat modelling is a structured way of asking what can go wrong with a system while acting on the answer is still cheap. For an architect it is not a separate activity. It is how a design gets its requirements, and how you show that the design meets them.
 
 ## Four questions
 
@@ -28,9 +28,9 @@ STRIDE is the most widely used way to generate threats. Walk through each elemen
 | Spoofing | Authentication | Strong authentication, mutual TLS, and signed tokens |
 | Tampering | Integrity | Signing, input validation, and integrity monitoring |
 | Repudiation | Accountability | Logs that the actor cannot change |
-| Information disclosure | Confidentiality | Encryption, authorization, and data minimisation |
+| Information disclosure | Confidentiality | Encryption, authorisation, and data minimisation |
 | Denial of service | Availability | Rate limits, capacity, isolation, and recovery |
-| Elevation of privilege | Authorization | Least privilege, isolation, and complete mediation |
+| Elevation of privilege | Authorisation | Least privilege, isolation, and complete mediation |
 
 Other methods answer the same question from different angles:
 
@@ -56,8 +56,8 @@ A threat model is good enough when every element that crosses a trust boundary w
 
 ## Common mistakes
 
-- Modeling after the system is built, when changes are expensive.
-- Modeling at the level of code, which produces hundreds of findings and no design decisions.
+- Modelling after the system is built, when changes are expensive.
+- Modelling at the level of code, which produces hundreds of findings and no design decisions.
 - Leaving out administration, pipelines, and third parties.
 - Producing a document that nobody follows up.
 

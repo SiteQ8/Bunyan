@@ -99,5 +99,5 @@ flowchart LR
 ## References
 
 - [CISA #StopRansomware guide](https://www.cisa.gov/stopransomware/ransomware-guide)
-- [NIST SP 800-34 Rev 1, contingency planning guide](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)
-- [NIST SP 800-160 Vol 2 Rev 1, developing cyber-resilient systems](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final)
+- [NIST SP 800-34 Rev 1, Contingency Planning Guide for Federal Information Systems](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)
+- [NIST SP 800-160 Vol 2 Rev 1, Developing Cyber-Resilient Systems](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final)

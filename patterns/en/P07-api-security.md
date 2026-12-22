@@ -2,7 +2,7 @@
 
 [العربية](../ar/P07-api-security.md)
 
-# P07 API gateway and object level authorization
+# P07 API gateway and object-level authorisation
 
 > Expose APIs only through a gateway that authenticates every caller and enforces limits, and make the API itself check, for every object, that the caller is allowed to touch it.
 
@@ -12,7 +12,7 @@
 
 ## The problem
 
-APIs expose business logic directly, and the most damaging API flaws are authorization flaws, such as changing an account number in a request and receiving someone else's data. Gateways catch unauthenticated and abusive traffic, but only the service knows who owns each object.
+APIs expose business logic directly, and the most damaging API flaws are authorisation flaws, such as changing an account number in a request and receiving someone else's data. Gateways catch unauthenticated and abusive traffic, but only the service knows who owns each object.
 
 ## Use it when
 
@@ -22,16 +22,16 @@ APIs expose business logic directly, and the most damaging API flaws are authori
 
 ## The design
 
-Publish APIs through a gateway that validates OAuth 2.0 access tokens or mutual TLS client certificates, rejects requests that do not match the API schema, and applies rate and quota limits per client. Issue tokens from an authorization server with short lifetimes, narrow scopes, and audience restrictions, and bind them to the client where you can.
+Publish APIs through a gateway that validates OAuth 2.0 access tokens or mutual TLS client certificates, rejects requests that do not match the API schema, and applies rate and quota limits per client. Issue tokens from an authorisation server with short lifetimes, narrow scopes, and audience restrictions, and bind them to the client where you can.
 
-Inside the service, authorize every request at the object and function level against the caller's identity, using one shared authorization component rather than checks scattered through the code. Keep an inventory of every API, version, and environment, and retire old versions on a schedule.
+Inside the service, authorise every request at the object and function level against the caller's identity, using one shared authorisation component rather than checks scattered through the code. Keep an inventory of every API, version, and environment, and retire old versions on a schedule.
 
 ```mermaid
 flowchart LR
-  C["Client<br/>mobile app or partner"] -- "token or client certificate" --> GW["API gateway<br/>authentication, schema, rate limits"]
-  AS["Authorization server<br/>short-lived scoped tokens"] -- "issues tokens" --> C
+  C["Client<br/>mobile app or partner"] -- "token or client certificate" --> GW["API gateway<br/>authentication, schema,<br/>rate limits"]
+  AS["Authorisation server<br/>short-lived scoped tokens"] -- "issues tokens" --> C
   GW --> SVC["Service"]
-  SVC --> AUTHZ["Authorization component<br/>object and function checks"]
+  SVC --> AUTHZ["Authorisation component<br/>object and function checks"]
   SVC --> DB["Data store"]
   GW --> LOG["API logs<br/>to the SIEM"]
   INV["API inventory<br/>versions and owners"] -.- GW
@@ -43,7 +43,7 @@ flowchart LR
 
 - **Authenticate every call at the gateway:** Reject any API request without a valid token or client certificate, and never rely on API keys alone for sensitive data.
   `NIST IA-2` `NIST IA-9` `NIST AC-3` `CIS 16.11` `ISO A.8.5` `ISO A.8.26`
-- **Authorize every object and function:** Check in the service, for every request, that the caller may access the specific object and perform the specific function, and cover this with automated tests.
+- **Authorise every object and function:** Check in the service, for every request, that the caller may access the specific object and perform the specific function, and cover this with automated tests.
   `NIST AC-3` `NIST AC-6` `CIS 16.10` `CIS 16.12` `ISO A.8.26` `ISO A.8.28`
 - **Validate input against the schema:** Validate requests against the API specification at the gateway and in the service, and reject unknown fields and oversized payloads.
   `NIST SI-10` `CIS 16.12` `ISO A.8.26` `ISO A.8.28`
@@ -63,19 +63,19 @@ flowchart LR
 
 - **Protect sensitive business flows:** Detect and limit automated abuse of flows such as account opening, payments, or one-time password requests, with per-flow limits, behavioural signals, and stronger authentication when risk rises.
   `NIST SI-4` `NIST AC-3` `ISO A.8.16` `ISO A.8.26`
-- **Test authorization continuously:** Run automated tests in the pipeline that call every endpoint as other users and roles, and fail the build when one of those calls succeeds.
+- **Test authorisation continuously:** Run automated tests in the pipeline that call every endpoint as other users and roles, and fail the build when one of those calls succeeds.
   `NIST SA-11` `NIST CA-8` `CIS 16.12` `CIS 16.13` `ISO A.8.29`
 
 ## Decisions to record
 
-- Which authorization server issues tokens, and what are the token lifetimes and scopes for each API?
-- Where does object level authorization live: in each service, in a shared library, or in a central policy engine?
+- Which authorisation server issues tokens, and what are the token lifetimes and scopes for each API?
+- Where does object-level authorisation live: in each service, in a shared library, or in a central policy engine?
 - How are partner clients onboarded, given credentials, and offboarded?
 
 ## Trade-offs
 
-- A central policy engine makes authorization consistent and auditable, but adds latency and a dependency to every request.
-- Short token lifetimes improve safety, but increase load on the authorization server and complexity for clients.
+- A central policy engine makes authorisation consistent and auditable, but adds latency and a dependency to every request.
+- Short token lifetimes improve safety, but increase load on the authorisation server and complexity for clients.
 - Strict schema validation catches attacks and also breaks clients that send unexpected fields, so version your APIs.
 
 ## Anti-patterns to avoid

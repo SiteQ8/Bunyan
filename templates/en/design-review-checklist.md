@@ -15,7 +15,7 @@
 - [ ] Every user and every workload authenticates through the identity provider.
 - [ ] Phishing-resistant MFA protects administrators and remote access.
 - [ ] Privileged access is brokered, granted just in time, and recorded.
-- [ ] Every request is authorized on the server, for every object.
+- [ ] Every request is authorised on the server, for every object.
 
 ## Data
 
@@ -32,12 +32,12 @@
 ## Platform and supply chain
 
 - [ ] Secrets are kept out of code, images, and pipelines.
-- [ ] Builds are signed, and deployment admits only signed artifacts.
+- [ ] Builds are signed, and deployment admits only signed artefacts.
 - [ ] Cloud and container guardrails prevent the most dangerous misconfigurations.
 
 ## Detection and response
 
-- [ ] The logs needed to detect the modeled threats are collected and protected.
+- [ ] The logs needed to detect the modelled threats are collected and protected.
 - [ ] Each important detection has a playbook and an owner.
 - [ ] A failure of logging raises an alert.
 

@@ -4,15 +4,15 @@
   "domain": "operations",
   "title": {
     "en": "Ransomware-resilient recovery",
-    "ar": "استعادة صامدة أمام برامج الفدية"
+    "ar": "استعادة صامدة أمام برمجيات الفدية"
   },
   "summary": {
     "en": "Design recovery for the day your main environment and its administrators are compromised: keep immutable, isolated copies that production administrators cannot delete, and prove regularly that you can rebuild from them in the time the business needs.",
-    "ar": "صمم الاستعادة ليوم تكون فيه بيئتك الرئيسية ومسؤولوها مخترقين، فاحتفظ بنسخ غير قابلة للتعديل ومعزولة لا يستطيع مسؤولو الإنتاج حذفها، وأثبت بانتظام أنك تستطيع إعادة البناء منها خلال الوقت الذي تحتاج إليه الأعمال."
+    "ar": "صمم الاستعادة ليوم تخترق فيه بيئتك الرئيسية وحسابات مسؤوليها، فاحتفظ بنسخ غير قابلة للتعديل ومعزولة لا يستطيع مسؤولو الإنتاج حذفها، وأثبت بانتظام أنك تستطيع إعادة البناء منها خلال الوقت الذي تحتاج إليه الأعمال."
   },
   "problem": {
     "en": "Ransomware operators look for backups first. When backup servers share the domain, credentials, and network with production, the attacker deletes or encrypts the backups before encrypting everything else, and recovery plans that were never tested fail when they are needed.",
-    "ar": "يبحث مشغلو برامج الفدية عن النسخ الاحتياطية أولا، فإذا تشاركت خوادم النسخ الاحتياطي مع بيئة الإنتاج في النطاق وبيانات الدخول والشبكة حذفها المهاجم أو شفرها قبل تشفير كل شيء آخر، كما تفشل خطط الاستعادة التي لم تختبر قط حين تشتد الحاجة إليها."
+    "ar": "يبحث مشغلو برمجيات الفدية عن النسخ الاحتياطية أولا، فإذا تشاركت خوادم النسخ الاحتياطي مع بيئة الإنتاج في النطاق وبيانات الدخول والشبكة حذفها المهاجم أو شفرها قبل تشفير كل شيء آخر، كما تفشل خطط الاستعادة التي لم تختبر قط حين تشتد الحاجة إليها."
   },
   "useWhen": [
     {
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Back up critical systems and data automatically, including identity systems, configurations, and infrastructure code, not only file shares and databases.",
-        "ar": "انسخ الأنظمة والبيانات الحرجة احتياطيا وآليا، بما في ذلك أنظمة الهوية والإعدادات وشيفرة البنية التحتية، لا مجلدات الملفات المشتركة وقواعد البيانات فقط."
+        "ar": "انسخ الأنظمة والبيانات الحرجة نسخا احتياطيا آليا، بما في ذلك أنظمة الهوية والإعدادات وشيفرة البنية التحتية، لا مجلدات الملفات المشتركة وقواعد البيانات فقط."
       },
       "nist": [
         "CP-9"
@@ -158,7 +158,7 @@
       },
       "detail": {
         "en": "Detect deleted backup jobs, changes to retention, and attempts at mass deletion, and treat them as incidents.",
-        "ar": "اكشف حذف مهام النسخ الاحتياطي وتغيير مدد الاحتفاظ ومحاولات الحذف الجماعي، وتعامل معها كحوادث."
+        "ar": "اكشف حذف مهام النسخ الاحتياطي وتغيير مدد الاحتفاظ ومحاولات الحذف الجماعي، وتعامل معها على أنها حوادث."
       },
       "nist": [
         "SI-4"
@@ -255,7 +255,7 @@
   "verify": [
     {
       "en": "As a backup administrator, try to delete an immutable copy or shorten its retention, and confirm the attempt is refused.",
-      "ar": "حاول بصفتك مسؤولا عن النسخ الاحتياطية حذف نسخة غير قابلة للتعديل أو تقصير مدة احتفاظها، وتأكد أن المحاولة ترفض."
+      "ar": "حاول بصفتك مسؤولا عن النسخ الاحتياطية حذف نسخة غير قابلة للتعديل أو تقصير مدة احتفاظها، وتأكد من أن المحاولة ترفض."
     },
     {
       "en": "Restore a critical application end to end in the clean environment, and time it against its objective.",
@@ -263,7 +263,7 @@
     },
     {
       "en": "Confirm that no production account, including domain administrators, can sign in to the backup system.",
-      "ar": "تأكد أنه لا يستطيع أي حساب من بيئة الإنتاج، بما فيها حسابات مسؤولي النطاق، الدخول إلى نظام النسخ الاحتياطي."
+      "ar": "تأكد من أنه لا يستطيع أي حساب من بيئة الإنتاج، بما فيها حسابات مسؤولي النطاق، الدخول إلى نظام النسخ الاحتياطي."
     }
   ],
   "attack": [
@@ -282,21 +282,21 @@
     {
       "title": {
         "en": "CISA #StopRansomware guide",
-        "ar": "دليل CISA لمواجهة برامج الفدية"
+        "ar": "دليل CISA لمواجهة برمجيات الفدية"
       },
       "url": "https://www.cisa.gov/stopransomware/ransomware-guide"
     },
     {
       "title": {
-        "en": "NIST SP 800-34 Rev 1, contingency planning guide",
-        "ar": "دليل التخطيط للطوارئ NIST SP 800-34 Rev 1"
+        "en": "NIST SP 800-34 Rev 1, Contingency Planning Guide for Federal Information Systems",
+        "ar": "دليل NIST SP 800-34 Rev 1 لتخطيط الطوارئ لأنظمة المعلومات"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
     },
     {
       "title": {
-        "en": "NIST SP 800-160 Vol 2 Rev 1, developing cyber-resilient systems",
-        "ar": "تطوير أنظمة صامدة سيبرانيا NIST SP 800-160 Vol 2 Rev 1"
+        "en": "NIST SP 800-160 Vol 2 Rev 1, Developing Cyber-Resilient Systems",
+        "ar": "دليل NIST SP 800-160 Vol 2 Rev 1 لتطوير أنظمة صامدة سيبرانيا"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final"
     }

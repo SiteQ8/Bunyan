@@ -36,7 +36,7 @@ flowchart LR
   SM["External secrets manager"] --> NS1
   RT["Runtime detection"] -. "watches" .-> NS1
   RT -. "watches" .-> NS2
-  CP["Private control plane<br/>single sign-on, short-lived access"] --- ADM
+  CP["Private control plane<br/>single sign-on,<br/>short-lived access"] --- ADM
 ```
 
 ## Controls

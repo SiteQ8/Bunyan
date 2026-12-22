@@ -36,7 +36,7 @@ flowchart LR
   MBX -- "report button" --> SOC["SOC<br/>and automatic removal"]
   COL["Chat and shared files"] --> GUEST["Approved outside domains<br/>guests sign in"]
   GUEST --> SOC
-  PAY["Request to change payment details"] -- "call back on a known number" --> FIN["Finance approval"]
+  PAY["Request to change<br/>payment details"] -- "call back<br/>on a known number" --> FIN["Finance approval"]
 ```
 
 ## Controls

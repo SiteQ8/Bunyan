@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Organisations exchange payment files, statements, and customer data with banks, suppliers, and regulators over a patchwork of SFTP servers, shared mailboxes, and scripts that nobody owns. Credentials are shared and never rotated, files arrive unscanned and go straight into core systems, and when a payment file is altered in transit or a partner is compromised, there is no record to show what was sent, by whom, and whether it changed.",
-    "ar": "تتبادل المؤسسات ملفات المدفوعات والكشوف وبيانات العملاء مع البنوك والموردين والجهات الرقابية عبر خليط من خوادم SFTP وصناديق بريد مشتركة ونصوص برمجية لا يملكها أحد، فتشارك بيانات الدخول ولا تغير أبدا، وتصل الملفات دون فحص لتدخل الأنظمة الأساسية مباشرة، وحين يعدل ملف مدفوعات أثناء نقله أو يخترق شريك لا يوجد سجل يبين ما الذي أرسل ومن أرسله وهل تغير."
+    "ar": "تتبادل المؤسسات ملفات المدفوعات والكشوف وبيانات العملاء مع البنوك والموردين والجهات الرقابية عبر خليط من خوادم SFTP وصناديق بريد مشتركة ونصوص برمجية لا يملكها أحد، فتتداول بيانات الدخول نفسها ولا تستبدل أبدا، وتصل الملفات دون فحص لتدخل الأنظمة الأساسية مباشرة، وحين يعدل ملف مدفوعات أثناء نقله أو يخترق شريك لا يوجد سجل يبين ما الذي أرسل ومن أرسله وهل تغير."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Run every file exchange through one managed platform, in its own zone, that terminates partner connections, authenticates each partner with its own keys or certificates, and holds files in quarantine until they pass checks. Encrypt data in transit and at rest, sign files where the business depends on their integrity, such as payment instructions, and verify signatures and checksums before anything is released to internal systems.",
-      "ar": "مرر كل تبادل للملفات عبر منصة مدارة واحدة في منطقتها الخاصة، تنتهي عندها اتصالات الشركاء، وتتحقق من هوية كل شريك بمفاتيحه أو شهاداته الخاصة، وتحتجز الملفات في منطقة عزل حتى تجتاز الفحوص، ثم شفر البيانات أثناء النقل وعند الحفظ، ووقع الملفات حيث تعتمد الأعمال على سلامتها مثل تعليمات الدفع، وتحقق من التواقيع وقيم التحقق قبل إطلاق أي ملف إلى الأنظمة الداخلية."
+      "ar": "مرر كل تبادل للملفات عبر منصة مدارة واحدة في منطقتها الخاصة، تنتهي عندها اتصالات الشركاء، وتتحقق من هوية كل شريك بمفاتيحه أو شهاداته الخاصة، وتحتجز الملفات في منطقة عزل حتى تجتاز الفحوص، ثم شفر البيانات أثناء النقل وعند الحفظ، ووقع الملفات التي تعتمد الأعمال على سلامتها مثل تعليمات الدفع، وتحقق من التوقيعات وقيم التحقق قبل إطلاق أي ملف إلى الأنظمة الداخلية."
     },
     {
       "en": "Scan everything that arrives for malware, validate it against the expected format, and rebuild risky document types with content disarm and reconstruction, so that only clean, well-formed data moves inward. Bring each partner on board with an agreement that names the data, the channel, the keys, and the contacts, rotate keys on a schedule, and log every transfer with who, what, when, and a hash, so that disputes and investigations have evidence.",
-      "ar": "افحص كل ما يصل بحثا عن البرمجيات الضارة، وتحقق من مطابقته للصيغة المتوقعة، وأعد بناء أنواع المستندات الخطرة بتقنية نزع المحتوى وإعادة بنائه، حتى لا تنتقل إلى الداخل إلا بيانات نظيفة سليمة البنية، ثم أدخل كل شريك باتفاقية تحدد البيانات والقناة والمفاتيح وجهات التواصل، وغير المفاتيح وفق جدول، وسجل كل عملية نقل بمن وماذا ومتى مع قيمة تجزئة، حتى يوجد دليل عند النزاع أو التحقيق."
+      "ar": "افحص كل ما يصل بحثا عن البرمجيات الضارة، وتحقق من مطابقته للصيغة المتوقعة، وأعد بناء أنواع المستندات الخطرة بتقنية نزع المحتوى وإعادة بنائه، حتى لا تنتقل إلى الداخل إلا بيانات نظيفة سليمة البنية، ثم أدخل كل شريك باتفاقية تحدد البيانات والقناة والمفاتيح وجهات التواصل، وبدل المفاتيح وفق جدول، وسجل في كل عملية نقل من أرسل وماذا أرسل ومتى مع قيمة تجزئة، حتى يوجد دليل عند النزاع أو التحقيق."
     }
   ],
   "controls": [
@@ -68,7 +68,7 @@
       },
       "detail": {
         "en": "Give each partner its own keys or certificates, never shared passwords, and rotate them on a schedule.",
-        "ar": "امنح كل شريك مفاتيحه أو شهاداته الخاصة لا كلمات مرور مشتركة، وغيرها وفق جدول."
+        "ar": "امنح كل شريك مفاتيحه أو شهاداته الخاصة لا كلمات مرور مشتركة، وبدلها وفق جدول."
       },
       "nist": [
         "IA-9",
@@ -130,7 +130,7 @@
       },
       "detail": {
         "en": "Sign payment instructions and other critical files, and verify signatures and checksums before they reach internal systems.",
-        "ar": "وقع تعليمات الدفع وغيرها من الملفات الحرجة، وتحقق من التواقيع وقيم التحقق قبل وصولها إلى الأنظمة الداخلية."
+        "ar": "وقع تعليمات الدفع وغيرها من الملفات الحرجة، وتحقق من التوقيعات وقيم التحقق قبل وصولها إلى الأنظمة الداخلية."
       },
       "nist": [
         "SI-7",
@@ -246,17 +246,17 @@
     },
     {
       "en": "Payment files exchanged by email.",
-      "ar": "تبادل ملفات المدفوعات عبر البريد."
+      "ar": "تبادل ملفات المدفوعات بالبريد."
     }
   ],
   "verify": [
     {
       "en": "Send a test file with a harmless malware signature, and confirm that it stays in quarantine.",
-      "ar": "أرسل ملفا اختباريا غير مؤذ يحمل توقيع برمجية ضارة، وتأكد من بقائه في منطقة العزل."
+      "ar": "أرسل ملفا اختباريا غير مؤذ يحمل بصمة برمجية ضارة معروفة، وتأكد من بقائه في منطقة العزل."
     },
     {
       "en": "Change one byte of a signed test payment file, and confirm that it is rejected before release.",
-      "ar": "غير بايتا واحدا في ملف مدفوعات اختباري موقع، وتأكد من رفضه قبل إطلاقه."
+      "ar": "بدل بايتا واحدا في ملف مدفوعات اختباري موقع، وتأكد من رفضه قبل إطلاقه."
     },
     {
       "en": "Pick a transfer from last month, and confirm that the logs show who sent it, when, and its hash.",
@@ -285,8 +285,8 @@
     },
     {
       "title": {
-        "en": "NCSC, Pattern: Safely importing data",
-        "ar": "نمط الاستيراد الآمن للبيانات من المركز الوطني البريطاني للأمن السيبراني NCSC"
+        "en": "UK NCSC, Pattern: Safely importing data",
+        "ar": "نمط الاستيراد الآمن للبيانات من المركز الوطني للأمن السيبراني في المملكة المتحدة"
       },
       "url": "https://www.ncsc.gov.uk/guidance/pattern-safely-importing-data"
     },

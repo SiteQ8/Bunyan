@@ -12,11 +12,11 @@ Give every identity, person or workload, only the access it needs, for only as l
 
 ### 2. Fail-safe defaults
 
-Deny unless something explicitly allows. When a rule is missing, a service is unreachable, or a check fails with an error, the answer should be no. Firewalls, authorization code, and cloud policies should all start from deny, as in [P04](../../patterns/en/P04-segmentation.md).
+Deny unless something explicitly allows. When a rule is missing, a service is unreachable, or a check fails with an error, the answer should be no. Firewalls, authorisation code, and cloud policies should all start from deny, as in [P04](../../patterns/en/P04-segmentation.md).
 
 ### 3. Complete mediation
 
-Check every access, every time, at a point the caller cannot bypass. Caching a decision for too long, or checking only at the front door, lets requests slip past. Object level authorization in APIs is complete mediation applied to data, as in [P07](../../patterns/en/P07-api-security.md).
+Check every access, every time, at a point the caller cannot bypass. Caching a decision for too long, or checking only at the front door, lets requests slip past. Object-level authorisation in APIs is complete mediation applied to data, as in [P07](../../patterns/en/P07-api-security.md).
 
 ### 4. Economy of mechanism
 
@@ -38,7 +38,7 @@ Avoid sharing mechanisms between parts of the system that trust each other diffe
 
 Make the secure way the easy way. Controls that slow people down get bypassed, so design them around how people work. Passkeys are both safer and faster than passwords with one-time codes, as in [P02](../../patterns/en/P02-identity-control-plane.md).
 
-### 9. Defense in depth
+### 9. Defence in depth
 
 Layer independent controls so that the failure of one does not expose the asset. The layers must fail independently, because two controls that share the same credential or the same misconfiguration count as one.
 
@@ -48,7 +48,7 @@ Design as if an attacker is already inside. Limit what one foothold can reach, p
 
 ### 11. Explicit trust boundaries
 
-Know where trust changes, and draw it. Every point where data or control crosses from one trust level to another needs authentication, authorization, validation, and logging. Boundaries that nobody drew are boundaries that nobody checks.
+Know where trust changes, and draw it. Every point where data or control crosses from one trust level to another needs authentication, authorisation, validation, and logging. Boundaries that nobody drew are boundaries that nobody checks.
 
 ### 12. Minimise the attack surface
 
@@ -76,7 +76,7 @@ Principles pull against each other, and a design is a set of choices about which
 
 | Tension | How to decide |
 | --- | --- |
-| Defense in depth and economy of mechanism | Add layers that fail independently, and remove layers that share the same cause of failure. |
+| Defence in depth and economy of mechanism | Add layers that fail independently, and remove layers that share the same cause of failure. |
 | Least privilege and speed of operations | Use just-in-time elevation instead of standing rights, so that urgent work stays fast. |
 | Secure by default and user acceptance | Make the secure path the easiest one, and watch how often people ask for exceptions. |
 | Open design and exposure | Publish how the design works, and never publish the secrets it depends on. |

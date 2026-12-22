@@ -7,12 +7,12 @@
     "ar": "سلسلة إمداد برمجيات موثوقة"
   },
   "summary": {
-    "en": "Treat the build system as production: protect source code and pipelines, build in isolated and repeatable steps, sign what you build, record what went into it, and deploy only artifacts whose origin you can verify.",
-    "ar": "عامل منظومة البناء معاملة بيئة الإنتاج، فاحم الشيفرة المصدرية ومسارات النشر، وابن على خطوات معزولة قابلة للتكرار، ووقع ما تبنيه، ووثق مكوناته، ولا تنشر إلا المخرجات التي تستطيع التحقق من مصدرها."
+    "en": "Treat the build system as production: protect source code and pipelines, build in isolated and repeatable steps, sign what you build, record what went into it, and deploy only artefacts whose origin you can verify.",
+    "ar": "عامل منظومة البناء معاملة بيئة الإنتاج، فاحم الشيفرة المصدرية ومسارات النشر، وابن بخطوات معزولة قابلة للتكرار، ووقع ما تبنيه، ووثق مكوناته، ولا تنشر إلا المخرجات التي تستطيع التحقق من مصدرها."
   },
   "problem": {
     "en": "Attackers increasingly compromise software before it reaches you, through poisoned open-source packages, stolen maintainer or pipeline credentials, or a compromised build server that slips code into signed releases. Your application inherits every weakness in the components and tools used to build it.",
-    "ar": "يزداد اختراق البرمجيات قبل وصولها إليك، عبر حزم عامة مسمومة أو بيانات دخول مسروقة لمطوري الحزم أو لمسارات النشر أو عبر خادم بناء مخترق يدس شيفرة في إصدارات موقعة، ويرث تطبيقك كل ضعف في المكونات والأدوات المستخدمة في بنائه."
+    "ar": "يزداد اختراق البرمجيات قبل وصولها إليك، بحزم عامة مسمومة أو بيانات دخول مسروقة لمطوري الحزم أو لمسارات النشر أو بخادم بناء مخترق يدس شيفرة في إصدارات موقعة، ويرث تطبيقك كل ضعف في المكونات والأدوات المستخدمة في بنائه."
   },
   "useWhen": [
     {
@@ -31,10 +31,10 @@
   "design": [
     {
       "en": "Protect the source by requiring review and branch protection on main branches, signing commits in sensitive repositories, and scanning every change for secrets and vulnerable dependencies. Build on short-lived, isolated runners from pinned dependencies and base images, and give pipelines short-lived, narrowly scoped credentials obtained through workload identity rather than stored secrets.",
-      "ar": "احم الشيفرة المصدرية بفرض المراجعة وحماية الفروع الرئيسية وتوقيع الإيداعات في المستودعات الحساسة وفحص كل تغيير بحثا عن الأسرار والاعتماديات الضعيفة، ثم ابن على مشغلات مؤقتة ومعزولة انطلاقا من اعتماديات وصور أساسية مثبتة الإصدار، وامنح مسارات النشر بيانات دخول قصيرة الأمد وضيقة النطاق تحصل عليها عبر هوية أحمال العمل بدلا من الأسرار المخزنة."
+      "ar": "احم الشيفرة المصدرية بفرض المراجعة وحماية الفروع الرئيسية وتوقيع الإيداعات في المستودعات الحساسة وفحص كل تغيير بحثا عن الأسرار والاعتماديات التي فيها ثغرات، ثم ابن على مشغلات مؤقتة ومعزولة انطلاقا من اعتماديات وصور أساسية مثبتة الإصدار، وامنح مسارات النشر بيانات دخول قصيرة الأمد وضيقة النطاق تحصل عليها بهوية أحمال العمل بدلا من الأسرار المخزنة."
     },
     {
-      "en": "Sign each artifact, generate a software bill of materials and build provenance for it, and store them together. At deployment, admit only artifacts that your pipeline signed and that meet policy, and keep the bills of materials so that when the next critical library vulnerability is announced you can find every affected system in minutes.",
+      "en": "Sign each artefact, generate a software bill of materials and build provenance for it, and store them together. At deployment, admit only artefacts that your pipeline signed and that meet policy, and keep the bills of materials so that when the next critical library vulnerability is announced you can find every affected system in minutes.",
       "ar": "وقع كل مخرج وأنشئ له قائمة مكونات البرمجيات وإثبات مصدر البناء واحفظها معا، ثم لا تقبل عند النشر إلا المخرجات التي وقعها مسارك والمستوفية للسياسة، واحتفظ بقوائم المكونات حتى تستطيع خلال دقائق تحديد كل نظام متأثر حين يعلن عن الثغرة الحرجة التالية في إحدى المكتبات."
     }
   ],
@@ -89,10 +89,10 @@
       "level": "foundation",
       "name": {
         "en": "Keep an inventory of third-party components",
-        "ar": "احتفظ بسجل حصر لمكونات الجهات الخارجية"
+        "ar": "احتفظ بسجل جرد للمكونات الخارجية"
       },
       "detail": {
-        "en": "Generate a software bill of materials for every build, and keep it with the artifact.",
+        "en": "Generate a software bill of materials for every build, and keep it with the artefact.",
         "ar": "أنشئ قائمة مكونات البرمجيات لكل عملية بناء، واحفظها مع المخرج."
       },
       "nist": [
@@ -129,11 +129,11 @@
     {
       "level": "enhanced",
       "name": {
-        "en": "Sign artifacts and record provenance",
+        "en": "Sign artefacts and record provenance",
         "ar": "وقع المخرجات ووثق مصدر بنائها"
       },
       "detail": {
-        "en": "Sign every release artifact and container image, and produce build provenance that describes how it was built and from what.",
+        "en": "Sign every release artefact and container image, and produce build provenance that describes how it was built and from what.",
         "ar": "وقع كل مخرج إصدار وكل صورة حاوية، وأنشئ إثباتا لمصدر البناء يصف كيف بني ومم بني."
       },
       "nist": [
@@ -154,7 +154,7 @@
       },
       "detail": {
         "en": "Pull dependencies through an internal proxy or registry that blocks known malicious packages and admits newly published versions only after a waiting period.",
-        "ar": "اسحب الاعتماديات عبر وكيل أو سجل داخلي يحجب الحزم الضارة المعروفة ولا يقبل الإصدارات المنشورة حديثا إلا بعد فترة انتظار."
+        "ar": "اسحب الاعتماديات عبر خادم وسيط أو سجل داخلي يحجب الحزم الضارة المعروفة ولا يقبل الإصدارات المنشورة حديثا إلا بعد فترة انتظار."
       },
       "nist": [
         "SR-3",
@@ -174,7 +174,7 @@
         "ar": "تحقق عند النشر"
       },
       "detail": {
-        "en": "Admit to production only signed artifacts with valid provenance from your own pipeline, enforced by the deployment platform.",
+        "en": "Admit to production only signed artefacts with valid provenance from your own pipeline, enforced by the deployment platform.",
         "ar": "لا تقبل في بيئة الإنتاج إلا المخرجات الموقعة ذات الإثبات الصالح لمصدرها من مسارك أنت، على أن تفرض منصة النشر ذلك."
       },
       "nist": [
@@ -215,11 +215,11 @@
     },
     {
       "en": "What is the policy for adding new dependencies and for fixing vulnerable ones?",
-      "ar": "ما السياسة المتبعة لإضافة اعتماديات جديدة ولإصلاح الضعيفة منها؟"
+      "ar": "ما السياسة المتبعة لإضافة اعتماديات جديدة ولإصلاح ما فيه ثغرات منها؟"
     },
     {
-      "en": "Where are signatures verified, and what happens to unsigned artifacts?",
-      "ar": "أين يتحقق من التواقيع، وماذا يحدث للمخرجات غير الموقعة؟"
+      "en": "Where are signatures verified, and what happens to unsigned artefacts?",
+      "ar": "أين يتحقق من التوقيعات، وماذا يحدث للمخرجات غير الموقعة؟"
     }
   ],
   "tradeoffs": [
@@ -239,7 +239,7 @@
   "antipatterns": [
     {
       "en": "A long-lived cloud admin key stored as a pipeline secret.",
-      "ar": "مفتاح إدارة سحابي طويل الأمد محفوظ سرا في مسار النشر."
+      "ar": "مفتاح إدارة سحابي طويل الأمد محفوظ بين أسرار مسار النشر."
     },
     {
       "en": "Build servers that are never patched because nobody owns them.",
@@ -253,11 +253,11 @@
   "verify": [
     {
       "en": "Try to merge to a protected branch without review, and confirm it is blocked.",
-      "ar": "حاول الدمج في فرع محمي دون مراجعة، وتأكد أن المحاولة تمنع."
+      "ar": "حاول الدمج في فرع محمي دون مراجعة، وتأكد من أن المحاولة تمنع."
     },
     {
       "en": "Try to deploy an unsigned image, and confirm the platform rejects it.",
-      "ar": "حاول نشر صورة غير موقعة، وتأكد أن المنصة ترفضها."
+      "ar": "حاول نشر صورة غير موقعة، وتأكد من أن المنصة ترفضها."
     },
     {
       "en": "Pick a library and use your bills of materials to list every product that includes it.",
@@ -286,8 +286,8 @@
     },
     {
       "title": {
-        "en": "NIST SP 800-218, Secure Software Development Framework",
-        "ar": "إطار تطوير البرمجيات الآمن NIST SP 800-218"
+        "en": "NIST SP 800-218, Secure Software Development Framework (SSDF)",
+        "ar": "إطار NIST SP 800-218 لتطوير البرمجيات الآمنة SSDF"
       },
       "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
     },

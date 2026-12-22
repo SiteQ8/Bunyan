@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Most intrusions touch an endpoint: a user opens an attachment, a browser runs a malicious download, or a stolen laptop still holds cached credentials. Devices that users administer themselves collect unpatched software and tools that switch off protection, and personal devices reach company data with no way to check their state or wipe them.",
-    "ar": "تمر معظم الاختراقات بنقطة نهاية، فقد يفتح مستخدم مرفقا أو يشغل متصفح تنزيلا ضارا أو يبقى في حاسوب مسروق بيانات دخول مخزنة، كما تتراكم على الأجهزة التي يديرها مستخدموها بأنفسهم برمجيات غير محدثة وأدوات تعطل الحماية، بينما تصل الأجهزة الشخصية إلى بيانات الشركة دون أي وسيلة لفحص حالتها أو مسحها."
+    "ar": "تمر معظم الاختراقات بنقطة نهاية، فقد يفتح مستخدم مرفقا أو يشغل متصفح تنزيلا ضارا أو تبقى في حاسوب مسروق بيانات دخول مخزنة، كما تتراكم على الأجهزة التي يديرها مستخدموها بأنفسهم برمجيات غير محدثة وأدوات تعطل الحماية، بينما تصل الأجهزة الشخصية إلى بيانات الشركة دون أي وسيلة لفحص حالتها أو مسحها."
   },
   "useWhen": [
     {
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Enrol every device in device management, keep an inventory, and be able to lock or wipe a lost device.",
-        "ar": "سجل كل جهاز في نظام إدارة الأجهزة، واحتفظ بسجل حصر لها، ولتكن قادرا على قفل الجهاز المفقود أو مسحه."
+        "ar": "سجل كل جهاز في نظام إدارة الأجهزة، واحتفظ بسجل جرد لها، ولتكن قادرا على قفل الجهاز المفقود أو مسحه."
       },
       "nist": [
         "CM-8",
@@ -92,7 +92,7 @@
       },
       "detail": {
         "en": "Take local administrator rights away from everyday accounts, and handle exceptions through a request that expires.",
-        "ar": "اسحب صلاحيات المسؤول المحلي من الحسابات اليومية، وعالج الاستثناءات عبر طلب ينتهي بمدة."
+        "ar": "اسحب صلاحيات المسؤول المحلي من الحسابات اليومية، وعالج الاستثناءات بطلب له مدة تنتهي."
       },
       "nist": [
         "AC-6",
@@ -267,7 +267,7 @@
     },
     {
       "en": "Compare the device inventory with sign-in logs, and find devices that sign in without being managed.",
-      "ar": "قارن سجل حصر الأجهزة بسجلات الدخول، وابحث عن أجهزة تدخل دون أن تكون مدارة."
+      "ar": "قارن سجل جرد الأجهزة بسجلات الدخول، وابحث عن أجهزة تدخل دون أن تكون مدارة."
     }
   ],
   "attack": [
@@ -286,7 +286,7 @@
     {
       "title": {
         "en": "CIS Benchmarks",
-        "ar": "معايير CIS المرجعية للتحصين"
+        "ar": "معايير CIS Benchmarks للإعدادات الآمنة"
       },
       "url": "https://www.cisecurity.org/cis-benchmarks"
     },
@@ -299,8 +299,8 @@
     },
     {
       "title": {
-        "en": "NCSC, Device Security Guidance",
-        "ar": "إرشادات أمن الأجهزة من المركز الوطني البريطاني للأمن السيبراني NCSC"
+        "en": "UK NCSC, Device Security Guidance",
+        "ar": "إرشادات أمن الأجهزة من المركز الوطني للأمن السيبراني في المملكة المتحدة"
       },
       "url": "https://www.ncsc.gov.uk/collection/device-security-guidance"
     }

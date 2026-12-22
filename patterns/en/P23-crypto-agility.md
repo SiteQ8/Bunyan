@@ -102,4 +102,4 @@ flowchart LR
 
 - [NIST FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard](https://csrc.nist.gov/pubs/fips/203/final)
 - [NIST IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/ipd)
-- [Miftah, a cryptographic inventory tool with CBOM output](https://github.com/SiteQ8/miftah)
+- [Miftah, cryptographic inventory and post-quantum readiness](https://github.com/SiteQ8/miftah)

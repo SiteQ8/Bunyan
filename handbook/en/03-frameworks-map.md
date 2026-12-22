@@ -30,7 +30,7 @@ In the Gulf, national and sector regulations add their own requirements, and the
 | --- | --- | --- |
 | [National Baseline Cybersecurity Controls, NBCC](https://github.com/SiteQ8/Kuwait-NBCC) | Kuwait National Cyber Security Center, Decision No. 2 of 2026 | The entities in Kuwait that the decision covers |
 | [Cyber and Operational Resilience Framework, CORF](https://github.com/SiteQ8/CORF) | Central Bank of Kuwait, version 1.0, December 2025 | Banks and the other institutions that the Central Bank supervises |
-| [Essential Cybersecurity Controls, ECC-2:2024](https://github.com/SiteQ8/NCA-ECC-Crosswalk) | National Cybersecurity Authority, Saudi Arabia | Government bodies and critical entities in Saudi Arabia |
+| [Essential Cybersecurity Controls, ECC-2:2024](https://github.com/SiteQ8/NCA-ECC-Crosswalk) | National Cybersecurity Authority, Saudi Arabia | Government bodies in Saudi Arabia, and private entities that own, operate or host critical national infrastructure |
 | Cyber Security Framework | Saudi Central Bank, SAMA | The financial institutions that SAMA regulates |
 | [PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/) | PCI Security Standards Council | Anyone who stores, processes, or transmits payment card data |
 | [SWIFT Customer Security Controls Framework](https://www.swift.com/customer-security-programme-csp) | SWIFT | Every SWIFT user, with an attestation every year |

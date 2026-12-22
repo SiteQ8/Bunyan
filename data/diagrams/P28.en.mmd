@@ -4,7 +4,7 @@ flowchart LR
   SEC --> PR["Pull request"]
   PR --> SAST["Static analysis"]
   PR --> SCA["Dependency analysis"]
-  PR --> IAC["Infrastructure as code checks"]
+  PR --> IAC["Infrastructure<br/>as code checks"]
   SAST --> GATE["Merge gate<br/>blocks what matters"]
   SCA --> GATE
   IAC --> GATE

@@ -32,7 +32,7 @@
 
 | نمط مع رسمه | تهديد معلم على المخطط |
 | --- | --- |
-| ![نمط الوصول وفق انعدام الثقة مع رسمه](media/pattern-ar.png) | ![تهديد التفويض في الواجهات البرمجية معلما بالأحمر على المخطط](media/markup-ar.png) |
+| ![نمط الوصول وفق انعدام الثقة مع رسمه](media/pattern-ar.png) | ![تهديد الصلاحيات في الواجهات البرمجية معلما بالأحمر على المخطط](media/markup-ar.png) |
 
 ## ما الذي يضمه المشروع
 
@@ -47,7 +47,7 @@
 
 ## من أين تبدأ
 
-1. اقرأ [ما معمارية الأمن السيبراني](handbook/ar/01-what-security-architecture-is.md) و[مبادئ التصميم](handbook/ar/02-design-principles.md).
+1. اقرأ [ما المقصود بمعمارية الأمن السيبراني](handbook/ar/01-what-security-architecture-is.md) و[مبادئ التصميم](handbook/ar/02-design-principles.md).
 2. ضع نظاما تعرفه في [مستشار التصميم](https://bunyan.3li.info/?lang=ar).
 3. اقرأ الأنماط التي يقترحها، ثم جرب [التمرين الأول](katas/ar/K01-mobile-banking.md) قبل أن تقرأ إجابته.
 4. استخدم [القوالب](templates/ar/security-architecture-document.md) في عملك.
@@ -64,12 +64,12 @@
 | P04 | [تجزئة الشبكة والتجزئة الدقيقة](patterns/ar/P04-segmentation.md) | الشبكة |
 | P05 | [حافة إنترنت محمية وحركة صادرة مضبوطة](patterns/ar/P05-internet-edge-and-egress.md) | الشبكة |
 | P06 | [بيئة تأسيسية سحابية بحواجز حماية](patterns/ar/P06-cloud-landing-zone.md) | المنصة |
-| P07 | [بوابة الواجهات البرمجية والتفويض على مستوى الكائن](patterns/ar/P07-api-security.md) | التطبيقات |
+| P07 | [بوابة الواجهات البرمجية والتحقق من الصلاحيات على كل كائن](patterns/ar/P07-api-security.md) | التطبيقات |
 | P08 | [الأسرار والمفاتيح وهوية أحمال العمل](patterns/ar/P08-secrets-keys-workload-identity.md) | المنصة |
 | P09 | [حماية محورها البيانات](patterns/ar/P09-data-centric-protection.md) | البيانات |
 | P10 | [بيانات الرصد ومسار الكشف](patterns/ar/P10-detection-telemetry.md) | العمليات |
 | P11 | [سلسلة إمداد برمجيات موثوقة](patterns/ar/P11-software-supply-chain.md) | التطبيقات |
-| P12 | [استعادة صامدة أمام برامج الفدية](patterns/ar/P12-resilient-recovery.md) | العمليات |
+| P12 | [استعادة صامدة أمام برمجيات الفدية](patterns/ar/P12-resilient-recovery.md) | العمليات |
 | P13 | [المناطق والقنوات في التقنيات التشغيلية](patterns/ar/P13-ot-zones-and-conduits.md) | التقنيات التشغيلية |
 | P14 | [حواجز الحماية لتطبيقات النماذج اللغوية والوكلاء الذكيين](patterns/ar/P14-llm-application-guardrails.md) | الذكاء الاصطناعي |
 | P15 | [النطاق المعزول الخاضع للتنظيم](patterns/ar/P15-regulated-enclave.md) | البيانات |
@@ -82,7 +82,7 @@
 | P22 | [توافر يصمد بين المواقع](patterns/ar/P22-resilient-availability.md) | العمليات |
 | P23 | [مرونة التشفير والجاهزية لما بعد الحوسبة الكمية](patterns/ar/P23-crypto-agility.md) | البيانات |
 | P24 | [الجاهزية للتحقيق الرقمي والاستجابة للحوادث](patterns/ar/P24-forensic-readiness.md) | العمليات |
-| P25 | [ضوابط مستأجري الخدمات السحابية الجاهزة](patterns/ar/P25-saas-guardrails.md) | المنصة |
+| P25 | [ضوابط بيئات الخدمات السحابية الجاهزة](patterns/ar/P25-saas-guardrails.md) | المنصة |
 | P26 | [تبادل آمن للبيانات مع الشركاء](patterns/ar/P26-partner-data-exchange.md) | البيانات |
 | P27 | [حماية تطبيقات الهاتف](patterns/ar/P27-mobile-app-protection.md) | التطبيقات |
 | P28 | [دورة حياة التطوير الآمن](patterns/ar/P28-secure-development.md) | التطبيقات |
