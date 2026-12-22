@@ -188,7 +188,7 @@
         "ar": "خطط لمرونة التشفير"
       },
       "detail": {
-        "en": "Keep an inventory of algorithms, key sizes, and where each is used, so that you can move to post-quantum algorithms without a redesign.",
+        "en": "Keep an inventory of algorithms, key sizes, and where each is used, so that you can move to post quantum algorithms without a redesign.",
         "ar": "احتفظ بسجل جرد للخوارزميات وأطوال المفاتيح ومواضع استخدام كل منها، حتى تستطيع الانتقال إلى خوارزميات ما بعد الحوسبة الكمية دون إعادة تصميم."
       },
       "nist": [
@@ -294,7 +294,7 @@
     },
     {
       "title": {
-        "en": "Miftah, cryptographic inventory and post-quantum readiness",
+        "en": "Miftah, cryptographic inventory and post quantum readiness",
         "ar": "أداة مفتاح لجرد التشفير والجاهزية لما بعد الحوسبة الكمية"
       },
       "url": "https://github.com/SiteQ8/miftah"

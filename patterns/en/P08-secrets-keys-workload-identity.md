@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| Platform | [P06 Cloud landing zone with guardrails](P06-cloud-landing-zone.md), [P09 Data-centric protection](P09-data-centric-protection.md), [P11 Trusted software supply chain](P11-software-supply-chain.md), [P16 Container platform guardrails](P16-container-platform-guardrails.md), [P23 Cryptographic agility and post-quantum readiness](P23-crypto-agility.md) |
+| Platform | [P06 Cloud landing zone with guardrails](P06-cloud-landing-zone.md), [P09 Data-centric protection](P09-data-centric-protection.md), [P11 Trusted software supply chain](P11-software-supply-chain.md), [P16 Container platform guardrails](P16-container-platform-guardrails.md), [P23 Cryptographic agility and post quantum readiness](P23-crypto-agility.md) |
 
 ## The problem
 
@@ -61,7 +61,7 @@ flowchart LR
 
 - **Use keys you control for regulated data:** Protect regulated data with keys you control in a hardware security module, with an exit plan if the provider relationship ends.
   `NIST SC-12` `NIST SC-13` `CIS 3.11` `ISO A.8.24` `ISO A.5.23`
-- **Plan for crypto agility:** Keep an inventory of algorithms, key sizes, and where each is used, so that you can move to post-quantum algorithms without a redesign.
+- **Plan for crypto agility:** Keep an inventory of algorithms, key sizes, and where each is used, so that you can move to post quantum algorithms without a redesign.
   `NIST SC-13` `NIST CM-8` `ISO A.8.24`
 
 ## Decisions to record
@@ -101,4 +101,4 @@ flowchart LR
 - [NIST SP 800-57 Part 1 Rev 5, recommendation for key management](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final)
 - [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
 - [SPIFFE, workload identity standard](https://spiffe.io/)
-- [Miftah, cryptographic inventory and post-quantum readiness](https://github.com/SiteQ8/miftah)
+- [Miftah, cryptographic inventory and post quantum readiness](https://github.com/SiteQ8/miftah)

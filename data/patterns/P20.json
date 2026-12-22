@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Users no longer sit behind the office firewall. Their laptops reach the internet and SaaS directly from home and hotels, so web filtering, data loss prevention, and malware inspection built into the data centre see less and less of the traffic. Staff paste data into personal cloud storage and new AI tools, and attackers host malware and command servers on the same popular cloud services that everyone uses.",
-    "ar": "لم يعد المستخدمون خلف جدار الحماية في المكتب، إذ تصل حواسيبهم إلى الإنترنت والخدمات السحابية مباشرة من المنازل والفنادق، فلا يرى الترشيح ومنع تسرب البيانات وفحص البرمجيات الضارة في مركز البيانات إلا جزءا يتناقص من الحركة، بينما يلصق الموظفون البيانات في خدمات تخزين شخصية وأدوات ذكاء اصطناعي جديدة، ويستضيف المهاجمون برمجياتهم الضارة وخوادم القيادة والتحكم على الخدمات السحابية الشائعة نفسها التي يستخدمها الجميع."
+    "ar": "لم يعد المستخدمون خلف جدار الحماية في المكتب، إذ تصل حواسيبهم إلى الإنترنت والخدمات السحابية مباشرة من المنازل والفنادق، فلا يرى الترشيح ومنع تسرب البيانات وفحص البرمجيات الخبيثة في مركز البيانات إلا جزءا يتناقص من الحركة، بينما يلصق الموظفون البيانات في خدمات تخزين شخصية وأدوات ذكاء اصطناعي جديدة، ويستضيف المهاجمون برمجياتهم الخبيثة وخوادم القيادة والتحكم على الخدمات السحابية الشائعة نفسها التي يستخدمها الجميع."
   },
   "useWhen": [
     {
@@ -31,11 +31,11 @@
   "design": [
     {
       "en": "Install one agent on managed devices that sends web and SaaS traffic to a cloud security edge, with a secure web gateway that blocks malicious and uncategorised sites, inspects downloads, and decrypts traffic where the law and your policy allow. Use the same edge to broker access to private applications, so that remote access and web security share one policy and one set of logs.",
-      "ar": "ثبت وكيلا واحدا على الأجهزة المدارة يرسل حركة الويب والخدمات السحابية الجاهزة إلى حافة أمنية سحابية، مع بوابة ويب آمنة تحجب المواقع الضارة وغير المصنفة وتفحص التنزيلات وتفك تشفير الحركة في حدود ما يسمح به القانون وسياستك، ثم استخدم الحافة نفسها للتوسط في الوصول إلى التطبيقات الخاصة، حتى يتشارك الوصول عن بعد وأمن الويب سياسة واحدة ومجموعة واحدة من السجلات."
+      "ar": "ثبت وكيلا واحدا على الأجهزة المدارة يرسل حركة الويب والخدمات السحابية الجاهزة إلى حافة أمنية سحابية، مع بوابة ويب آمنة تحجب المواقع الخبيثة وغير المصنفة وتفحص التنزيلات وتفك تشفير الحركة في حدود ما يسمح به القانون وسياستك، ثم استخدم الحافة نفسها للتوسط في الوصول إلى التطبيقات الخاصة، حتى يتشارك الوصول عن بعد وأمن الويب سياسة واحدة ومجموعة واحدة من السجلات."
     },
     {
       "en": "Govern SaaS with a cloud access security broker: discover which services people use, sanction the approved ones, block or restrict the rest, and connect to the APIs of the approved services to find oversharing and risky integrations. Apply one set of data loss rules to uploads, web forms, AI prompts, and sharing in SaaS, and start in monitoring mode to learn before you block.",
-      "ar": "اضبط استخدام الخدمات السحابية الجاهزة بوسيط أمن للوصول إلى السحابة، فاكتشف الخدمات التي يستخدمها الناس، واعتمد الموافق عليها، واحجب البقية أو قيدها، واتصل بالواجهات البرمجية للخدمات المعتمدة لتكتشف المشاركة المفرطة والتكاملات الخطرة، ثم طبق مجموعة واحدة من قواعد منع التسرب على الرفع ونماذج الويب وتعليمات الذكاء الاصطناعي والمشاركة في تلك الخدمات، وابدأ بوضع المراقبة لتتعلم قبل أن تحجب."
+      "ar": "اضبط استخدام الخدمات السحابية الجاهزة بوسيط أمن للوصول إلى السحابة، فاكتشف الخدمات التي يستخدمها الناس، واعتمد الموافق عليها، واحجب البقية أو قيدها، واتصل بواجهات البرمجة للخدمات المعتمدة لتكتشف المشاركة المفرطة والتكاملات الخطرة، ثم طبق مجموعة واحدة من قواعد منع التسرب على الرفع ونماذج الويب وتعليمات الذكاء الاصطناعي والمشاركة في تلك الخدمات، وابدأ بوضع المراقبة لتتعلم قبل أن تحجب."
     }
   ],
   "controls": [
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Block malicious, newly registered, and uncategorised sites for every managed device, on and off the network.",
-        "ar": "احجب المواقع الضارة والمسجلة حديثا وغير المصنفة لكل جهاز مدار داخل الشبكة وخارجها."
+        "ar": "احجب المواقع الخبيثة والمسجلة حديثا وغير المصنفة لكل جهاز مدار داخل الشبكة وخارجها."
       },
       "nist": [
         "SC-7",
@@ -90,7 +90,7 @@
       },
       "detail": {
         "en": "Scan downloaded files for malware, and block file types that users never need.",
-        "ar": "افحص الملفات المنزلة بحثا عن البرمجيات الضارة، واحجب أنواع الملفات التي لا يحتاج إليها المستخدمون أبدا."
+        "ar": "افحص الملفات المنزلة بحثا عن البرمجيات الخبيثة، واحجب أنواع الملفات التي لا يحتاج إليها المستخدمون أبدا."
       },
       "nist": [
         "SI-3"
@@ -110,7 +110,7 @@
       },
       "detail": {
         "en": "Block unsanctioned services, restrict risky actions in sanctioned ones, and use API connections to find oversharing.",
-        "ar": "احجب الخدمات غير المعتمدة، وقيد الإجراءات الخطرة في المعتمدة، واستخدم الاتصال بالواجهات البرمجية لاكتشاف المشاركة المفرطة."
+        "ar": "احجب الخدمات غير المعتمدة، وقيد الإجراءات الخطرة في المعتمدة، واستخدم الاتصال بواجهات البرمجة لاكتشاف المشاركة المفرطة."
       },
       "nist": [
         "AC-4",
@@ -255,7 +255,7 @@
   "verify": [
     {
       "en": "Visit a test malicious site from a managed laptop at home, and confirm that it is blocked and logged.",
-      "ar": "زر موقعا ضارا اختباريا من حاسوب مدار في المنزل، وتأكد من حجبه وتسجيله."
+      "ar": "زر موقعا خبيثا اختباريا من حاسوب مدار في المنزل، وتأكد من حجبه وتسجيله."
     },
     {
       "en": "Upload a file with test sensitive data to a personal storage service, and confirm that the data loss rule fires.",

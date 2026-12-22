@@ -8,7 +8,7 @@
 
 | Domain | Related patterns |
 | --- | --- |
-| Platform | [P06 Cloud landing zone with guardrails](P06-cloud-landing-zone.md), [P08 Secrets, keys, and workload identity](P08-secrets-keys-workload-identity.md), [P23 Cryptographic agility and post-quantum readiness](P23-crypto-agility.md) |
+| Platform | [P06 Cloud landing zone with guardrails](P06-cloud-landing-zone.md), [P08 Secrets, keys, and workload identity](P08-secrets-keys-workload-identity.md), [P23 Cryptographic agility and post quantum readiness](P23-crypto-agility.md) |
 
 ## The problem
 

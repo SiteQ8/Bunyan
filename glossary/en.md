@@ -32,7 +32,7 @@ Short definitions of the terms used across Bunyan. Where a term matters most in 
 | **Consent phishing** | An attack that tricks a user into granting a malicious app access to their mail or files, with no password stolen at all. | [P25](../patterns/en/P25-saas-guardrails.md) |
 | **Content disarm and reconstruction** | A technique that rebuilds documents from their safe parts only, dropping macros, scripts, and other active content. | [P26](../patterns/en/P26-partner-data-exchange.md) |
 | **Control plane** | The management layer of a platform, such as a cloud console or a cluster API, from which everything else is configured. |  |
-| **Crypto agility** | The ability to change algorithms and keys without redesigning systems, needed for the move to post-quantum cryptography. | [P08](../patterns/en/P08-secrets-keys-workload-identity.md) |
+| **Crypto agility** | The ability to change algorithms and keys without redesigning systems, needed for the move to post quantum cryptography. | [P08](../patterns/en/P08-secrets-keys-workload-identity.md) |
 | **Cryptography bill of materials** | An inventory of the algorithms, keys, certificates, and protocols that a system uses, often shortened to CBOM. | [P23](../patterns/en/P23-crypto-agility.md) |
 | **Data classification** | Sorting data into levels of sensitivity, each with its own handling rules. | [P09](../patterns/en/P09-data-centric-protection.md) |
 | **Data loss prevention** | Tools and rules that detect sensitive data leaving through email, web, devices, or cloud services, and alert or block it. | [P09](../patterns/en/P09-data-centric-protection.md) |
@@ -74,7 +74,7 @@ Short definitions of the terms used across Bunyan. Where a term matters most in 
 | **Phishing-resistant MFA** | MFA that an attacker cannot relay through a fake site, such as passkeys, security keys, or smart cards. | [P02](../patterns/en/P02-identity-control-plane.md) |
 | **Policy decision point** | The component that evaluates a request against policy and signals and returns allow or deny. | [P01](../patterns/en/P01-zero-trust-access.md) |
 | **Policy enforcement point** | The component that sits in the path of a request and carries out the decision of the policy decision point. | [P01](../patterns/en/P01-zero-trust-access.md) |
-| **Post-quantum cryptography** | Public key algorithms designed to resist attack by quantum computers, such as ML-KEM and ML-DSA. | [P23](../patterns/en/P23-crypto-agility.md) |
+| **Post quantum cryptography** | Public key algorithms designed to resist attack by quantum computers, such as ML-KEM and ML-DSA. | [P23](../patterns/en/P23-crypto-agility.md) |
 | **Preventive guardrail** | A policy set above workloads that makes certain actions impossible, such as disabling logs or creating public storage. | [P06](../patterns/en/P06-cloud-landing-zone.md) |
 | **Privileged access management** | Tools and processes that broker, time-limit, approve, and record privileged access. | [P03](../patterns/en/P03-tiered-privileged-access.md) |
 | **Privileged access workstation** | A hardened device used only for administration, with no email or general web browsing. | [P03](../patterns/en/P03-tiered-privileged-access.md) |

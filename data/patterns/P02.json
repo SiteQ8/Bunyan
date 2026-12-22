@@ -222,7 +222,7 @@
       },
       "detail": {
         "en": "Administer the identity provider only from privileged access workstations, watch its configuration for changes, and alert on new federation trusts or token signing keys.",
-        "ar": "لا تدر مزود الهوية إلا من محطات عمل مخصصة للصلاحيات الحساسة، وراقب أي تغيير في إعداداته، وأطلق تنبيها عند إضافة علاقة ثقة اتحادية جديدة أو مفتاح جديد لتوقيع الرموز."
+        "ar": "لا تدر مزود الهوية إلا من محطات عمل مخصصة للصلاحيات الحساسة، وراقب أي تغيير في إعداداته، وأطلق تنبيها عند إضافة علاقة ثقة جديدة في اتحاد الهويات أو مفتاح جديد لتوقيع الرموز."
       },
       "nist": [
         "AC-6(5)",
@@ -250,7 +250,7 @@
     },
     {
       "en": "Which applications cannot federate, and what compensating controls apply to them?",
-      "ar": "ما التطبيقات التي يتعذر ربطها بمزود الهوية، وما الضوابط البديلة التي تطبق عليها؟"
+      "ar": "ما التطبيقات التي يتعذر ربطها بمزود الهوية، وما الضوابط التعويضية المطبقة عليها؟"
     }
   ],
   "tradeoffs": [

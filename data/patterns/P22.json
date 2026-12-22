@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "A second data centre or cloud region is often in the plan but not in practice: failover has never been run from end to end, the standby depends on the same identity provider, DNS, or network link as the primary, and replication copies corruption and ransomware as faithfully as good data. Regulators now expect critical services to stay within tolerances for disruption, and to show evidence that they can.",
-    "ar": "كثيرا ما يكون مركز البيانات الثاني أو المنطقة السحابية الثانية في الخطة وحدها، إذ لم ينفذ التحويل كاملا من أوله إلى آخره قط، ويعتمد الموقع الاحتياطي على مزود الهوية أو خدمة أسماء النطاقات أو وصلة الشبكة نفسها التي يعتمد عليها الموقع الرئيسي، بينما ينقل النسخ المتماثل فساد البيانات وبرمجيات الفدية بالأمانة نفسها التي ينقل بها البيانات السليمة، وتتوقع الجهات الرقابية اليوم أن تبقى الخدمات الحرجة ضمن حدود احتمال التعطل وأن تقدم دليلا على قدرتها على ذلك."
+    "ar": "كثيرا ما يكون مركز البيانات الثاني أو المنطقة السحابية الثانية في الخطة وحدها، إذ لم ينفذ التحويل كاملا من أوله إلى آخره قط، ويعتمد الموقع الاحتياطي على مزود الهوية أو خدمة أسماء النطاقات أو وصلة الشبكة نفسها التي يعتمد عليها الموقع الرئيسي، بينما ينقل النسخ المتماثل فساد البيانات وبرمجيات الفدية بالأمانة نفسها التي ينقل بها البيانات السليمة، وتتوقع الجهات التنظيمية اليوم أن تبقى الخدمات الحرجة ضمن حدود احتمال التعطل وأن تقدم دليلا على قدرتها على ذلك."
   },
   "useWhen": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "en": "A regulator sets tolerances for disruption, or expects tested continuity plans.",
-      "ar": "تحدد جهة رقابية حدودا لاحتمال التعطل، أو تتوقع خطط استمرارية مختبرة."
+      "ar": "تحدد جهة تنظيمية حدودا لاحتمال التعطل، أو تتوقع خطط استمرارية مختبرة."
     },
     {
       "en": "The service runs in one site, one region, or on one provider.",

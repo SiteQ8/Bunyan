@@ -25,7 +25,7 @@
           "id": "api",
           "label": {
             "en": "An API platform for partners or other systems",
-            "ar": "منصة واجهات برمجية للشركاء أو لأنظمة أخرى"
+            "ar": "منصة واجهات برمجة للشركاء أو لأنظمة أخرى"
           }
         },
         {
@@ -674,7 +674,7 @@
       "when": "always",
       "because": {
         "en": "Controlled egress stops malware from reaching its operators and data from leaving quietly.",
-        "ar": "تمنع الحركة الصادرة المضبوطة البرمجيات الضارة من الاتصال بمشغليها وتمنع البيانات من الخروج خفية."
+        "ar": "تمنع الحركة الصادرة المضبوطة البرمجيات الخبيثة من الاتصال بمشغليها وتمنع البيانات من الخروج خفية."
       }
     },
     {
@@ -719,7 +719,7 @@
       },
       "because": {
         "en": "Its clients call APIs, and authorisation flaws are the most common way data leaks from them.",
-        "ar": "يستدعي عملاؤه واجهات برمجية، وثغرات التحقق من الصلاحيات أكثر طرق تسرب البيانات منها شيوعا."
+        "ar": "يستدعي عملاؤه واجهات برمجة، وثغرات التحقق من الصلاحيات أكثر طرق تسرب البيانات منها شيوعا."
       }
     },
     {
@@ -731,7 +731,7 @@
       },
       "because": {
         "en": "Partners integrate through APIs, which need strong client authentication.",
-        "ar": "يتكامل الشركاء عبر واجهات برمجية تحتاج إلى تحقق قوي من هوية العملاء."
+        "ar": "يتكامل الشركاء عبر واجهات برمجة تحتاج إلى تحقق قوي من هوية العملاء."
       }
     },
     {
@@ -746,7 +746,7 @@
       },
       "because": {
         "en": "Its tools and data services are reached through APIs that need the same controls.",
-        "ar": "يوصل إلى أدواته وخدمات بياناته عبر واجهات برمجية تحتاج إلى الضوابط نفسها."
+        "ar": "يوصل إلى أدواته وخدمات بياناته عبر واجهات برمجة تحتاج إلى الضوابط نفسها."
       }
     },
     {
@@ -1110,7 +1110,7 @@
       },
       "because": {
         "en": "Staff reach the web and SaaS directly, and that traffic is where malware arrives and data leaves.",
-        "ar": "يصل الموظفون إلى الويب والخدمات السحابية مباشرة، وفي تلك الحركة تصل البرمجيات الضارة وتخرج البيانات."
+        "ar": "يصل الموظفون إلى الويب والخدمات السحابية مباشرة، وفي تلك الحركة تصل البرمجيات الخبيثة وتخرج البيانات."
       }
     },
     {
@@ -1222,7 +1222,7 @@
         ]
       },
       "because": {
-        "en": "A mature programme is expected to know its cryptography and to have a post-quantum plan.",
+        "en": "A mature programme is expected to know its cryptography and to have a post quantum plan.",
         "ar": "يتوقع من البرنامج الناضج أن يعرف استخدامات التشفير لديه وأن يملك خطة لما بعد الحوسبة الكمية."
       }
     },
@@ -1240,7 +1240,7 @@
       },
       "because": {
         "en": "Regulators expect incidents to be reported with facts within hours, which is only possible if the evidence was designed in.",
-        "ar": "تتوقع الجهات الرقابية الإبلاغ عن الحوادث بحقائق خلال ساعات، ولا يمكن ذلك إلا إذا صممت الأدلة مسبقا."
+        "ar": "تتوقع الجهات التنظيمية الإبلاغ عن الحوادث بحقائق خلال ساعات، ولا يمكن ذلك إلا إذا صممت الأدلة مسبقا."
       }
     },
     {
@@ -1377,7 +1377,7 @@
       },
       "because": {
         "en": "Banking and payment apps are the main target of mobile malware and cloned apps.",
-        "ar": "تطبيقات البنوك والمدفوعات هي الهدف الأول لبرمجيات الهاتف الضارة والتطبيقات المستنسخة."
+        "ar": "تطبيقات البنوك والمدفوعات هي الهدف الأول لبرمجيات الهاتف الخبيثة والتطبيقات المستنسخة."
       }
     },
     {
@@ -1478,7 +1478,7 @@
       },
       "because": {
         "en": "Banking and national data in the cloud must stay under local jurisdiction and your control, as regulators in the region expect.",
-        "ar": "يجب أن تبقى البيانات المصرفية والوطنية في السحابة تحت الولاية القضائية المحلية وتحت سيطرتك، كما تتوقع الجهات الرقابية في المنطقة."
+        "ar": "يجب أن تبقى البيانات المصرفية والوطنية في السحابة تحت الولاية القضائية المحلية وتحت سيطرتك، كما تتوقع الجهات التنظيمية في المنطقة."
       }
     },
     {
@@ -1782,7 +1782,7 @@
       "id": "endpoint-malware",
       "title": {
         "en": "Malware run by a user on a laptop",
-        "ar": "برمجية ضارة يشغلها مستخدم على حاسوبه"
+        "ar": "برمجية خبيثة يشغلها مستخدم على حاسوبه"
       },
       "refs": [
         "T1204",
@@ -1877,7 +1877,7 @@
       "id": "api-authorization",
       "title": {
         "en": "Reading or changing other people's data through an API",
-        "ar": "قراءة بيانات الآخرين أو تعديلها عبر واجهة برمجية"
+        "ar": "قراءة بيانات الآخرين أو تعديلها عبر واجهة برمجة"
       },
       "refs": [
         "API1:2023",
@@ -1906,7 +1906,7 @@
       "id": "mobile-app-abuse",
       "title": {
         "en": "Cloned apps and malware on customers' phones",
-        "ar": "تطبيقات مستنسخة وبرمجيات ضارة على هواتف العملاء"
+        "ar": "تطبيقات مستنسخة وبرمجيات خبيثة على هواتف العملاء"
       },
       "refs": [
         "M7:2024",
@@ -2038,7 +2038,7 @@
       "id": "tampered-exchange",
       "title": {
         "en": "Tampered or malicious files from a partner",
-        "ar": "ملفات معدلة أو ضارة من شريك"
+        "ar": "ملفات معدلة أو خبيثة من شريك"
       },
       "refs": [
         "T1565.002",
@@ -2057,7 +2057,7 @@
       "id": "web-threats",
       "title": {
         "en": "Malware from the web, and data leaving through web services",
-        "ar": "برمجيات ضارة من الويب وبيانات تخرج عبر خدمات الويب"
+        "ar": "برمجيات خبيثة من الويب وبيانات تخرج عبر خدمات الويب"
       },
       "refs": [
         "T1189",
@@ -2618,7 +2618,7 @@
               {
                 "label": {
                   "en": "API gateway",
-                  "ar": "بوابة الواجهات البرمجية"
+                  "ar": "بوابة واجهات البرمجة"
                 },
                 "pattern": "P07"
               },
@@ -2861,7 +2861,7 @@
               {
                 "label": {
                   "en": "API gateway",
-                  "ar": "بوابة الواجهات البرمجية"
+                  "ar": "بوابة واجهات البرمجة"
                 },
                 "pattern": "P07"
               },
@@ -3885,7 +3885,7 @@
         "ar": "موقع ثان جاهز لتولي العمل"
       },
       "P23": {
-        "en": "Crypto inventory and post-quantum plan",
+        "en": "Crypto inventory and post quantum plan",
         "ar": "جرد التشفير وخطة ما بعد الحوسبة الكمية"
       },
       "P24": {

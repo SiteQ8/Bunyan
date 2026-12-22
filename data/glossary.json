@@ -277,7 +277,7 @@
       },
       "definition": {
         "en": "The management layer of a platform, such as a cloud console or a cluster API, from which everything else is configured.",
-        "ar": "طبقة الإدارة في المنصة مثل لوحة تحكم السحابة أو الواجهة البرمجية للعنقود، ومنها يضبط كل ما سواها."
+        "ar": "طبقة الإدارة في المنصة مثل لوحة تحكم السحابة أو واجهة البرمجة في العنقود، ومنها يضبط كل ما سواها."
       }
     },
     {
@@ -287,7 +287,7 @@
         "ar": "مرونة التشفير"
       },
       "definition": {
-        "en": "The ability to change algorithms and keys without redesigning systems, needed for the move to post-quantum cryptography.",
+        "en": "The ability to change algorithms and keys without redesigning systems, needed for the move to post quantum cryptography.",
         "ar": "القدرة على تغيير الخوارزميات والمفاتيح دون إعادة تصميم الأنظمة، وهي ضرورية للانتقال إلى تشفير ما بعد الحوسبة الكمية."
       },
       "pattern": "P08"
@@ -415,7 +415,7 @@
       "id": "dast",
       "term": {
         "en": "Dynamic application security testing",
-        "ar": "الاختبار الأمني الديناميكي للتطبيقات"
+        "ar": "التحليل الديناميكي للتطبيقات"
       },
       "definition": {
         "en": "Testing a running application from the outside, the way an attacker would, to find weaknesses that can be exploited.",
@@ -475,7 +475,7 @@
       "id": "excessive-agency",
       "term": {
         "en": "Excessive agency",
-        "ar": "الصلاحيات المفرطة للوكيل"
+        "ar": "الإفراط في الصلاحيات"
       },
       "definition": {
         "en": "Giving an AI system more tools, permissions, or autonomy than its task needs, so that a manipulated model can do real harm.",
@@ -657,7 +657,7 @@
       },
       "definition": {
         "en": "Malware inside the browser that changes what the user sends or sees, while the connection itself stays secure.",
-        "ar": "برمجية ضارة داخل المتصفح تغير ما يرسله المستخدم أو يراه، بينما يبقى الاتصال نفسه آمنا."
+        "ar": "برمجية خبيثة داخل المتصفح تغير ما يرسله المستخدم أو يراه، بينما يبقى الاتصال نفسه آمنا."
       },
       "pattern": "P32"
     },
@@ -784,7 +784,7 @@
     {
       "id": "post-quantum-cryptography",
       "term": {
-        "en": "Post-quantum cryptography",
+        "en": "Post quantum cryptography",
         "ar": "التشفير لما بعد الحوسبة الكمية"
       },
       "definition": {
@@ -1045,7 +1045,7 @@
       "id": "sast",
       "term": {
         "en": "Static application security testing",
-        "ar": "الاختبار الأمني الثابت للتطبيقات"
+        "ar": "التحليل الساكن للتطبيقات"
       },
       "definition": {
         "en": "Analysis of source code for security weaknesses without running it, usually on every pull request.",

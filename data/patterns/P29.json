@@ -12,12 +12,12 @@
   },
   "problem": {
     "en": "Agents do not only answer questions: they read mail and documents, call APIs, run code, and change records. Any text they read, such as an email, a web page, or a document in a shared drive, can carry instructions that the model follows, and agents are often connected with broad service credentials that let one injected instruction move money, leak data, or delete records. Tools and servers added through protocols such as MCP bring their own code and permissions, often without review.",
-    "ar": "لا يكتفي الوكلاء بالإجابة عن الأسئلة، بل يقرؤون البريد والمستندات، ويستدعون الواجهات البرمجية، ويشغلون الشيفرة، ويعدلون السجلات، وقد يحمل أي نص يقرؤونه مثل رسالة بريد أو صفحة ويب أو مستند في مجلد مشترك تعليمات ينفذها النموذج، كما يربط الوكلاء في الغالب ببيانات دخول خدمية واسعة الصلاحيات تسمح لتعليمة واحدة مدسوسة بتحويل أموال أو تسريب بيانات أو حذف سجلات، بينما تجلب الأدوات والخوادم المضافة عبر بروتوكولات مثل MCP شيفرتها وصلاحياتها الخاصة، وكثيرا ما يحدث ذلك دون مراجعة."
+    "ar": "لا يكتفي الوكلاء بالإجابة عن الأسئلة، بل يقرؤون البريد والمستندات، ويستدعون واجهات البرمجة، ويشغلون الشيفرة، ويعدلون السجلات، وقد يحمل أي نص يقرؤونه مثل رسالة بريد أو صفحة ويب أو مستند في مجلد مشترك تعليمات ينفذها النموذج، كما يربط الوكلاء في الغالب ببيانات دخول خدمية واسعة الصلاحيات تسمح لتعليمة واحدة مدسوسة بتحويل أموال أو تسريب بيانات أو حذف سجلات، بينما تجلب الأدوات والخوادم المضافة عبر بروتوكولات مثل MCP شيفرتها وصلاحياتها الخاصة، وكثيرا ما يحدث ذلك دون مراجعة."
   },
   "useWhen": [
     {
       "en": "An AI assistant can call tools, APIs, or other systems, not only answer questions.",
-      "ar": "يستطيع مساعد الذكاء الاصطناعي استدعاء الأدوات أو الواجهات البرمجية أو الأنظمة الأخرى، لا الإجابة عن الأسئلة فقط."
+      "ar": "يستطيع مساعد الذكاء الاصطناعي استدعاء الأدوات أو واجهات البرمجة أو الأنظمة الأخرى، لا الإجابة عن الأسئلة فقط."
     },
     {
       "en": "Agents read content from outside, such as email, web pages, or shared documents.",

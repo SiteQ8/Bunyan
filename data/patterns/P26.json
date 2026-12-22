@@ -12,12 +12,12 @@
   },
   "problem": {
     "en": "Organisations exchange payment files, statements, and customer data with banks, suppliers, and regulators over a patchwork of SFTP servers, shared mailboxes, and scripts that nobody owns. Credentials are shared and never rotated, files arrive unscanned and go straight into core systems, and when a payment file is altered in transit or a partner is compromised, there is no record to show what was sent, by whom, and whether it changed.",
-    "ar": "تتبادل المؤسسات ملفات المدفوعات والكشوف وبيانات العملاء مع البنوك والموردين والجهات الرقابية عبر خليط من خوادم SFTP وصناديق بريد مشتركة ونصوص برمجية لا يملكها أحد، فتتداول بيانات الدخول نفسها ولا تستبدل أبدا، وتصل الملفات دون فحص لتدخل الأنظمة الأساسية مباشرة، وحين يعدل ملف مدفوعات أثناء نقله أو يخترق شريك لا يوجد سجل يبين ما الذي أرسل ومن أرسله وهل تغير."
+    "ar": "تتبادل المؤسسات ملفات المدفوعات والكشوف وبيانات العملاء مع البنوك والموردين والجهات التنظيمية عبر خليط من خوادم SFTP وصناديق بريد مشتركة ونصوص برمجية لا يملكها أحد، فتتداول بيانات الدخول نفسها ولا تستبدل أبدا، وتصل الملفات دون فحص لتدخل الأنظمة الأساسية مباشرة، وحين يعدل ملف مدفوعات أثناء نقله أو يخترق شريك لا يوجد سجل يبين ما الذي أرسل ومن أرسله وهل تغير."
   },
   "useWhen": [
     {
       "en": "You send or receive files or bulk data with partners, suppliers, or regulators.",
-      "ar": "ترسل الملفات أو البيانات المجمعة إلى الشركاء أو الموردين أو الجهات الرقابية أو تستقبلها منهم."
+      "ar": "ترسل الملفات أو البيانات المجمعة إلى الشركاء أو الموردين أو الجهات التنظيمية أو تستقبلها منهم."
     },
     {
       "en": "Payment instructions, statements, or customer records travel as files.",
@@ -35,7 +35,7 @@
     },
     {
       "en": "Scan everything that arrives for malware, validate it against the expected format, and rebuild risky document types with content disarm and reconstruction, so that only clean, well-formed data moves inward. Bring each partner on board with an agreement that names the data, the channel, the keys, and the contacts, rotate keys on a schedule, and log every transfer with who, what, when, and a hash, so that disputes and investigations have evidence.",
-      "ar": "افحص كل ما يصل بحثا عن البرمجيات الضارة، وتحقق من مطابقته للصيغة المتوقعة، وأعد بناء أنواع المستندات الخطرة بتقنية نزع المحتوى وإعادة بنائه، حتى لا تنتقل إلى الداخل إلا بيانات نظيفة سليمة البنية، ثم أدخل كل شريك باتفاقية تحدد البيانات والقناة والمفاتيح وجهات التواصل، وبدل المفاتيح وفق جدول، وسجل في كل عملية نقل من أرسل وماذا أرسل ومتى مع قيمة تجزئة، حتى يوجد دليل عند النزاع أو التحقيق."
+      "ar": "افحص كل ما يصل بحثا عن البرمجيات الخبيثة، وتحقق من مطابقته للصيغة المتوقعة، وأعد بناء أنواع المستندات الخطرة بتقنية نزع المحتوى وإعادة بنائه، حتى لا تنتقل إلى الداخل إلا بيانات نظيفة سليمة البنية، ثم أدخل كل شريك باتفاقية تحدد البيانات والقناة والمفاتيح وجهات التواصل، وبدل المفاتيح وفق جدول، وسجل في كل عملية نقل من أرسل وماذا أرسل ومتى مع قيمة تجزئة، حتى يوجد دليل عند النزاع أو التحقيق."
     }
   ],
   "controls": [
@@ -109,7 +109,7 @@
       },
       "detail": {
         "en": "Hold incoming files in quarantine, scan them for malware, and validate them against the expected format before release.",
-        "ar": "احتجز الملفات الواردة في منطقة عزل، وافحصها بحثا عن البرمجيات الضارة، وتحقق من مطابقتها للصيغة المتوقعة قبل إطلاقها."
+        "ar": "احتجز الملفات الواردة في منطقة عزل، وافحصها بحثا عن البرمجيات الخبيثة، وتحقق من مطابقتها للصيغة المتوقعة قبل إطلاقها."
       },
       "nist": [
         "SI-3",
@@ -252,7 +252,7 @@
   "verify": [
     {
       "en": "Send a test file with a harmless malware signature, and confirm that it stays in quarantine.",
-      "ar": "أرسل ملفا اختباريا غير مؤذ يحمل بصمة برمجية ضارة معروفة، وتأكد من بقائه في منطقة العزل."
+      "ar": "أرسل ملفا اختباريا غير مؤذ يحمل بصمة برمجية خبيثة معروفة، وتأكد من بقائه في منطقة العزل."
     },
     {
       "en": "Change one byte of a signed test payment file, and confirm that it is rejected before release.",

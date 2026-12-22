@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Customer accounts are attacked at scale with passwords leaked from other sites, with phishing pages that relay one-time codes in real time, and with SIM swaps that redirect text messages. Each successful takeover becomes fraud, a complaint, and a question from the regulator, while controls that frustrate honest customers push them to call centres, where recovery is often the weakest link.",
-    "ar": "تتعرض حسابات العملاء لهجمات واسعة ببيانات دخول مسربة من مواقع أخرى، وبصفحات تصيد تمرر الرموز المؤقتة لحظة إدخالها، وبتبديل شرائح الاتصال لتحويل الرسائل النصية، ثم يتحول كل استيلاء ناجح إلى احتيال وشكوى وسؤال من الجهة الرقابية، بينما تدفع الضوابط التي تزعج العملاء الصادقين إلى مراكز الاتصال، وهناك تكون استعادة الحساب في الغالب أضعف حلقة."
+    "ar": "تتعرض حسابات العملاء لهجمات واسعة ببيانات دخول مسربة من مواقع أخرى، وبصفحات تصيد تمرر الرموز المؤقتة لحظة إدخالها، وبتبديل شرائح الاتصال لتحويل الرسائل النصية، ثم يتحول كل استيلاء ناجح إلى احتيال وشكوى وسؤال من الجهة التنظيمية، بينما تدفع الضوابط التي تزعج العملاء الصادقين إلى مراكز الاتصال، وهناك تكون استعادة الحساب في الغالب أضعف حلقة."
   },
   "useWhen": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "en": "Fraud from account takeover already costs you, or a regulator expects strong customer authentication.",
-      "ar": "يكلفك الاحتيال الناتج عن الاستيلاء على الحسابات بالفعل، أو تتوقع الجهة الرقابية تحققا قويا من هوية العملاء."
+      "ar": "يكلفك الاحتيال الناتج عن الاستيلاء على الحسابات بالفعل، أو تتوقع الجهة التنظيمية تحققا قويا من هوية العملاء."
     }
   ],
   "design": [

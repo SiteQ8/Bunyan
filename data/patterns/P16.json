@@ -30,7 +30,7 @@
     {
       "level": "foundation",
       "name": { "en": "Keep the control plane private", "ar": "أبق مستوى التحكم خاصا" },
-      "detail": { "en": "Restrict access to the API server to private networks or approved addresses, and authenticate administrators through the identity provider with MFA.", "ar": "اقصر الوصول إلى خادم الواجهة البرمجية للعنقود على الشبكات الخاصة أو العناوين المعتمدة، وتحقق من هوية المسؤولين عبر مزود الهوية بمصادقة متعددة العوامل." },
+      "detail": { "en": "Restrict access to the API server to private networks or approved addresses, and authenticate administrators through the identity provider with MFA.", "ar": "اقصر الوصول إلى خادم واجهة البرمجة في العنقود على الشبكات الخاصة أو العناوين المعتمدة، وتحقق من هوية المسؤولين عبر مزود الهوية بمصادقة متعددة العوامل." },
       "nist": ["AC-17", "SC-7", "IA-2(1)"], "cis": ["6.5"], "iso": ["8.20", "8.5"]
     },
     {
@@ -87,7 +87,7 @@
     { "en": "Runtime agents need deep access to the host, so they must be trusted and kept up to date themselves.", "ar": "تحتاج برامج المراقبة أثناء التشغيل إلى وصول عميق إلى المضيف، فيجب أن تكون موثوقة وأن تحدث باستمرار." }
   ],
   "antipatterns": [
-    { "en": "A public API server protected only by a static token.", "ar": "خادم واجهة برمجية عام لا يحميه إلا رمز ثابت." },
+    { "en": "A public API server protected only by a static token.", "ar": "خادم واجهة برمجة عام لا يحميه إلا رمز ثابت." },
     { "en": "Every workload using the default service account with read access across the whole cluster.", "ar": "حساب خدمة افتراضي تستخدمه كل أحمال العمل وله صلاحية قراءة على العنقود كله." },
     { "en": "Secrets stored as plain Kubernetes secrets and copied between namespaces.", "ar": "حفظ الأسرار في كائنات Secret العادية في Kubernetes ونسخها بين مساحات الأسماء." }
   ],

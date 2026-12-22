@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "A mobile app is software you hand to the attacker. It can be decompiled to find API keys and hidden endpoints, repackaged with malware and published under your name, run on rooted devices with hooking tools that bypass its checks, and targeted by overlay and accessibility malware that reads one-time codes. Backends that trust whatever the app sends, and apps that keep tokens or data in plain files, turn each of these into fraud.",
-    "ar": "تطبيق الهاتف برنامج تسلمه للمهاجم بنفسك، إذ يمكن تفكيكه لاستخراج مفاتيح الواجهات البرمجية ونقاط الوصول المخفية، وإعادة تغليفه ببرمجية ضارة ونشره باسمك، وتشغيله على أجهزة مكسورة الحماية بأدوات اعتراض تتجاوز فحوصه، واستهدافه ببرمجيات تراكب وبرمجيات تستغل خدمات إمكانية الوصول لقراءة الرموز المؤقتة، بينما تحول الخوادم التي تثق بكل ما يرسله التطبيق والتطبيقات التي تحفظ الرموز أو البيانات في ملفات مكشوفة كل ذلك إلى احتيال."
+    "ar": "تطبيق الهاتف برنامج تسلمه للمهاجم بنفسك، إذ يمكن تفكيكه لاستخراج مفاتيح واجهات البرمجة ونقاط الوصول المخفية، وإعادة تغليفه ببرمجية خبيثة ونشره باسمك، وتشغيله على أجهزة مكسورة الحماية بأدوات اعتراض تتجاوز فحوصه، واستهدافه ببرمجيات تراكب وبرمجيات تستغل خدمات إمكانية الوصول لقراءة الرموز المؤقتة، بينما تحول الخوادم التي تثق بكل ما يرسله التطبيق والتطبيقات التي تحفظ الرموز أو البيانات في ملفات مكشوفة كل ذلك إلى احتيال."
   },
   "useWhen": [
     {
@@ -21,17 +21,17 @@
     },
     {
       "en": "The app talks to APIs that are also reachable from the internet.",
-      "ar": "يتصل التطبيق بواجهات برمجية يمكن الوصول إليها من الإنترنت أيضا."
+      "ar": "يتصل التطبيق بواجهات برمجة يمكن الوصول إليها من الإنترنت أيضا."
     },
     {
       "en": "Fraud through malware or cloned apps already reaches your customers or your sector.",
-      "ar": "يصل الاحتيال بالبرمجيات الضارة أو التطبيقات المستنسخة إلى عملائك أو قطاعك بالفعل."
+      "ar": "يصل الاحتيال بالبرمجيات الخبيثة أو التطبيقات المستنسخة إلى عملائك أو قطاعك بالفعل."
     }
   ],
   "design": [
     {
       "en": "Keep secrets and decisions on the server: the app holds no shared API keys, every request carries a short-lived token bound to the device, and the backend enforces authorisation and limits as if the app did not exist. Use platform attestation, such as Play Integrity and App Attest, so that the backend can tell your genuine app on a genuine device from a script or a modified copy, and step up or refuse when it cannot.",
-      "ar": "أبق الأسرار والقرارات في الخوادم، فلا يحمل التطبيق مفاتيح مشتركة للواجهات البرمجية، ويحمل كل طلب رمزا قصير العمر مرتبطا بالجهاز، وتتحقق الخوادم من الصلاحيات والحدود كأن التطبيق غير موجود، ثم استخدم إثبات سلامة المنصة مثل Play Integrity وApp Attest حتى تميز الخوادم تطبيقك الأصلي على جهاز سليم من نص برمجي أو نسخة معدلة، فتطلب إثباتا أقوى أو ترفض حين يتعذر ذلك."
+      "ar": "أبق الأسرار والقرارات في الخوادم، فلا يحمل التطبيق مفاتيح مشتركة لواجهات البرمجة، ويحمل كل طلب رمزا قصير العمر مرتبطا بالجهاز، وتتحقق الخوادم من الصلاحيات والحدود كأن التطبيق غير موجود، ثم استخدم إثبات سلامة المنصة مثل Play Integrity وApp Attest حتى تميز الخوادم تطبيقك الأصلي على جهاز سليم من نص برمجي أو نسخة معدلة، فتطلب إثباتا أقوى أو ترفض حين يتعذر ذلك."
     },
     {
       "en": "Protect what the app keeps and sends: store tokens and keys in the platform keystore, keep sensitive data out of shared storage, logs, and screenshots, and use TLS with strict validation. Harden the app itself with obfuscation, tamper and hooking detection, and runtime protection for sensitive flows, test it against the OWASP MASVS before each major release, and watch the stores for clones that impersonate your brand.",
@@ -47,7 +47,7 @@
       },
       "detail": {
         "en": "Ship no shared API keys or credentials in the app, and issue short-lived tokens per user and per device instead.",
-        "ar": "لا تضع في التطبيق مفاتيح أو بيانات دخول مشتركة للواجهات البرمجية، وأصدر بدلا منها رموزا قصيرة العمر لكل مستخدم ولكل جهاز."
+        "ar": "لا تضع في التطبيق مفاتيح أو بيانات دخول مشتركة لواجهات البرمجة، وأصدر بدلا منها رموزا قصيرة العمر لكل مستخدم ولكل جهاز."
       },
       "nist": [
         "IA-5",
@@ -148,7 +148,7 @@
       },
       "detail": {
         "en": "Test each major release against the OWASP MASVS, including a penetration test of the app and its APIs.",
-        "ar": "اختبر كل إصدار رئيسي وفق معيار OWASP MASVS، بما في ذلك اختبار اختراق للتطبيق وواجهاته البرمجية."
+        "ar": "اختبر كل إصدار رئيسي وفق معيار OWASP MASVS، بما في ذلك اختبار اختراق للتطبيق ولواجهات البرمجة التي يتصل بها."
       },
       "nist": [
         "SA-11",
@@ -231,7 +231,7 @@
   "antipatterns": [
     {
       "en": "API keys or signing secrets embedded in the app.",
-      "ar": "مفاتيح واجهات برمجية أو أسرار توقيع مضمنة في التطبيق."
+      "ar": "مفاتيح واجهات برمجة أو أسرار توقيع مضمنة في التطبيق."
     },
     {
       "en": "Business rules checked only in the app, and trusted by the backend.",
@@ -249,7 +249,7 @@
     },
     {
       "en": "Call the APIs from a script with a valid user token, and confirm that the failed attestation triggers the agreed response.",
-      "ar": "استدع الواجهات البرمجية من نص برمجي برمز مستخدم صالح، وتأكد من أن إخفاق إثبات السلامة يطلق الاستجابة المتفق عليها."
+      "ar": "استدع واجهات البرمجة من نص برمجي برمز مستخدم صالح، وتأكد من أن إخفاق إثبات السلامة يطلق الاستجابة المتفق عليها."
     },
     {
       "en": "Run the app on a rooted test device with a hooking tool, and confirm that sensitive flows are protected and reported.",

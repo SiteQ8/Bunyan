@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Start at design: record security requirements for each application, threat model new features and major changes, and use approved components and patterns so that teams do not solve the same problems differently. Put checks where developers work: secret scanning before commit, static analysis, dependency analysis, and scanning of infrastructure as code on every pull request, with the results shown in the review instead of a separate portal.",
-      "ar": "ابدأ من التصميم، فوثق المتطلبات الأمنية لكل تطبيق، ونمذج التهديدات للميزات الجديدة والتغييرات الكبرى، واستخدم مكونات وأنماطا معتمدة حتى لا تحل الفرق المشكلات نفسها بطرق مختلفة، ثم ضع الفحوص حيث يعمل المطورون، أي فحص الأسرار قبل الإيداع، والتحليل الثابت، وتحليل الاعتماديات، وفحص شيفرة البنية التحتية عند كل طلب دمج، مع عرض النتائج في المراجعة نفسها لا في بوابة منفصلة."
+      "ar": "ابدأ من التصميم، فوثق المتطلبات الأمنية لكل تطبيق، ونمذج التهديدات للميزات الجديدة والتغييرات الكبرى، واستخدم مكونات وأنماطا معتمدة حتى لا تحل الفرق المشكلات نفسها بطرق مختلفة، ثم ضع الفحوص حيث يعمل المطورون، أي فحص الأسرار قبل الإيداع، والتحليل الساكن، وتحليل الاعتماديات، وفحص شيفرة البنية التحتية عند كل طلب دمج، مع عرض النتائج في المراجعة نفسها لا في بوابة منفصلة."
     },
     {
       "en": "Block merges only on findings that matter, such as leaked secrets, critical vulnerabilities, and exploitable dependencies, and send the rest to the backlog with fix times by severity. Test running applications with dynamic scans and targeted penetration tests before major releases, train developers on the weaknesses you actually find, and give each team a security champion who knows when to ask for help.",
@@ -113,7 +113,7 @@
       },
       "detail": {
         "en": "Run static analysis and checks of infrastructure as code on every pull request, and show the results in the review.",
-        "ar": "شغل التحليل الثابت وفحص شيفرة البنية التحتية عند كل طلب دمج، واعرض النتائج في المراجعة."
+        "ar": "شغل التحليل الساكن وفحص شيفرة البنية التحتية عند كل طلب دمج، واعرض النتائج في المراجعة."
       },
       "nist": [
         "SA-11",

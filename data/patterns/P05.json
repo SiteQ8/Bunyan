@@ -12,12 +12,12 @@
   },
   "problem": {
     "en": "Exploiting public-facing applications is one of the most common ways in, and servers that can reach any address on the internet give malware a free channel to download tools and send data out. Many breaches are noticed only after the data has left.",
-    "ar": "يعد استغلال التطبيقات المكشوفة للعموم من أكثر طرق الاختراق شيوعا، كما أن الخوادم القادرة على الوصول إلى أي عنوان على الإنترنت تمنح البرمجيات الضارة قناة بلا قيد لتنزيل الأدوات وإخراج البيانات، ولذلك لا يكتشف كثير من الاختراقات إلا بعد خروج البيانات."
+    "ar": "يعد استغلال التطبيقات المكشوفة للعموم من أكثر طرق الاختراق شيوعا، كما أن الخوادم القادرة على الوصول إلى أي عنوان على الإنترنت تمنح البرمجيات الخبيثة قناة بلا قيد لتنزيل الأدوات وإخراج البيانات، ولذلك لا يكتشف كثير من الاختراقات إلا بعد خروج البيانات."
   },
   "useWhen": [
     {
       "en": "You publish web applications or APIs to the internet.",
-      "ar": "تنشر تطبيقات ويب أو واجهات برمجية على الإنترنت."
+      "ar": "تنشر تطبيقات ويب أو واجهات برمجة على الإنترنت."
     },
     {
       "en": "Your servers can open connections to any address on the internet.",
@@ -92,7 +92,7 @@
       },
       "detail": {
         "en": "Resolve names through filtering resolvers that block known malicious domains, and log every query.",
-        "ar": "استعلم عن الأسماء عبر خوادم DNS تحجب النطاقات الضارة المعروفة، وسجل كل استعلام."
+        "ar": "استعلم عن الأسماء عبر خوادم DNS تحجب النطاقات الخبيثة المعروفة، وسجل كل استعلام."
       },
       "nist": [
         "SC-7",
@@ -264,7 +264,7 @@
     },
     {
       "en": "Resolve a known malicious test domain, and confirm protective DNS blocks it.",
-      "ar": "استعلم عن نطاق اختبار معروف بأنه ضار، وتأكد من أن خدمة DNS الوقائية تحجبه."
+      "ar": "استعلم عن نطاق اختبار معروف بأنه خبيث، وتأكد من أن خدمة DNS الوقائية تحجبه."
     }
   ],
   "attack": [

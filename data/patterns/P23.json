@@ -3,11 +3,11 @@
   "slug": "crypto-agility",
   "domain": "data",
   "title": {
-    "en": "Cryptographic agility and post-quantum readiness",
+    "en": "Cryptographic agility and post quantum readiness",
     "ar": "مرونة التشفير والجاهزية لما بعد الحوسبة الكمية"
   },
   "summary": {
-    "en": "Know where and how you use cryptography, keep it behind a few well-managed services instead of inside every application, automate certificates and keys, and plan the move to the post-quantum algorithms that NIST has standardised, starting with data that must stay secret for years.",
+    "en": "Know where and how you use cryptography, keep it behind a few well-managed services instead of inside every application, automate certificates and keys, and plan the move to the post quantum algorithms that NIST has standardised, starting with data that must stay secret for years.",
     "ar": "اعرف أين تستخدم التشفير وكيف، واجعله خلف خدمات قليلة محكمة الإدارة بدلا من داخل كل تطبيق، وأتمت الشهادات والمفاتيح، وخطط للانتقال إلى خوارزميات ما بعد الحوسبة الكمية التي اعتمدها NIST معيارا، بدءا بالبيانات التي يجب أن تبقى سرية سنوات طويلة."
   },
   "problem": {
@@ -24,8 +24,8 @@
       "ar": "تدار الشهادات والمفاتيح والخوارزميات يدويا تطبيقا بعد تطبيق."
     },
     {
-      "en": "A regulator or a customer asks for a plan for post-quantum cryptography.",
-      "ar": "تطلب جهة رقابية أو عميل خطة للتشفير لما بعد الحوسبة الكمية."
+      "en": "A regulator or a customer asks for a plan for post quantum cryptography.",
+      "ar": "تطلب جهة تنظيمية أو عميل خطة للتشفير لما بعد الحوسبة الكمية."
     }
   ],
   "design": [
@@ -34,7 +34,7 @@
       "ar": "ابن جردا للتشفير من الشيفرة والإعدادات والشهادات وفحص الشبكة، ووثقه في قائمة مكونات للتشفير تذكر الخوارزميات وأطوال المفاتيح والبروتوكولات والمالكين، ثم ضع سياسة للخوارزميات والبروتوكولات المعتمدة مثل TLS 1.3 على أن يكون TLS 1.2 الحد الأدنى، وافرضها عند الحافة وفي شبكة الخدمات ومسارات البناء، حتى تكتشف الخيارات الضعيفة قبل إطلاقها."
     },
     {
-      "en": "Move cryptography behind shared services: a key management service, a certificate service with automated issuance and renewal, and standard libraries, so that changing an algorithm is a change of configuration, not a rewrite. Plan the migration to the NIST post-quantum standards, ML-KEM in FIPS 203 and ML-DSA in FIPS 204, starting with hybrid key exchange for traffic that protects long-lived data, and ask suppliers for their own plans.",
+      "en": "Move cryptography behind shared services: a key management service, a certificate service with automated issuance and renewal, and standard libraries, so that changing an algorithm is a change of configuration, not a rewrite. Plan the migration to the NIST post quantum standards, ML-KEM in FIPS 203 and ML-DSA in FIPS 204, starting with hybrid key exchange for traffic that protects long-lived data, and ask suppliers for their own plans.",
       "ar": "انقل التشفير إلى خدمات مشتركة، أي خدمة لإدارة المفاتيح وخدمة للشهادات تصدرها وتجددها آليا ومكتبات قياسية، حتى يصبح تغيير الخوارزمية تغييرا في الإعدادات لا إعادة كتابة، ثم خطط للانتقال إلى معايير NIST لما بعد الحوسبة الكمية، أي ML-KEM في FIPS 203 وML-DSA في FIPS 204، بدءا بتبادل المفاتيح الهجين للحركة التي تحمي بيانات طويلة الأمد، واطلب من الموردين خططهم في ذلك."
     }
   ],
@@ -147,7 +147,7 @@
         "ar": "رتب البيانات بحسب مدة بقائها سرية"
       },
       "detail": {
-        "en": "Identify data that must stay confidential beyond the next decade, and put its traffic first in the post-quantum plan.",
+        "en": "Identify data that must stay confidential beyond the next decade, and put its traffic first in the post quantum plan.",
         "ar": "حدد البيانات التي يجب أن تبقى سرية إلى ما بعد العقد القادم، وضع حركتها في مقدمة خطة ما بعد الحوسبة الكمية."
       },
       "nist": [
@@ -165,7 +165,7 @@
     {
       "level": "advanced",
       "name": {
-        "en": "Adopt hybrid post-quantum key exchange",
+        "en": "Adopt hybrid post quantum key exchange",
         "ar": "اعتمد تبادل المفاتيح الهجين لما بعد الحوسبة الكمية"
       },
       "detail": {
@@ -186,11 +186,11 @@
     {
       "level": "advanced",
       "name": {
-        "en": "Hold suppliers to a post-quantum plan",
+        "en": "Hold suppliers to a post quantum plan",
         "ar": "ألزم الموردين بخطة لما بعد الحوسبة الكمية"
       },
       "detail": {
-        "en": "Ask critical suppliers when they will support the NIST post-quantum standards, and make it a condition of new contracts.",
+        "en": "Ask critical suppliers when they will support the NIST post quantum standards, and make it a condition of new contracts.",
         "ar": "اسأل الموردين الحرجين متى سيدعمون معايير NIST لما بعد الحوسبة الكمية، واجعل ذلك شرطا في العقود الجديدة."
       },
       "nist": [
@@ -213,13 +213,13 @@
       "ar": "ما الخوارزميات والبروتوكولات المعتمدة، ومتى يوقف الضعيف منها؟"
     },
     {
-      "en": "Will you move to post-quantum algorithms through hybrid modes first, and where will you start?",
+      "en": "Will you move to post quantum algorithms through hybrid modes first, and where will you start?",
       "ar": "هل ستنتقل إلى خوارزميات ما بعد الحوسبة الكمية بالأنماط الهجينة أولا، ومن أين ستبدأ؟"
     }
   ],
   "tradeoffs": [
     {
-      "en": "Post-quantum keys and signatures are larger, which affects bandwidth, storage, and some older devices.",
+      "en": "Post quantum keys and signatures are larger, which affects bandwidth, storage, and some older devices.",
       "ar": "مفاتيح ما بعد الحوسبة الكمية وتوقيعاتها أكبر حجما، مما يؤثر في عرض النطاق والتخزين وبعض الأجهزة القديمة."
     },
     {
@@ -287,7 +287,7 @@
     },
     {
       "title": {
-        "en": "Miftah, cryptographic inventory and post-quantum readiness",
+        "en": "Miftah, cryptographic inventory and post quantum readiness",
         "ar": "أداة مفتاح لجرد التشفير والجاهزية لما بعد الحوسبة الكمية"
       },
       "url": "https://github.com/SiteQ8/miftah"

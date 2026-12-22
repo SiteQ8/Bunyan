@@ -46,7 +46,7 @@
     "API9:2023": {
       "name": {
         "en": "Improper Inventory Management",
-        "ar": "قصور جرد الواجهات البرمجية"
+        "ar": "قصور جرد واجهات البرمجة"
       },
       "url": "https://owasp.org/API-Security/editions/2023/en/0xa9-improper-inventory-management/"
     },
@@ -74,7 +74,7 @@
     "LLM06:2025": {
       "name": {
         "en": "Excessive Agency",
-        "ar": "الصلاحيات المفرطة للوكيل"
+        "ar": "الإفراط في الصلاحيات"
       },
       "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
     },

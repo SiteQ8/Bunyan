@@ -2,9 +2,9 @@
 
 [العربية](../ar/P23-crypto-agility.md)
 
-# P23 Cryptographic agility and post-quantum readiness
+# P23 Cryptographic agility and post quantum readiness
 
-> Know where and how you use cryptography, keep it behind a few well-managed services instead of inside every application, automate certificates and keys, and plan the move to the post-quantum algorithms that NIST has standardised, starting with data that must stay secret for years.
+> Know where and how you use cryptography, keep it behind a few well-managed services instead of inside every application, automate certificates and keys, and plan the move to the post quantum algorithms that NIST has standardised, starting with data that must stay secret for years.
 
 | Domain | Related patterns |
 | --- | --- |
@@ -18,13 +18,13 @@ Cryptography is spread through applications, devices, libraries, and supplier pr
 
 - Data must stay confidential for many years, such as customer, health, or government records.
 - Certificates, keys, and algorithms are managed by hand, application by application.
-- A regulator or a customer asks for a plan for post-quantum cryptography.
+- A regulator or a customer asks for a plan for post quantum cryptography.
 
 ## The design
 
 Build a cryptographic inventory from code, configuration, certificates, and network scans, recorded as a cryptography bill of materials that lists algorithms, key sizes, protocols, and owners. Set a policy for approved algorithms and protocols, such as TLS 1.3 with TLS 1.2 as the minimum, and enforce it at the edge, in the service mesh, and in build pipelines, so that weak choices are caught before they ship.
 
-Move cryptography behind shared services: a key management service, a certificate service with automated issuance and renewal, and standard libraries, so that changing an algorithm is a change of configuration, not a rewrite. Plan the migration to the NIST post-quantum standards, ML-KEM in FIPS 203 and ML-DSA in FIPS 204, starting with hybrid key exchange for traffic that protects long-lived data, and ask suppliers for their own plans.
+Move cryptography behind shared services: a key management service, a certificate service with automated issuance and renewal, and standard libraries, so that changing an algorithm is a change of configuration, not a rewrite. Plan the migration to the NIST post quantum standards, ML-KEM in FIPS 203 and ML-DSA in FIPS 204, starting with hybrid key exchange for traffic that protects long-lived data, and ask suppliers for their own plans.
 
 ```mermaid
 flowchart LR
@@ -34,7 +34,7 @@ flowchart LR
   POL --> EDGE["Edge and service mesh"]
   KMS["Key management service"] --> APPS["Applications using<br/>standard libraries"]
   CERT["Automated certificates"] --> APPS
-  CBOM --> PQC["Post-quantum plan<br/>long-lived data first"]
+  CBOM --> PQC["Post quantum plan<br/>long-lived data first"]
   PQC --> HYB["Hybrid key exchange<br/>ML-KEM"]
   PQC --> SUP["Supplier plans"]
 ```
@@ -56,25 +56,25 @@ flowchart LR
   `NIST SC-12` `NIST SA-15` `ISO A.8.24` `ISO A.8.28`
 - **Enforce the policy in pipelines and at the edge:** Fail builds that add weak algorithms, and reject weak protocols at load balancers and in the service mesh.
   `NIST SA-11` `NIST SC-8` `CIS 16.12` `ISO A.8.24` `ISO A.8.29`
-- **Rank data by how long it must stay secret:** Identify data that must stay confidential beyond the next decade, and put its traffic first in the post-quantum plan.
+- **Rank data by how long it must stay secret:** Identify data that must stay confidential beyond the next decade, and put its traffic first in the post quantum plan.
   `NIST RA-3` `NIST SC-8` `CIS 3.7` `ISO A.5.12` `ISO A.8.24`
 
 ### Advanced
 
-- **Adopt hybrid post-quantum key exchange:** Use hybrid key exchange that combines a classical algorithm with ML-KEM for traffic that protects long-lived data.
+- **Adopt hybrid post quantum key exchange:** Use hybrid key exchange that combines a classical algorithm with ML-KEM for traffic that protects long-lived data.
   `NIST SC-8` `NIST SC-13` `CIS 3.10` `ISO A.8.24`
-- **Hold suppliers to a post-quantum plan:** Ask critical suppliers when they will support the NIST post-quantum standards, and make it a condition of new contracts.
+- **Hold suppliers to a post quantum plan:** Ask critical suppliers when they will support the NIST post quantum standards, and make it a condition of new contracts.
   `NIST SR-3` `NIST SA-9` `ISO A.5.20`
 
 ## Decisions to record
 
 - Which data must stay secret for more than ten years, and which systems carry it?
 - Which algorithms and protocols are approved, and by what date must the weak ones be gone?
-- Will you move to post-quantum algorithms through hybrid modes first, and where will you start?
+- Will you move to post quantum algorithms through hybrid modes first, and where will you start?
 
 ## Trade-offs
 
-- Post-quantum keys and signatures are larger, which affects bandwidth, storage, and some older devices.
+- Post quantum keys and signatures are larger, which affects bandwidth, storage, and some older devices.
 - Hybrid modes add complexity for a period, in exchange for safety if either algorithm fails.
 - Central cryptographic services make change easy but become critical dependencies that need high availability.
 
@@ -102,4 +102,4 @@ flowchart LR
 
 - [NIST FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard](https://csrc.nist.gov/pubs/fips/203/final)
 - [NIST IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/ipd)
-- [Miftah, cryptographic inventory and post-quantum readiness](https://github.com/SiteQ8/miftah)
+- [Miftah, cryptographic inventory and post quantum readiness](https://github.com/SiteQ8/miftah)

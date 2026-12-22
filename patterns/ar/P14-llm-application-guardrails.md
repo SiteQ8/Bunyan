@@ -10,7 +10,7 @@
 
 | المجال | أنماط ذات صلة |
 | --- | --- |
-| الذكاء الاصطناعي | [P09 حماية محورها البيانات](P09-data-centric-protection.md)، [P07 بوابة الواجهات البرمجية والتحقق من الصلاحيات على كل كائن](P07-api-security.md)، [P02 الهوية مركز التحكم](P02-identity-control-plane.md)، [P10 بيانات الرصد ومسار الكشف](P10-detection-telemetry.md)، [P29 وكلاء ذكاء اصطناعي يستخدمون الأدوات](P29-ai-agents.md) |
+| الذكاء الاصطناعي | [P09 حماية محورها البيانات](P09-data-centric-protection.md)، [P07 بوابة واجهات البرمجة والتحقق من الصلاحيات على كل كائن](P07-api-security.md)، [P02 الهوية مركز التحكم](P02-identity-control-plane.md)، [P10 بيانات الرصد ومسار الكشف](P10-detection-telemetry.md)، [P29 وكلاء ذكاء اصطناعي يستخدمون الأدوات](P29-ai-agents.md) |
 
 ## المشكلة
 
@@ -102,7 +102,7 @@ flowchart RL
 | [LLM01:2025](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) | حقن الأوامر |
 | [LLM02:2025](https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/) | كشف المعلومات الحساسة |
 | [LLM05:2025](https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/) | المعالجة غير السليمة للمخرجات |
-| [LLM06:2025](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) | الصلاحيات المفرطة للوكيل |
+| [LLM06:2025](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) | الإفراط في الصلاحيات |
 | [LLM07:2025](https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/) | تسرب تعليمات النظام |
 | [LLM08:2025](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/) | ضعف المتجهات والتضمينات |
 | [LLM10:2025](https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/) | الاستهلاك غير المحدود |

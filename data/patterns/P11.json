@@ -154,7 +154,7 @@
       },
       "detail": {
         "en": "Pull dependencies through an internal proxy or registry that blocks known malicious packages and admits newly published versions only after a waiting period.",
-        "ar": "اسحب الاعتماديات عبر خادم وسيط أو سجل داخلي يحجب الحزم الضارة المعروفة ولا يقبل الإصدارات المنشورة حديثا إلا بعد فترة انتظار."
+        "ar": "اسحب الاعتماديات عبر خادم وسيط أو سجل داخلي يحجب الحزم الخبيثة المعروفة ولا يقبل الإصدارات المنشورة حديثا إلا بعد فترة انتظار."
       },
       "nist": [
         "SR-3",

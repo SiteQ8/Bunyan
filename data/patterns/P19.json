@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Most intrusions touch an endpoint: a user opens an attachment, a browser runs a malicious download, or a stolen laptop still holds cached credentials. Devices that users administer themselves collect unpatched software and tools that switch off protection, and personal devices reach company data with no way to check their state or wipe them.",
-    "ar": "تمر معظم الاختراقات بنقطة نهاية، فقد يفتح مستخدم مرفقا أو يشغل متصفح تنزيلا ضارا أو تبقى في حاسوب مسروق بيانات دخول مخزنة، كما تتراكم على الأجهزة التي يديرها مستخدموها بأنفسهم برمجيات غير محدثة وأدوات تعطل الحماية، بينما تصل الأجهزة الشخصية إلى بيانات الشركة دون أي وسيلة لفحص حالتها أو مسحها."
+    "ar": "تمر معظم الاختراقات بنقطة نهاية، فقد يفتح مستخدم مرفقا أو يشغل متصفح تنزيلا خبيثا أو تبقى في حاسوب مسروق بيانات دخول مخزنة، كما تتراكم على الأجهزة التي يديرها مستخدموها بأنفسهم برمجيات غير محدثة وأدوات تعطل الحماية، بينما تصل الأجهزة الشخصية إلى بيانات الشركة دون أي وسيلة لفحص حالتها أو مسحها."
   },
   "useWhen": [
     {
@@ -31,7 +31,7 @@
   "design": [
     {
       "en": "Enrol every company device in device management with a hardened baseline: full disk encryption, a host firewall, automatic updates, and no local administrator rights for everyday accounts. Run endpoint detection and response on every device, with tamper protection so that neither malware nor users can switch it off, and send its telemetry to the SOC.",
-      "ar": "سجل كل جهاز تملكه الشركة في نظام لإدارة الأجهزة بإعدادات أساسية محصنة تشمل تشفير القرص كاملا وجدار حماية للجهاز والتحديث التلقائي ومنع صلاحيات المسؤول المحلي عن الحسابات اليومية، ثم شغل أداة للكشف والاستجابة على كل جهاز مع حماية من العبث حتى لا تستطيع البرمجيات الضارة ولا المستخدمون تعطيلها، وأرسل بيانات رصدها إلى مركز العمليات الأمنية."
+      "ar": "سجل كل جهاز تملكه الشركة في نظام لإدارة الأجهزة بإعدادات أساسية محصنة تشمل تشفير القرص كاملا وجدار حماية للجهاز والتحديث التلقائي ومنع صلاحيات المسؤول المحلي عن الحسابات اليومية، ثم شغل أداة للكشف والاستجابة على كل جهاز مع حماية من العبث حتى لا تستطيع البرمجيات الخبيثة ولا المستخدمون تعطيلها، وأرسل بيانات رصدها إلى مركز العمليات الأمنية."
     },
     {
       "en": "Make access decisions depend on the device: the identity provider checks that a device is managed, compliant, and healthy before it gives access to sensitive applications, and personal devices get browser-only access or an isolated work profile. Control what can run on sensitive devices with application allowlisting, and give administrators separate privileged workstations.",
@@ -249,7 +249,7 @@
     },
     {
       "en": "An EDR agent that users or malware can switch off.",
-      "ar": "وكيل للكشف والاستجابة يستطيع المستخدمون أو البرمجيات الضارة تعطيله."
+      "ar": "وكيل للكشف والاستجابة يستطيع المستخدمون أو البرمجيات الخبيثة تعطيله."
     },
     {
       "en": "Personal devices syncing company files with no management at all.",

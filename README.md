@@ -78,7 +78,7 @@ It runs in your browser and sends nothing you type. On a phone the plan is drawn
 | P20 | [Security service edge for users anywhere](patterns/en/P20-security-service-edge.md) | Workplace |
 | P21 | [Continuous exposure management](patterns/en/P21-exposure-management.md) | Operations |
 | P22 | [Resilient availability across sites](patterns/en/P22-resilient-availability.md) | Operations |
-| P23 | [Cryptographic agility and post-quantum readiness](patterns/en/P23-crypto-agility.md) | Data |
+| P23 | [Cryptographic agility and post quantum readiness](patterns/en/P23-crypto-agility.md) | Data |
 | P24 | [Forensic readiness and incident response](patterns/en/P24-forensic-readiness.md) | Operations |
 | P25 | [SaaS tenant guardrails](patterns/en/P25-saas-guardrails.md) | Platform |
 | P26 | [Secure data exchange with partners](patterns/en/P26-partner-data-exchange.md) | Data |

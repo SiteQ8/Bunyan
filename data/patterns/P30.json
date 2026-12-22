@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Gulf regulators require regulated and government data to stay in the country: in Kuwait, for example, the CITRA cloud framework requires data at levels three and four of its classification to be hosted in the country by licensed providers. Cloud services copy data to other regions for backup, support, analytics, and AI features, the provider's staff can reach customer environments for support, and keys held by the provider leave the organisation unable to prove who can read its data. Contracts rarely say how to leave, so the dependence on one provider becomes permanent.",
-    "ar": "تشترط الجهات الرقابية في دول الخليج العربي أن تبقى البيانات الحكومية والبيانات الخاضعة للتنظيم داخل الدولة، ففي الكويت مثلا يشترط الإطار التنظيمي للحوسبة السحابية الصادر عن الهيئة العامة للاتصالات وتقنية المعلومات أن تستضاف بيانات المستويين الثالث والرابع في تصنيفها داخل الدولة لدى مزودين مرخصين، بينما تنسخ الخدمات السحابية البيانات إلى مناطق أخرى لأغراض النسخ الاحتياطي والدعم والتحليل وميزات الذكاء الاصطناعي، ويستطيع موظفو المزود الوصول إلى بيئات العملاء لتقديم الدعم، وتجعل المفاتيح التي يحتفظ بها المزود المؤسسة عاجزة عن إثبات من يستطيع قراءة بياناتها، وقلما تذكر العقود طريقة الخروج، فيصبح الاعتماد على مزود واحد دائما."
+    "ar": "تشترط الجهات التنظيمية في دول الخليج العربي أن تبقى البيانات الحكومية والبيانات الخاضعة للتنظيم داخل الدولة، ففي الكويت مثلا يشترط الإطار التنظيمي للحوسبة السحابية الصادر عن الهيئة العامة للاتصالات وتقنية المعلومات أن تستضاف بيانات المستويين الثالث والرابع في تصنيفها داخل الدولة لدى مزودين مرخصين، بينما تنسخ الخدمات السحابية البيانات إلى مناطق أخرى لأغراض النسخ الاحتياطي والدعم والتحليل وميزات الذكاء الاصطناعي، ويستطيع موظفو المزود الوصول إلى بيئات العملاء لتقديم الدعم، وتجعل المفاتيح التي يحتفظ بها المزود المؤسسة عاجزة عن إثبات من يستطيع قراءة بياناتها، وقلما تذكر العقود طريقة الخروج، فيصبح الاعتماد على مزود واحد دائما."
   },
   "useWhen": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "en": "You must show a regulator who can access the data, including the provider.",
-      "ar": "يجب أن تبين للجهة الرقابية من يستطيع الوصول إلى البيانات، بما في ذلك المزود."
+      "ar": "يجب أن تبين للجهة التنظيمية من يستطيع الوصول إلى البيانات، بما في ذلك المزود."
     }
   ],
   "design": [

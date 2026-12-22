@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Phishing and business email compromise remain the most common first step of an intrusion and the most expensive kind of fraud. Attackers spoof your domain to your customers, send links that pass filters and turn malicious hours later, and move from a compromised partner mailbox into real conversations about invoices. Collaboration tools add guests, shared links, and chat messages from outside, which often bypass the controls built for email.",
-    "ar": "يظل التصيد واختراق البريد التجاري أكثر بدايات الاختراق شيوعا وأغلى أنواع الاحتيال، إذ ينتحل المهاجمون نطاقك أمام عملائك، ويرسلون روابط تجتاز المرشحات ثم تصبح ضارة بعد ساعات، وينتقلون من صندوق بريد مخترق لدى شريك إلى محادثات حقيقية عن الفواتير، بينما تضيف أدوات التعاون ضيوفا وروابط مشاركة ورسائل محادثة من الخارج كثيرا ما تتجاوز الضوابط المبنية للبريد."
+    "ar": "يظل التصيد واختراق البريد التجاري أكثر بدايات الاختراق شيوعا وأغلى أنواع الاحتيال، إذ ينتحل المهاجمون نطاقك أمام عملائك، ويرسلون روابط تجتاز المرشحات ثم تصبح خبيثة بعد ساعات، وينتقلون من صندوق بريد مخترق لدى شريك إلى محادثات حقيقية عن الفواتير، بينما تضيف أدوات التعاون ضيوفا وروابط مشاركة ورسائل محادثة من الخارج كثيرا ما تتجاوز الضوابط المبنية للبريد."
   },
   "useWhen": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "en": "Make payment and bank detail changes requested by email subject to a call back on a known number, whatever the message looks like. In collaboration tools, allow external access only from approved domains, require guests to sign in, expire shared links, and apply the same malware and data loss checks to files and messages as to email. Give people one button to report a suspicious message, and send reports and mail telemetry to the SOC.",
-      "ar": "أخضع طلبات الدفع وتغيير البيانات المصرفية الواردة بالبريد لاتصال تأكيد على رقم معروف مهما بدت الرسالة سليمة، واسمح في أدوات التعاون بالوصول الخارجي من النطاقات المعتمدة فقط، واشترط دخول الضيوف، واجعل لروابط المشاركة مدة انتهاء، وطبق على الملفات والرسائل فحوص البرمجيات الضارة ومنع تسرب البيانات نفسها المطبقة على البريد، ثم امنح الموظفين زرا واحدا للإبلاغ عن أي رسالة مريبة، وأرسل البلاغات وبيانات رصد البريد إلى مركز العمليات الأمنية."
+      "ar": "أخضع طلبات الدفع وتغيير البيانات المصرفية الواردة بالبريد لاتصال تأكيد على رقم معروف مهما بدت الرسالة سليمة، واسمح في أدوات التعاون بالوصول الخارجي من النطاقات المعتمدة فقط، واشترط دخول الضيوف، واجعل لروابط المشاركة مدة انتهاء، وطبق على الملفات والرسائل فحوص البرمجيات الخبيثة ومنع تسرب البيانات نفسها المطبقة على البريد، ثم امنح الموظفين زرا واحدا للإبلاغ عن أي رسالة مريبة، وأرسل البلاغات وبيانات رصد البريد إلى مركز العمليات الأمنية."
     }
   ],
   "controls": [
@@ -67,7 +67,7 @@
       },
       "detail": {
         "en": "Scan inbound mail for malware and spoofing, block file types you never need, and label messages from outside.",
-        "ar": "افحص البريد الوارد بحثا عن البرمجيات الضارة والانتحال، وامنع أنواع الملفات التي لا تحتاج إليها أبدا، وضع علامة على الرسائل الواردة من الخارج."
+        "ar": "افحص البريد الوارد بحثا عن البرمجيات الخبيثة والانتحال، وامنع أنواع الملفات التي لا تحتاج إليها أبدا، وضع علامة على الرسائل الواردة من الخارج."
       },
       "nist": [
         "SI-3",

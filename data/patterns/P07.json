@@ -2,24 +2,24 @@
   "id": "P07",
   "slug": "api-security",
   "domain": "application",
-  "title": { "en": "API gateway and object-level authorisation", "ar": "بوابة الواجهات البرمجية والتحقق من الصلاحيات على كل كائن" },
+  "title": { "en": "API gateway and object-level authorisation", "ar": "بوابة واجهات البرمجة والتحقق من الصلاحيات على كل كائن" },
   "summary": {
     "en": "Expose APIs only through a gateway that authenticates every caller and enforces limits, and make the API itself check, for every object, that the caller is allowed to touch it.",
-    "ar": "لا تكشف الواجهات البرمجية إلا عبر بوابة تتحقق من هوية كل مستدع وتفرض الحدود، واجعل الواجهة نفسها تتحقق عند كل كائن من أن المستدعي يحق له التعامل معه."
+    "ar": "لا تكشف واجهات البرمجة إلا عبر بوابة تتحقق من هوية كل مستدع وتفرض الحدود، واجعل الواجهة نفسها تتحقق عند كل كائن من أن المستدعي يحق له التعامل معه."
   },
   "problem": {
     "en": "APIs expose business logic directly, and the most damaging API flaws are authorisation flaws, such as changing an account number in a request and receiving someone else's data. Gateways catch unauthenticated and abusive traffic, but only the service knows who owns each object.",
-    "ar": "تكشف الواجهات البرمجية منطق الأعمال مباشرة، وأخطر ثغراتها ثغرات التحقق من الصلاحيات، كأن يغير المستدعي رقم حساب في الطلب فيحصل على بيانات شخص آخر، وتلتقط البوابات الحركة غير الموثقة والمسيئة، لكن الخدمة وحدها تعرف مالك كل كائن."
+    "ar": "تكشف واجهات البرمجة منطق الأعمال مباشرة، وأخطر ثغراتها ثغرات التحقق من الصلاحيات، كأن يغير المستدعي رقم حساب في الطلب فيحصل على بيانات شخص آخر، وتلتقط البوابات الحركة غير الموثقة والمسيئة، لكن الخدمة وحدها تعرف مالك كل كائن."
   },
   "useWhen": [
-    { "en": "Mobile apps, partners, or other systems consume your APIs.", "ar": "تستخدم تطبيقات الهاتف أو الشركاء أو أنظمة أخرى واجهاتك البرمجية." },
-    { "en": "Your APIs return or change customer, account, or payment data.", "ar": "تعيد واجهاتك البرمجية بيانات العملاء أو الحسابات أو المدفوعات أو تعدلها." },
-    { "en": "You do not have a complete inventory of your APIs and their versions.", "ar": "لا تملك سجل جرد كاملا لواجهاتك البرمجية وإصداراتها." }
+    { "en": "Mobile apps, partners, or other systems consume your APIs.", "ar": "تستخدم تطبيقات الهاتف أو الشركاء أو أنظمة أخرى واجهات البرمجة لديك." },
+    { "en": "Your APIs return or change customer, account, or payment data.", "ar": "تعيد واجهات البرمجة لديك بيانات العملاء أو الحسابات أو المدفوعات أو تعدلها." },
+    { "en": "You do not have a complete inventory of your APIs and their versions.", "ar": "لا تملك سجل جرد كاملا لواجهات البرمجة لديك وإصداراتها." }
   ],
   "design": [
     {
       "en": "Publish APIs through a gateway that validates OAuth 2.0 access tokens or mutual TLS client certificates, rejects requests that do not match the API schema, and applies rate and quota limits per client. Issue tokens from an authorisation server with short lifetimes, narrow scopes, and audience restrictions, and bind them to the client where you can.",
-      "ar": "انشر الواجهات البرمجية عبر بوابة تتحقق من رموز الوصول وفق OAuth 2.0 أو من شهادات العملاء في TLS المتبادل، وترفض الطلبات غير المطابقة لمخطط الواجهة، وتفرض حدودا لمعدل الطلبات والحصص لكل عميل، ثم أصدر الرموز من خادم لمنح الصلاحيات بأعمار قصيرة ونطاقات ضيقة وقيود على الجهة المستهدفة، واربطها بالعميل كلما أمكن."
+      "ar": "انشر واجهات البرمجة عبر بوابة تتحقق من رموز الوصول وفق OAuth 2.0 أو من شهادات العملاء في TLS المتبادل، وترفض الطلبات غير المطابقة لمخطط الواجهة، وتفرض حدودا لمعدل الطلبات والحصص لكل عميل، ثم أصدر الرموز من خادم لمنح الصلاحيات بأعمار قصيرة ونطاقات ضيقة وقيود على الجهة المستهدفة، واربطها بالعميل كلما أمكن."
     },
     {
       "en": "Inside the service, authorise every request at the object and function level against the caller's identity, using one shared authorisation component rather than checks scattered through the code. Keep an inventory of every API, version, and environment, and retire old versions on a schedule.",
@@ -47,8 +47,8 @@
     },
     {
       "level": "foundation",
-      "name": { "en": "Keep an API inventory", "ar": "احتفظ بسجل جرد للواجهات البرمجية" },
-      "detail": { "en": "Record every API with its owner, version, environment, data classification, and consumers, and generate the record from the gateway where you can.", "ar": "سجل كل واجهة برمجية مع مالكها وإصدارها وبيئتها وتصنيف بياناتها والجهات التي تستخدمها، وأنشئ هذا السجل من البوابة كلما أمكن." },
+      "name": { "en": "Keep an API inventory", "ar": "احتفظ بسجل جرد لواجهات البرمجة" },
+      "detail": { "en": "Record every API with its owner, version, environment, data classification, and consumers, and generate the record from the gateway where you can.", "ar": "سجل كل واجهة برمجة مع مالكها وإصدارها وبيئتها وتصنيف بياناتها والجهات التي تستخدمها، وأنشئ هذا السجل من البوابة كلما أمكن." },
       "nist": ["CM-8"], "cis": [], "iso": ["5.9"]
     },
     {
@@ -106,7 +106,7 @@
   "owasp": ["API1:2023", "API2:2023", "API3:2023", "API4:2023", "API5:2023", "API6:2023", "API9:2023"],
   "related": ["P05", "P02", "P08", "P11"],
   "references": [
-    { "title": { "en": "OWASP API Security Top 10 2023", "ar": "قائمة OWASP لأهم 10 مخاطر في أمن الواجهات البرمجية لعام 2023" }, "url": "https://owasp.org/API-Security/editions/2023/en/0x11-t10/" },
+    { "title": { "en": "OWASP API Security Top 10 2023", "ar": "قائمة OWASP لأهم 10 مخاطر في أمن واجهات البرمجة لعام 2023" }, "url": "https://owasp.org/API-Security/editions/2023/en/0x11-t10/" },
     { "title": { "en": "OWASP Application Security Verification Standard 5.0", "ar": "معيار OWASP للتحقق من أمن التطبيقات ASVS، الإصدار 5.0" }, "url": "https://github.com/OWASP/ASVS" },
     { "title": { "en": "RFC 9700, Best Current Practice for OAuth 2.0 Security", "ar": "الممارسات الموصى بها لأمن OAuth 2.0 في الوثيقة RFC 9700" }, "url": "https://datatracker.ietf.org/doc/rfc9700/" }
   ]

@@ -12,7 +12,7 @@
   },
   "problem": {
     "en": "Most breaches reach their worst when the attacker reaches an administrator. Administrators who read email and browse the web with the same account and laptop they use to manage servers hand their credentials to the first phishing email or malicious site, and standing privilege means those credentials work at any hour.",
-    "ar": "تبلغ معظم الاختراقات أقصى خطورتها عندما يصل المهاجم إلى أحد المسؤولين، فالمسؤول الذي يقرأ بريده ويتصفح الإنترنت بالحساب والحاسوب نفسيهما اللذين يدير بهما الخوادم يسلم بيانات دخوله لأول رسالة تصيد أو موقع ضار، كما أن الصلاحيات الدائمة تجعل بيانات الدخول هذه صالحة في أي ساعة."
+    "ar": "تبلغ معظم الاختراقات أقصى خطورتها عندما يصل المهاجم إلى أحد المسؤولين، فالمسؤول الذي يقرأ بريده ويتصفح الإنترنت بالحساب والحاسوب نفسيهما اللذين يدير بهما الخوادم يسلم بيانات دخوله لأول رسالة تصيد أو موقع خبيث، كما أن الصلاحيات الدائمة تجعل بيانات الدخول هذه صالحة في أي ساعة."
   },
   "useWhen": [
     {

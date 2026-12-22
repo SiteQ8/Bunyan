@@ -8,7 +8,7 @@
   },
   "summary": {
     "en": "Decide before an incident what evidence you will need, collect and protect it from the start with synchronised clocks and storage that resists tampering, prepare the tools and the out-of-band channels for responders, and rehearse, so that you can contain, investigate, and report within the hours a regulator allows.",
-    "ar": "قرر قبل وقوع الحادثة ما الأدلة التي ستحتاج إليها، واجمعها واحمها منذ البداية بساعات متزامنة وتخزين يقاوم العبث، وجهز الأدوات وقنوات التواصل البديلة للمستجيبين، ثم تدرب، حتى تستطيع الاحتواء والتحقيق والإبلاغ خلال الساعات التي تسمح بها الجهة الرقابية."
+    "ar": "قرر قبل وقوع الحادثة ما الأدلة التي ستحتاج إليها، واجمعها واحمها منذ البداية بساعات متزامنة وتخزين يقاوم العبث، وجهز الأدوات وقنوات التواصل البديلة للمستجيبين، ثم تدرب، حتى تستطيع الاحتواء والتحقيق والإبلاغ خلال الساعات التي تسمح بها الجهة التنظيمية."
   },
   "problem": {
     "en": "When an intrusion is found, the evidence that would explain it is often missing: logs were never enabled, were kept for days rather than months, or were deleted by the attacker with the same privileges that ran the systems. Responders lose the first hours arranging access, tools, and contracts, while the intruder may be reading email and chat, and reporting deadlines of a few hours pass without facts.",
@@ -17,7 +17,7 @@
   "useWhen": [
     {
       "en": "A regulator requires incidents to be reported within hours or days.",
-      "ar": "تشترط جهة رقابية الإبلاغ عن الحوادث خلال ساعات أو أيام."
+      "ar": "تشترط جهة تنظيمية الإبلاغ عن الحوادث خلال ساعات أو أيام."
     },
     {
       "en": "You may need to prove what happened to customers, courts, or insurers.",
@@ -35,7 +35,7 @@
     },
     {
       "en": "Prepare the response itself: a plan with roles and decision rights, retainers with forensic and legal firms, pre-approved access for responders, and an out-of-band channel for when email and chat cannot be trusted. Rehearse with tabletop and technical exercises, keep reporting templates ready for each regulator, and feed the lessons back into the design after every incident.",
-      "ar": "جهز الاستجابة نفسها، أي خطة تحدد الأدوار وصلاحيات القرار، وعقودا مسبقة مع جهات التحقيق الرقمي والاستشارات القانونية، ووصولا معتمدا مسبقا للمستجيبين، وقناة تواصل بديلة حين لا يمكن الوثوق بالبريد والمحادثات، ثم تدرب بتمارين الطاولة والتمارين التقنية، واحتفظ بنماذج إبلاغ جاهزة لكل جهة رقابية، وأدخل الدروس المستفادة في التصميم بعد كل حادثة."
+      "ar": "جهز الاستجابة نفسها، أي خطة تحدد الأدوار وصلاحيات القرار، وعقودا مسبقة مع جهات التحقيق الرقمي والاستشارات القانونية، ووصولا معتمدا مسبقا للمستجيبين، وقناة تواصل بديلة حين لا يمكن الوثوق بالبريد والمحادثات، ثم تدرب بتمارين الطاولة والتمارين التقنية، واحتفظ بنماذج إبلاغ جاهزة لكل جهة تنظيمية، وأدخل الدروس المستفادة في التصميم بعد كل حادثة."
     }
   ],
   "controls": [
@@ -216,7 +216,7 @@
   "decisions": [
     {
       "en": "Which regulators must be told of which incidents, and within how many hours?",
-      "ar": "ما الجهات الرقابية التي يجب إبلاغها بأي حوادث، وخلال كم ساعة؟"
+      "ar": "ما الجهات التنظيمية التي يجب إبلاغها بأي حوادث، وخلال كم ساعة؟"
     },
     {
       "en": "How long will each kind of log be kept, and where is it out of the administrators' reach?",
@@ -266,7 +266,7 @@
     },
     {
       "en": "Run a tabletop exercise that reaches the step of notifying the regulator, and time each decision.",
-      "ar": "نفذ تمرين طاولة يصل إلى خطوة إبلاغ الجهة الرقابية، وقس زمن كل قرار."
+      "ar": "نفذ تمرين طاولة يصل إلى خطوة إبلاغ الجهة التنظيمية، وقس زمن كل قرار."
     }
   ],
   "attack": [
