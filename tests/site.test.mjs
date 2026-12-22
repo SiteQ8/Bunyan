@@ -146,3 +146,8 @@ test('the site data knows the size of every drawing, so the page can hold its pl
     assert.equal(diagrams[f.replace(/\.svg$/, '')], box, `${f} is listed with its viewBox`);
   }
 });
+
+test('clearing the red marks leaves the keyboard on the plan', () => {
+  const app = scripts.find(([f]) => f === 'app.js')[1];
+  assert.match(app, /button\[data-clear\]'\)\) \{\s*unpin\(\);[^}]*getElementById\('plan'\)\.focus\(/);
+});

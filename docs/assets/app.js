@@ -493,7 +493,11 @@ function bindDesign() {
   document.getElementById('plan-note').addEventListener('click', (event) => {
     const show = event.target.closest('button[data-show]');
     if (show) return showInList(show.dataset.show);
-    if (event.target.closest('button[data-clear]')) unpin();
+    if (event.target.closest('button[data-clear]')) {
+      unpin();
+      // The button goes away with its note, so the plan takes the focus instead of the top of the page.
+      document.getElementById('plan').focus({ preventScroll: true });
+    }
   });
 
   // Examples load a whole scenario at once, and the note says what it changed.
