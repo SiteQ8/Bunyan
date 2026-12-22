@@ -337,8 +337,8 @@
       "ar": "صف نظامك واحصل على تصميم"
     },
     "designIntro": {
-      "en": "Answer nine questions about your system. Bunyan suggests the patterns the design needs, says why each one is there and draws the result as a floor plan, all in your browser.",
-      "ar": "أجب عن تسعة أسئلة عن نظامك، فيقترح بنيان الأنماط التي يحتاج إليها التصميم ويبين سبب وجود كل منها، ثم يرسم النتيجة مخططا معماريا داخل متصفحك."
+      "en": "Nine questions, and the plan is drawn again with every answer.",
+      "ar": "تسعة أسئلة، ومع كل جواب يرسم المخطط من جديد."
     },
     "projectPlaceholder": {
       "en": "Untitled system",

@@ -511,23 +511,25 @@ button:disabled {
 
 /* The design advisor: a short statement, then the drawing at work. */
 
+/* One line above the questions, so that the tool itself opens the page. */
 .intro {
-  padding-block: var(--s6) var(--s6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s1) var(--s4);
+  padding-block: var(--s4) var(--s5);
 }
 
 .intro h1 {
-  max-width: var(--measure-title);
-  font-size: var(--step-head);
-  line-height: var(--leading-head);
-  letter-spacing: -0.035em;
+  font-size: var(--step-lead);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
 }
 
 .intro .lede {
-  max-width: var(--measure);
-  margin-top: var(--s4);
   color: var(--muted);
-  font-size: var(--step-lead);
-  line-height: 1.35;
+  font-size: var(--step-body);
+  line-height: var(--leading);
 }
 
 html[lang="ar"] .intro h1,
@@ -541,27 +543,8 @@ html[lang="ar"] .page .lede {
   line-height: 1.7;
 }
 
-@media (min-width: 64rem) {
-  .intro {
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    align-items: end;
-    column-gap: var(--s7);
-  }
-
-  .intro h1 {
-    max-width: none;
-  }
-
-  .intro .lede {
-    margin-top: 0;
-    font-size: var(--step-body);
-    line-height: var(--leading);
-  }
-
-  .intro .notice {
-    grid-column: 1 / -1;
-  }
+.intro .notice {
+  flex-basis: 100%;
 }
 
 .notice {
