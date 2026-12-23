@@ -118,12 +118,12 @@ export function universalProblems(text) {
 
 // Split a Markdown document into the units a reader experiences, and count its
 // structure so that an English page and its Arabic twin can be compared.
-// The logo and the part about the author hold both languages on one page, so
+// The film with its links and the part about the author hold both languages on one page, so
 // they stay out of the comparison.
 export function analyzeMarkdown(md) {
   const lines = md
     .replace(/\r/g, '')
-    .replace(/<!-- (logo|about) -->[\s\S]*?<!-- \/\1 -->/g, '')
+    .replace(/<!-- (film|about) -->[\s\S]*?<!-- \/\1 -->/g, '')
     .split('\n');
   const units = [];
   const structure = { headings: {}, items: 0, rows: 0, fences: 0, mermaid: 0 };

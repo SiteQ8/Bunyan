@@ -8,7 +8,10 @@ All notable changes to Bunyan are listed here. The project follows semantic vers
 - Dates on the sheet and in the brief are written in words, because a date with hyphens changes its order inside an Arabic line.
 - Every drawing keeps its labels at 13px or more, on a wide screen as well as on a phone, and the title of a zone stands in the middle of its zone.
 - The board of patterns is on the page from the start instead of appearing on the way down, and a row that an answer changed lights up once.
-- An About page in two languages, a short notice on the first visit and a tour of the advisor.
+- A page that explains one design, in two languages and with a film of the advisor at work: the nine answers, the plan with its ten essential patterns, and the path that opens when one of them is taken out. A short notice on the first visit and a tour of the advisor.
+- An error and a wrong answer in the quiz are marked with a red line and no longer with a light red ground.
+- One line stands above the questions instead of a title and a paragraph, so the advisor opens the page.
+- Clearing the red marks keeps the keyboard on the plan.
 - The project says that a control is mapped to CIS Controls only where it has a match, which is true of 198 of the 260 controls.
 - One name for each thing in Arabic, the one the author's book uses: authorisation, APIs, SIEM, VPN, SaaS, web application firewalls, data loss prevention, language models, malware, identity federation, replication, inventory, denial of service and the national authorities among them. The English has one spelling throughout, the British one, and official names keep their own.
 - The handbook gives the scope of ECC-2:2024 as the Authority does: government bodies in Saudi Arabia, and private ones that own, operate or host critical national infrastructure.
