@@ -9,7 +9,9 @@
 // addresses that CI runs from. Those links are reported as unverified, so that
 // a human opens them, rather than the check silently passing or failing. A few
 // publishers also drop automated connections outright; they are listed in
-// BOT_WALLED so that a network error from them is treated the same way.
+// BOT_WALLED so that a network error from them is treated the same way. An
+// answer of 500 or more is the site's own trouble, so it is asked twice more
+// and then left to be opened by hand.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -98,13 +100,18 @@ async function check(url) {
   };
   try {
     let r = await attempt('GET');
+    for (const wait of [5, 25]) {
+      if (r.status < 500) break;
+      await new Promise((go) => setTimeout(go, wait * 1000));
+      r = await attempt('GET');
+    }
     if (r.status === 405) r = await attempt('HEAD');
     const ok = r.status >= 200 && r.status < 400;
     // A page that only forwards elsewhere means the thing it named has moved,
     // for example an ATT&CK technique that was renumbered. Cite the new home.
     if (ok && r.moved) return { url, ok: false, status: r.status, final: r.final, error: `moved to ${r.moved}` };
     if (ok) return { url, ok: true, status: r.status, final: r.final };
-    if (REFUSED.has(r.status)) {
+    if (REFUSED.has(r.status) || r.status >= 500) {
       return { url, ok: true, unverified: true, status: r.status, final: r.final };
     }
     return { url, ok: false, status: r.status, final: r.final };
